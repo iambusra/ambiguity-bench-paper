@@ -1,0 +1,22 @@
+{
+  "repository": "iambusra/ambiguity-bench-model-experiments",
+  "visibility": "private",
+  "release_tag": "unified-realtime21-full-2026-11-19",
+  "release_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/tag/unified-realtime21-full-2026-11-19",
+  "assets": [
+    {
+      "name": "realtime-complete-results.zip",
+      "description": "Original complete Realtime archive: canonical receipts, failed attempts, logs, scores and frozen source",
+      "bytes": 79001303,
+      "sha256": "6876b325f90c8501e03e1a005a3d4ced4bcd6659424664feab79cde05c084329",
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-realtime21-full-2026-11-19/realtime-complete-results.zip"
+    },
+    {
+      "name": "ambiguity-realtime-resume.zip",
+      "description": "Exact tested package used to finish the campaign with bounded testing and same-output resume",
+      "bytes": 19711,
+      "sha256": "3f857c6734fd8c84b73d7df4bb4ae5d188c603c64dea6dfd2c265057e7da48d4",
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-realtime21-full-2026-11-19/ambiguity-realtime-resume.zip"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "protocol": "ambiguity-unified-stream-v4",
+  "model": {
+    "backend": "local",
+    "identity": "Qwen/Qwen2.5-Omni-7B",
+    "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+    "class": "Qwen2_5OmniThinkerForConditionalGeneration"
+  },
+  "data_repo": "oruk/ambiguity-bench-release-candidate",
+  "data_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "legacy_revision": "eee153bb6ab54892db0f00853448db9937cb4978",
+  "data_digest": "60590d00f21144eb7f89ca6a157f23147fd3c70b9e4983a3f84cd976b983388f",
+  "tracks": [
+    "audio_reference",
+    "text_only",
+    "audio_only"
+  ],
+  "generation": {
+    "interpretation": {
+      "do_sample": false,
+      "max_new_tokens": 32,
+      "use_cache": true,
+      "num_beams": 1,
+      "repetition_penalty": 1.0,
+      "eos_token_id": 151645,
+      "pad_token_id": 151643
+    },
+    "sarcasm": {
+      "do_sample": false,
+      "max_new_tokens": 8,
+      "use_cache": true,
+      "num_beams": 1,
+      "repetition_penalty": 1.0,
+      "eos_token_id": 151645,
+      "pad_token_id": 151643
+    }
+  },
+  "software": {
+    "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+    "torch": "2.2.0",
+    "transformers": "4.57.1",
+    "datasets": "2.12.0",
+    "huggingface_hub": "0.36.0",
+    "soundfile": "0.13.1",
+    "scipy": "1.11.4",
+    "numpy": "1.26.4",
+    "requests": "2.31.0",
+    "peft": "0.13.2",
+    "torchvision": "0.17.0",
+    "pillow": "12.3.0",
+    "pyarrow": "11.0.0",
+    "fsspec": "2023.10.0"
+  },
+  "script_sha256": "ac54aae2d8ad02a72066d26879cd459ef146404b8d07322bec2190196204245a",
+  "audio_reader_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+  "answer_parsing": {
+    "policy": "strict-letter-or-exact-option-echo-v1",
+    "source_sha256": "6122fe291499c6b519e0beff58f4217bd940aced976734dcb5b6d2510b2d2126"
+  },
+  "training_exposure": "unknown; not certified held out",
+  "scope": "full",
+  "audio_source": "stream",
+  "stream_group_mb": 256,
+  "stream_clip_mb": 32,
+  "tasks": [
+    "interpretation",
+    "sarcasm"
+  ]
+}

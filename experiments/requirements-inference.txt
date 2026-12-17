@@ -1,0 +1,16 @@
+# Optional inference dependencies. Install the appropriate Torch/CUDA build
+# separately; the recorded campaigns used torch 2.2.0 and torchvision 0.17.0.
+# Exact run versions are authoritative in results/unified/*/manifest.json.
+transformers==4.57.1
+accelerate>=1.10.1
+huggingface-hub>=0.35
+fsspec>=2023.10
+pyarrow>=11
+numpy>=1.26,<2
+scipy>=1.11,<2
+soundfile>=0.13
+requests>=2.31
+websocket-client>=1.8
+peft>=0.13
+pillow>=10
+mistral-common[audio]>=1.8.6

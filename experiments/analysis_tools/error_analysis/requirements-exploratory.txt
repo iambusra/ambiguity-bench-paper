@@ -1,0 +1,4 @@
+-r requirements.txt
+scipy>=1.11,<2
+pandas>=2,<4
+statsmodels>=0.14,<1

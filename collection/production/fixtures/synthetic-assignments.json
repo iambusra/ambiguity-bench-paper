@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "conditions": [
+    {
+      "condition": 0,
+      "pair_ids": [
+        "synthetic_qvs_001",
+        "synthetic_focus_001"
+      ]
+    }
+  ]
+}

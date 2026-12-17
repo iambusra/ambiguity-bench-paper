@@ -1,0 +1,72 @@
+{
+  "source_experiment_commit": "887c18bd4dbafb55280a76ca7e3848cfe264b9da",
+  "source_dataset_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "scope": "Five November models; main interpretation task only; no historical or Oruk results.",
+  "adapted_files": [
+    {
+      "path": "data/build_harmonized.py",
+      "original_sha256": "09a59315f5150e8c09b7007751c2fdc18e015e606cfaaaa5986edd0dde0c2c7e",
+      "packaged_sha256": "268fffab7fe64eea8f597a0abad56efdea63adc82b3e2e1bbf6ce3aa489f518f"
+    },
+    {
+      "path": "behavior/analyze_behavior.py",
+      "original_sha256": "bf720a72f53f86cafebe209007519feb53239263f99bda8d0ffa50c72c686f30",
+      "packaged_sha256": "bf720a72f53f86cafebe209007519feb53239263f99bda8d0ffa50c72c686f30"
+    },
+    {
+      "path": "compute_f1.py",
+      "original_sha256": "23034a9eafbd5e522ec62d39f9b0fe31ae3a77a16e8b088cc4f20bcbda426c0a",
+      "packaged_sha256": "964f04718d29754e42da297f80944e9bccdf5e6c421bc910d9c3c471ff45beb8"
+    },
+    {
+      "path": "analyze_cues.py",
+      "original_sha256": "8a61d5b5213f9db4c76719c9496912726deaa517276f186d0e7f38191ea9b954",
+      "packaged_sha256": "8a61d5b5213f9db4c76719c9496912726deaa517276f186d0e7f38191ea9b954"
+    },
+    {
+      "path": "patterns-existing/cross-model/rising_statements.py",
+      "original_sha256": "6c6793c06504dcba7c38c2a1871832532d8f76b474db7ff9b8531a0a395d89eb",
+      "packaged_sha256": "6c6793c06504dcba7c38c2a1871832532d8f76b474db7ff9b8531a0a395d89eb"
+    },
+    {
+      "path": "patterns-existing/cross-model/analyze.py",
+      "original_sha256": "031340012a4b9b81930477d48e0f2348aee9c36b44f21d1f2dd53a6b9273325f",
+      "packaged_sha256": "031340012a4b9b81930477d48e0f2348aee9c36b44f21d1f2dd53a6b9273325f"
+    },
+    {
+      "path": "patterns-existing/cross-model/conditional.py",
+      "original_sha256": "b98008063c4a4a9185a1a1a133c4c4724ec02a09fe970a3ebba68857a244460e",
+      "packaged_sha256": "b98008063c4a4a9185a1a1a133c4c4724ec02a09fe970a3ebba68857a244460e"
+    },
+    {
+      "path": "patterns-existing/question/analyze.py",
+      "original_sha256": "e23ef4b4da8b8384defa7bfe28f55b951722b720eb5ea311ceed62469da53055",
+      "packaged_sha256": "e23ef4b4da8b8384defa7bfe28f55b951722b720eb5ea311ceed62469da53055"
+    },
+    {
+      "path": "patterns-existing/question/matched_patterns.py",
+      "original_sha256": "18333b4b0c3a5eef98087b8e34507b0becad55872cf801aeb57bed73c5029b13",
+      "packaged_sha256": "18333b4b0c3a5eef98087b8e34507b0becad55872cf801aeb57bed73c5029b13"
+    },
+    {
+      "path": "patterns-existing/attachment-focus/focus_targets.py",
+      "original_sha256": "825f3878d27feb8deffb49b44a79788aa32da94912696453ae1fb00203d87baf",
+      "packaged_sha256": "825f3878d27feb8deffb49b44a79788aa32da94912696453ae1fb00203d87baf"
+    },
+    {
+      "path": "patterns-existing/attachment-focus/focus_target_summary.py",
+      "original_sha256": "f8e436349a1c20417007f695a37d994fb2f76d6bba2073f7c4f8b5baf13a2bb2",
+      "packaged_sha256": "f8e436349a1c20417007f695a37d994fb2f76d6bba2073f7c4f8b5baf13a2bb2"
+    },
+    {
+      "path": "patterns-existing/sarcasm/analyze_sarcasm_patterns.py",
+      "original_sha256": "73cf11553db01114062df8b7d1f9e5ccf856102e4aecebe23e8970a230f763b7",
+      "packaged_sha256": "73cf11553db01114062df8b7d1f9e5ccf856102e4aecebe23e8970a230f763b7"
+    },
+    {
+      "path": "patterns-existing/sarcasm/analyze_same_meaning_pairs.py",
+      "original_sha256": "26ee29f19a89a69706bebc99ccc69de2d58827ac57decc8c3c00353ab7e44ce9",
+      "packaged_sha256": "26ee29f19a89a69706bebc99ccc69de2d58827ac57decc8c3c00353ab7e44ce9"
+    }
+  ]
+}

@@ -1,0 +1,955 @@
+\documentclass[11pt]{article}
+% Official COLING 2027 style, unchanged. Demo review is single-blind:
+% preprint mode retains named authors and page numbers.
+\usepackage[preprint]{coling}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\author{[Author names to confirm] \\ {[Affiliations to confirm]} \\ {[Contact email to confirm]}}
+\title{coling Ambiguity-Bench systems demo}
+\begin{document}
+\maketitle
+
+
+
+\begin{abstract}
+The same lexical items can convey different meanings through spoken
+delivery, but correct predictions on individual recordings need not
+show that a model distinguishes those meanings. We present
+Ambiguity-Bench: 4,466 English recordings from 124 speakers covering
+question--statement distinctions, contrastive focus, sarcasm, and
+syntactic attachment. Annotations separate requested readings from
+resolved listener choices. Contrast contains 729 same-speaker pairs
+with different validated readings; Perception retains the other
+3,008 recordings. We evaluate five models across text-only, audio-only,
+and audio-plus-transcript inputs in both option orders. Strict pair
+success ranges from 0.3\% to 3.8\% with audio plus transcripts and
+1.2\% to 22.1\% with audio alone. Diagnostics distinguish collapsed
+and reversed contrasts, order sensitivity, invalid outputs, and
+changes across input conditions. The command-line demonstration
+connects aggregate reports to recordings, human annotations, and
+saved decisions, with a compact Balanced-80 scoring entry point.
+\end{abstract}
+
+\section{Introduction}
+Speech contains information beyond its lexical items. A talker can ask a question (\textit{We have a problem?}) or make a statement (\textit{We have a problem.}) using the same lexical items. Intonation helps distinguish these readings \citep{xie2021encoding}, as illustrated in Figure~\ref{fig:statement-question}. Likewise, \textit{We ran away from violence} can contrast \textit{running away} with another response (such as \textit{\textbf{walking} away}) or \textit{violence} with another danger (such as \textbf{\textit{fire}}). Pitch, duration, and intensity help signal focus \citep{yuen2022acoustic,beier2025marking}; Figure~\ref{fig:contrastive-focus} compares \textit{violence} with and without contrastive focus.
+
+Human listeners use spoken delivery to interpret speech \citep{jeongrudin2026meanings}. We ask whether audio-language models recover the interpretations listeners select, including both readings of a contrast. Throughout, ambiguity means that the same lexical items are compatible with the two selected interpretations; these need not exhaust the sentence's possible readings or be equally likely without context.
+
+Ambiguity-Bench contains 4,466 English recordings from 124 speakers across question--statement distinctions, contrastive focus, sarcasm, and syntactic attachment. It retains both the reading a speaker was asked to convey and the interpretation listeners selected. Contrast pairs same-speaker productions with different validated interpretations, including pairs reversed relative to the instructions; Perception retains the remaining recordings. We evaluate five models across text-only, audio-only, and audio-plus-transcript inputs, measuring individual and paired correctness, answer-order sensitivity, and changes when audio is added. The command-line demonstration connects aggregate reports to recordings, annotations, and individual model decisions.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{../figures/statement-question.pdf}
+    \caption{Pitch contours for statement and question readings of
+    \textit{we have a problem}, recorded by the same speaker
+    (\texttt{speaker\_0077\_qvs\_058}).}
+    \label{fig:statement-question}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{../figures/violence.pdf}
+    \caption{Pitch and relative intensity of \textit{violence} with and
+    without contrastive focus, from the same speaker
+    (\texttt{speaker\_0077\_cf\_005}). Intensity is relative to the
+    preceding speech within each recording. See
+    Appendix~\ref{app:acoustic-examples} for measurement details.}
+    \label{fig:contrastive-focus}
+\end{figure}
+
+\section{Related Work and Linguistic Motivation}
+StressTest evaluates sentence-stress interpretation
+\citep{yosha-etal-2026-stresstest}, and \citet{hardt-2026-audio} tests
+prosodic focus in semantic inference with \textit{only}. MSPB examines
+eight Mandarin prosodic tasks, including intonation, focus, syntactic
+disambiguation, and irony \citep{wang25v_interspeech}. ADU-Bench includes
+ambiguity handling in audio dialogue understanding
+\citep{gao-etal-2025-benchmarking}; ContraProST tests prosodic contrasts
+in translation using synthetic speech \citep{tsiamas-etal-2024-speech}.
+
+Ambiguity-Bench combines human English productions across four ambiguity
+types, separate requested and perceived annotations, same-speaker
+pairing, and evaluation of recordings outside contrasting pairs. Retaining
+both annotations parallels work on intended and perceived sarcasm
+\citep{plepi-flek-2021-perceived-intended-sarcasm,oprea-magdy-2020-isarcasm}.
+Resolved listener choices provide operational scoring labels without
+implying unanimity \citep{plank-2022-problem}. Following targeted testing
+\citep{ribeiro-etal-2020-beyond} and contrast-set evaluation
+\citep{gardner-etal-2020-evaluating}, the toolkit exposes contrast
+recovery, answer-order effects, and changes across input conditions.
+
+
+\section{Benchmark Construction}
+\label{sec:benchmark-construction}
+
+\subsection{Stimuli and Production}
+\label{sec:stimulus-construction}
+\label{sec:production-study}
+The 280 target sentences comprise 74 question--statement, 70 focus,
+71 sarcasm, and 65 attachment items: 160 corpus-derived and 120 newly
+authored. Most corpus items came from COCA's spoken and TV/movie
+sections \citep{davies2008coca}; their wording was preserved.
+Authors and GPT-5 prepared new sentences, two interpretation
+paraphrases per item, and a context for each reading. These readings
+need not exhaust a sentence's interpretations. Two linguistics PhD
+students reviewed all materials for grammaticality, plausible readings,
+clear paraphrases and contexts, and lexical cues favoring one reading.
+Targets were lowercased, with no final punctuation or marked stress.
+Appendices~\ref{app:stimulus-examples} and~\ref{app:construction-protocol}
+give examples and preparation details.
+
+RentAHuman speakers, screened at C1 or above, recorded each assigned
+sentence twice, once per requested reading. They saw the target,
+preceding and following context, and interpretation paraphrase, but
+recorded only the target and received no separate delivery instructions.
+They could replay and replace takes. Five collection rounds used the
+same hourly pay rate; requested readings were retained.
+
+\subsection{Perceptual Validation and Screening}
+\label{sec:perceptual-validation}
+An author screened all recordings with access to paired productions
+and production materials. Unusable recordings were excluded; noisy
+but understandable recordings retained a quality flag. Independent
+RentAHuman listeners, screened at C1 or above, heard isolated
+recordings without contexts or requested readings and never both
+members of a pair. They selected one of two paraphrases in randomized
+order or flagged a recording as unusable. Production participants
+were excluded; each listener completed at most one session. Only
+completed sessions passing at least two of three attention checks
+contributed judgments.
+
+Agreement between two listeners, or a majority among three after
+disagreement, resolved the initial label. An author reviewed disputed
+recordings in pairs, blind to production materials and participant
+judgments. Expert disagreement with the majority triggered a fourth
+listener: a 3--1 majority was retained and a 2--2 tie used the expert
+judgment. Further unusable recordings were excluded. The retained
+4,466 recordings from 124 speakers preserve requested and perceived
+readings, quality flags, and label provenance, including 42 researcher
+tiebreaks and two participant-consensus labels confirmed through
+researcher follow-up. These labels resolve a choice between the
+supplied paraphrases, rather than establishing a unique interpretation.
+
+\subsection{Contrast and Perception}
+\label{sec:contrast-perception}
+Both subsets use listener interpretations rather than production
+instructions, preserving the requested/perceived distinction
+\citep{oprea-magdy-2020-isarcasm}. \textbf{Contrast} contains 729
+same-speaker pairs (1,458 recordings) with the same lexical items
+and different validated readings: 603 instruction-aligned and 126
+reversed pairs. Evaluating both members tests
+contrast recovery beyond individual correctness
+\citep{gardner-etal-2020-evaluating,tsiamas-etal-2024-speech}.
+
+\textbf{Perception} contains the remaining 3,008 recordings: 1,504
+match the requested reading and 1,504 do not. They belong to pairs
+with the same perceived reading or lack a retained partner. If both
+productions are heard as statements, for example, both enter
+Perception and are scored as statements. Scoring against production
+instructions would penalize agreement with listeners when requested
+and perceived readings differ. Overall, 2,710/4,466 recordings (60.7\%)
+match the requested reading; Appendix~\ref{app:construction-protocol}
+reports category correspondence and coverage.
+
+\section{Benchmark and Evaluation Targets}
+\label{sec:benchmark-evaluation}
+
+\subsection{Release Contents}
+Each recording includes audio, a reference transcript, two candidate
+interpretations, requested and perceived readings, quality flags, and
+label provenance. Speaker-specific pair identifiers link productions
+of the same item; speakers and items may occur in both subsets.
+The release preserves encoded audio and recording hashes.
+Table~\ref{tab:recordings} gives recording counts.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Category & Contrast & Perception & Total\\
+\midrule
+\shortstack[l]{Question/\\statement} & 456 & 712 & 1,168\\
+Focus & 392 & 723 & 1,115\\
+Sarcasm & 458 & 674 & 1,132\\
+Attachment & 152 & 899 & 1,051\\
+\midrule
+Total & 1,458 & 3,008 & 4,466\\
+\bottomrule
+\end{tabular}
+\caption{Recording counts. Contrast comprises 729 same-speaker pairs.}
+\label{tab:recordings}
+\end{table}
+
+\subsection{Task and Measures}
+Models select one interpretation for each isolated recording under
+text-only, audio-only, and audio-plus-transcript conditions. All
+conditions include written instructions and interpretation options;
+audio-only omits the reference transcript. Models receive neither
+production contexts nor requested readings.
+
+We evaluate both option orders, mapping responses back to
+interpretations. \textbf{Recording accuracy} averages correctness
+across recordings and orders; \textbf{pair accuracy} requires both
+Contrast recordings correct within an order; \textbf{strict pair
+success} requires all four decisions correct. Pooled scores weight
+categories by recording or pair counts. Invalid, failed, and missing
+responses count as incorrect.
+
+Secondary reading-ID macro F1 averages F1 over two item-specific
+reading identifiers within each category, pooling orders, then
+averages categories equally. Invalid outputs count as false negatives.
+Because the identifiers' meanings vary across items, this score does
+not balance semantic classes such as questions and statements. For
+question--statement and sarcasm, we also use per-meaning recall and
+macro F1 with consistent semantic labels.
+
+\textbf{Answer-order agreement} measures whether valid responses in
+both orders select the same interpretation, with coverage reported;
+agreement may be consistently incorrect. Corrections and regressions
+compare valid text-only and audio-plus-transcript decisions for the
+same recording/order. Separately, the transcript comparison subtracts
+audio-only from audio-plus-transcript scores.
+
+Valid pair/order outcomes are both correct, \textbf{collapsed}
+(the same reading for both), or \textbf{reversed} (each other's
+validated reading). Strict success combines correctness, order
+robustness, and validity; it does not identify the source of failure.
+Appendix~\ref{app:baselines} gives guessing reference values and
+explains why exact-input response reuse makes text-only pair success
+structurally zero.
+
+\subsection{Balanced-80}
+The fixed Balanced-80 sample offers 40 same-speaker pairs: ten per
+category and one per speaker, selected from the earlier Core100
+participant-consensus Contrast pool. Both recordings required
+matching first-party consent evidence and no review or noise flags.
+Its selection script reproduces the historical selection
+(Appendix~\ref{app:construction-protocol}). Opaque identifiers link
+audio, transcripts, options, and visible answers; recruitment
+identifiers and demographics are omitted. The supplied order supports
+recording and pair accuracy; order diagnostics require reversed
+options as well. Results below use the full benchmark.
+
+\section{Model Evaluation}
+\label{sec:model-evaluation}
+We evaluate Qwen2-Audio-7B-Instruct, Voxtral-Mini-3B-2507,
+Qwen2.5-Omni-7B, Phi-4-multimodal-instruct, and GPT-Realtime-2.1
+zero-shot, without fine-tuning or demonstrations. Local models use
+mono 16\,kHz audio, greedy decoding, one beam, and at most 32 new
+tokens; Qwen2.5-Omni uses text output. GPT-Realtime-2.1 receives
+mono 24\,kHz PCM audio, minimal reasoning effort, a 256-token output
+limit, default API sampling, and a fresh connection without history.
+Manifests record checkpoint revisions, adapters, and runtime settings.
+
+Each model has 26,796 evaluation instances (4,466 recordings
+$\times$ three conditions $\times$ two orders). Identical visible
+inputs reuse saved responses, so these are not independent inference
+calls. We rescore the saved predictions under the partition in
+Section~\ref{sec:contrast-perception}, without changing recordings,
+labels, prompts, or predictions or running new inference. Analysis
+manifests record the partition rule, hashes, and scoring code.
+
+Models generate text despite the A/B instruction. Extraction accepts
+bare A/B or exact labelled option echoes after Unicode and whitespace
+normalization. Archived parser versions agree on this interpretation
+task (Appendix~\ref{app:construction-protocol}); invalid, failed, and
+missing responses are also reported separately.
+
+
+
+\section{System and Demonstration}
+\label{sec:system}
+
+\subsection{Architecture and User Workflows}
+The command-line toolkit separates request construction, model adapters,
+saved responses, and scoring (Figure~\ref{fig:system-workflow}).
+Adapters format the permitted inputs; human labels and pairing metadata
+enter only scoring. Request identifiers and configuration manifests
+connect predictions to their inputs and allow analysis without rerunning
+inference.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{../figures/system_workflow.pdf}
+    \caption{Inference and analysis workflow. Human labels and pairing
+    metadata enter scoring directly. Analysis can also start from saved
+    predictions.}
+    \label{fig:system-workflow}
+\end{figure}
+
+For a new model, researchers submit a JSONL file containing an
+\texttt{id} and an A/B \texttt{prediction} for each Balanced-80
+recording, then run \texttt{python score.py predictions.jsonl}.
+The scorer rejects missing, duplicate, unknown, and invalid entries
+before reporting recording accuracy, category accuracy, and both-correct
+pair accuracy in the supplied option order.
+
+For the five archived full-benchmark campaigns,
+\texttt{run\_analysis.py} with the \texttt{behavior} scope verifies
+saved exports, applies the current partition, and produces category,
+pair, answer-order, and input-condition diagnostics.
+\texttt{publish\_results.py} exports tables, figures, examples, and
+provenance manifests. Appendix~\ref{app:demo-reproduction} gives the
+commands, dependencies, and required campaign archives.
+
+\subsection{Demonstration Walkthrough}
+Starting from \texttt{summary.csv}, a researcher investigates a low pair
+score through \texttt{category\_results.csv}, then opens
+\textit{we ran away from violence}
+(\texttt{speaker\_0077\_cf\_005}) in
+\texttt{example\_pairs.json}. The entry links both recordings,
+interpretation paraphrases, requested and perceived readings, and saved
+predictions. Table~\ref{tab:demo-pair} shows GPT-Realtime-2.1's audio-only
+decisions, mapped to the same interpretations after answer-order reversal.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lll}
+\toprule
+Human focus & Order 1 & Order 2\\
+\midrule
+\textit{running away} & violence & violence\\
+\textit{violence} & \textbf{violence} & running away\\
+\bottomrule
+\end{tabular}
+\caption{Saved GPT-Realtime-2.1 audio-only predictions. Entries name
+the contrasted constituent; bold marks a correct decision. Order 2
+reverses the displayed interpretation options.}
+\label{tab:demo-pair}
+\end{table}
+
+Order 1 collapses the contrast onto \textit{violence}; Order 2 reverses
+both validated readings. One correct decision therefore yields no pair
+success. The metadata also identifies the running-away-focus recording
+as noisy but understandable. The researcher next selects the same
+speaker's \textit{we have a problem} pair: the same model and input
+condition recover both readings in both orders. This walkthrough connects
+aggregate results to contrasting outcomes and their annotation provenance;
+it does not establish which acoustic cues caused either prediction.
+
+
+% Source: results/derived/perceived-contrast-v1; no new inference.
+\section{Results and Diagnostic Cases}
+\label{sec:results}
+
+Table~\ref{tab:contrast-results} reports recording accuracy, pair accuracy,
+and strict success on all 729 Contrast pairs. All five models score
+higher with audio alone than with audio plus the transcript.
+GPT-Realtime-2.1 reaches 63.6\% accuracy, 33.2\% pair accuracy, and
+22.1\% strict success with audio alone. Its question--statement
+accuracy is 85.6\%, with 61.0\% strict success; focus accuracy is 53.1\%,
+with 3.6\% strict success. Question--statement pairs account for
+139 of its 161 strict successes.
+
+\begin{table*}[t]
+\centering
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Audio + transcript} & \multicolumn{3}{c}{Audio only} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & Accuracy & Pair & Strict & Accuracy & Pair & Strict \\
+\midrule
+Qwen2-Audio & 53.3 & 7.9 & 1.1 & 54.6 & 11.7 & 2.6 \\
+Voxtral Mini & 52.9 & 8.4 & 2.3 & 55.9 & 14.7 & 5.5 \\
+Qwen2.5-Omni & 53.8 & 9.5 & 3.8 & 58.2 & 18.9 & 11.5 \\
+Phi-4 & 51.9 & 7.5 & 0.3 & 52.2 & 11.0 & 1.2 \\
+GPT-Realtime-2.1 & 52.6 & 8.3 & 1.6 & 63.6 & 33.2 & 22.1 \\
+\bottomrule
+\end{tabular}
+\caption{Contrast results on a 0--100 scale. Recording accuracy pools
+2,916 recording/order decisions; pair accuracy pools 1,458 pair/order
+outcomes; strict success uses 729 pairs. Invalid outputs remain incorrect.
+All three measures weight categories by their sample sizes.}
+\label{tab:contrast-results}
+\end{table*}
+
+\paragraph{High accuracy without recovering both meanings.}
+Perception text-only accuracy ranges from 71.2\% to 87.3\%, but its
+question--statement category contains 703 statements and nine questions.
+GPT-Realtime-2.1 selects \textit{statement} throughout: 98.7\% accuracy
+with zero question recall. Reading-ID macro F1 is also 98.7, while
+meaning-aligned macro F1 is 49.7, because the statement default contributes
+correct predictions to both item-specific reading-ID classes.
+Contrast and Perception contain different recordings, so their score
+difference does not isolate audio's contribution. Text-only Contrast
+pair success is structurally zero under exact-input response reuse.
+Appendix~\ref{app:additional-results} gives semantic recalls and
+secondary F1 comparisons.
+
+\paragraph{Collapsed contrasts and answer-order effects.}
+GPT-Realtime-2.1 audio-only recovers both readings in 484/1,458 pair/order
+outcomes (33.2\%), collapses them to the same reading in 888 (60.9\%),
+and reverses them in 86 (5.9\%); all outputs are valid.
+Phi-4 with audio plus transcript has 27.6\% answer-order agreement among
+1,424 recordings valid in both orders, with 38/2,916 invalid decisions
+(1.3\%). These diagnostics distinguish contrast collapse, order
+sensitivity, and invalid outputs within strict-success failures.
+
+\paragraph{Matched input changes.}
+Adding audio to the same transcript corrects 189 GPT-Realtime-2.1
+text-only decisions and regresses 114 on Contrast; all 2,916 matched
+recording/order comparisons are valid. This comparison holds the
+recordings fixed and differs from adding a transcript to audio.
+Reported differences are descriptive: repeated speakers, items, and
+reused responses make decisions dependent and do not establish
+statistical rankings.
+
+% ===== CONCLUSION REPLACEMENT =====
+\section{Conclusion}
+Ambiguity-Bench connects human speech, separate requested and perceived
+readings, and reproducible evaluation across input conditions and answer
+orders. Contrast tests recovery of both listener-selected readings in
+same-speaker pairs; Perception retains usable recordings outside those
+pairs. The results show why individual correctness should be assessed
+alongside contrast recovery, answer-order agreement, and output validity.
+The demonstration traces aggregate scores to recordings, human labels,
+and saved decisions, helping researchers identify concrete failures for
+further investigation. These measures characterize agreement with
+listeners and observable model behavior; they do not establish which
+acoustic cues caused a decision or how a model represents meaning.
+
+
+\section*{Limitations}
+The data are elicited English speech, limiting generalization to
+spontaneous conversation and other languages. Resolved labels summarize
+a small number of choices between two supplied paraphrases, without an
+ambiguous, neither, or uncertain response; they do not capture the full
+distribution of interpretations. Paired expert review can inform labels
+and thus Contrast membership. Same-speaker pairing controls speaker
+identity and lexical items, but does not isolate particular acoustic
+cues. Repeated speakers, items, option orders, and cached responses
+create dependence; the API campaign samples one response per distinct
+request. Small differences in descriptive scores do not establish
+model rankings.
+
+\section*{Ethical Considerations}
+Production and perception participants were paid hourly. Voice
+recordings can reveal identity despite pseudonymized metadata; access
+and redistribution must follow participant permissions and applicable
+licenses. Balanced-80 selection requires matching first-party consent
+evidence for both recordings in each pair.
+% TODO before submission: confirm exact pay amounts/currencies,
+% recording and redistribution consent for the full corpus, applicable
+% review/approval details, and separate code/data licenses and release URLs.
+% Balanced-80 consent filtering does not establish full-corpus consent.
+
+
+\clearpage
+\bibliography{references}
+
+\appendix
+% ===== stimulus_examples_appendix.tex (included here for single-file replacement) =====
+% Insert after the paper's existing \appendix command.
+\section{Example Stimuli and Production Contexts}
+\label{app:stimulus-examples}
+
+The examples below reproduce written production materials for one item
+from each category. Speakers saw the preceding context, target sentence,
+following context, and reading paraphrase, and recorded only the target
+sentence. The contexts and requested reading were withheld from the
+perception task. The same target sentence was used for both readings.
+
+\subsection{Question--statement distinctions}
+\noindent\textbf{Item:} \texttt{qvs\_058}.
+\textbf{Target sentence:} \textit{we have a problem}.
+\begin{description}
+\item[Reading 1.] The speaker states that a serious difficulty exists.
+
+\textit{Context before:} The main system has failed, and the backup will not start.
+
+\textit{Context after:} Unless it is repaired quickly, the entire operation will stop.
+\item[Reading 2.] The speaker asks with alarm whether a serious difficulty exists.
+
+\textit{Context before:} I assumed the warning lights were routine, but the technician says the main system has failed.
+
+\textit{Context after:} The backup has also stopped responding.
+\end{description}
+
+\subsection{Contrastive focus}
+\noindent\textbf{Item:} \texttt{cf\_005}.
+\textbf{Target sentence:} \textit{we ran away from violence}.
+\begin{description}
+\item[Reading 1.] The speakers ran away from violence rather than responding to it in some other way.
+
+\textit{Context before:} We did not confront the violence or remain where we were.
+
+\textit{Context after:} Leaving was the action we chose.
+\item[Reading 2.] The speakers ran away from violence rather than from some other danger or condition.
+
+\textit{Context before:} We were not escaping poverty or bad weather.
+
+\textit{Context after:} Violence was the danger that drove us away.
+\end{description}
+
+\subsection{Sarcasm}
+\noindent\textbf{Item:} \texttt{sar\_001}.
+\textbf{Target sentence:} \textit{nice work}.
+\begin{description}
+\item[Reading 1.] The speaker genuinely praises the listener’s work.
+
+\textit{Context before:} The report came back without a single correction. You finished it early too.
+
+\textit{Context after:} Keep this standard up and you will do well here.
+\item[Reading 2.] The speaker sarcastically criticizes the listener’s poor work.
+
+\textit{Context before:} The report came back covered in corrections. You missed the deadline too.
+
+\textit{Context after:} Fix it before anyone else has to read it.
+\end{description}
+
+\subsection{Syntactic attachment}
+\noindent\textbf{Item:} \texttt{syn\_003}.
+\textbf{Target sentence:} \textit{someone wants an object in my room}.
+\begin{description}
+\item[Reading 1.] Someone wants an object to be placed in the speaker’s room.
+
+\textit{Context before:} The decorator thinks my nearly empty room needs one more piece of furniture.
+
+\textit{Context after:} Tomorrow, we will carry a lamp or chair into it.
+\item[Reading 2.] Someone wants an object that is currently located in the speaker’s room.
+
+\textit{Context before:} Several valuable objects are being stored in my room, and someone has requested one of them.
+
+\textit{Context after:} We will inspect the items already there to determine which one they want.
+\end{description}
+
+
+% ===== baselines_appendix.tex (included here for single-file replacement) =====
+\section{Reference Guessing Processes}
+\label{app:baselines}
+
+Reference values for pair success depend on the response process.
+Table~\ref{tab:guessing-processes} assumes complete Contrast pairs with
+different validated readings and valid binary responses throughout.
+Pair accuracy is evaluated within an option order; strict success
+requires both recordings to be correct in both orders.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{0.43\linewidth}rrr}
+\toprule
+Response process & Record & Pair & Strict\\
+\midrule
+Four independent fair guesses & 50 & 25 & 6.25\\
+Two independent fair guesses, preserved across orders & 50 & 25 & 25\\
+One fixed reading for both recordings & 50 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\caption{Expected accuracy percentages under explicit guessing
+processes. These are mathematical reference values, not significance
+thresholds or chance values for macro F1.}
+\label{tab:guessing-processes}
+\end{table}
+
+In the first process, strict success has probability
+$(1/2)^4=1/16$. In the second, the two guesses are made for the
+recordings and preserved after option reversal, so strict success has
+probability $(1/2)^2=1/4$. Assigning one fixed interpretation to both
+recordings instead yields one correct decision per pair and no pair
+successes.
+
+Under the evaluation's exact-input response reuse, both recordings in
+a Contrast pair share the same text-only response within each option
+order. Text-only pair success is therefore structurally zero, including
+when API generation itself is stochastic. This is a consequence of
+the input and reuse protocol, rather than independent evidence of an
+interpretation failure.
+
+
+% ===== demo_reproduction_appendix.tex (included here for single-file replacement) =====
+\section{Reproducing the Demonstration}
+\label{app:demo-reproduction}
+
+\paragraph{Balanced-80.}
+The public dataset repository provides \texttt{score.py} and
+\texttt{data/test.parquet}:\footnote{\url{https://huggingface.co/datasets/oruk/ambiguity-bench-balanced-80}}
+The scorer requires \texttt{pyarrow}. Each line of the prediction file
+contains a recording identifier and an uppercase A/B answer:
+\begin{verbatim}
+{"id":"<recording id>","prediction":"A"}
+\end{verbatim}
+From the downloaded dataset directory, run:
+\begin{verbatim}
+python score.py predictions.jsonl
+\end{verbatim}
+The optional \texttt{--data} argument selects another copy of the
+reference Parquet file. The output reports recording and pair counts,
+recording accuracy, both-correct pair accuracy, and category accuracy.
+This command evaluates the supplied option order.
+
+\paragraph{Full saved-run analysis.}
+The experiment repository contains the offline analysis and report
+exporter.\footnote{\url{https://github.com/iambusra/ambiguity-bench-model-experiments}}
+Reproducing the five archived campaigns requires Python 3.11 or later
+and the four export archives named in the repository documentation.
+This workflow requires access to those campaign exports, which are
+separate from the public Balanced-80 files.
+Place these under \texttt{analysis-input/}, retaining the documented
+filenames and Realtime subdirectory. Choose new output directories
+and run from the repository root:
+\begingroup
+\footnotesize
+\begin{verbatim}
+python analysis_tools/error_analysis/run_analysis.py \
+  --repository . \
+  --archive-root analysis-input \
+  --scope behavior --partition perceived \
+  --workspace demo/perceived
+
+python analysis_tools/error_analysis/publish_results.py \
+  --workspace demo/perceived \
+  --out demo/report
+\end{verbatim}
+\endgroup
+The behavioral analysis uses only the Python standard library.
+Figure generation additionally requires NumPy and Matplotlib; passing
+\texttt{--no-figures} to the exporter omits that step. Neither command
+runs model inference or downloads audio.
+
+The exported reports include \texttt{summary.csv},
+\texttt{category\_results.csv}, \texttt{behavior\_diagnostics.json}, and
+\texttt{example\_pairs.json}. Partition and publication manifests record
+membership changes and source hashes. The saved examples include both
+introduction pairs, their human annotations, and the model decisions
+used in Table~\ref{tab:demo-pair}. Audio playback requires the dataset
+recordings; the example JSON file contains metadata and predictions.
+
+
+% ===== additional_results_appendix.tex (included here for single-file replacement) =====
+\section{Additional Evaluation Results}
+\label{app:additional-results}
+
+% Insert inside Appendix D (Additional Evaluation Results), not as a new section.
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=\textwidth]{../figures/perceived-contrast-v1/transcript_delta.pdf}
+    \caption{Change in reading-ID macro F1 when the reference transcript
+    is added to audio: $\Delta F_1=F_1(A+T)-F_1(A)$. Values are points on
+    a 0--100 scale; positive values favor the transcript condition.
+    Both option orders are pooled. Reading identifiers have item-specific
+    meanings, so these deltas are a secondary descriptive comparison,
+    rather than a measure balanced across semantic classes.}
+    \label{fig:transcript-delta}
+\end{figure*}
+
+Figure~\ref{fig:transcript-delta} compares audio plus transcript with
+audio alone, pooling both option orders. On Contrast question--statement
+pairs, reading-ID macro F1 decreases for all five models by 2.6--34.9
+points; on Perception question--statement recordings it increases by
+1.2--17.5 points. Other categories show mixed directions. These are
+secondary descriptive scores: item-specific reading identifiers do not
+balance semantic classes. Their changes do not establish whether a
+model ignores prosody or which cues caused its decisions.
+
+
+These results use the same 729-pair Contrast partition and 3,008
+Perception recordings as the main text. Figures~\ref{fig:contrast-perception}
+and~\ref{fig:contrast-input-conditions} retain the secondary reading-ID
+F1 summaries. Their identifiers have item-specific meanings; in particular,
+macro F1 over these identifiers does not balance questions against
+statements or genuine against sarcastic readings. Overall category-macro
+F1 averages the four category scores equally, whereas the pooled accuracy
+and pair measures in Table~\ref{tab:contrast-results} weight categories
+by their sample sizes.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{../figures/perceived-contrast-v1/contrast_perception.pdf}
+    \caption{Reading-ID macro F1 by category with audio plus the
+    reference transcript, pooling both option orders. Invalid outputs
+    remain false negatives for their reference class.}
+    \label{fig:contrast-perception}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{../figures/perceived-contrast-v1/input_conds.pdf}
+    \caption{Contrast results across input conditions: category-macro
+    reading-ID F1 (top) and strict pair success (bottom). These are
+    descriptive point estimates of different measures. Text-only pair
+    success is structurally zero under exact-input response reuse.}
+    \label{fig:contrast-input-conditions}
+\end{figure}
+
+\begin{table*}[t]
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Model & Input & Agreement (\%) & Valid both orders & Invalid decisions\\
+\midrule
+Qwen2-Audio & Audio + transcript & 70.2 & 1442 & 16 \\
+ & Audio only & 54.1 & 1446 & 15 \\
+Voxtral Mini & Audio + transcript & 80.2 & 1422 & 53 \\
+ & Audio only & 75.9 & 1438 & 27 \\
+Qwen2.5-Omni & Audio + transcript & 87.6 & 1456 & 2 \\
+ & Audio only & 80.5 & 1458 & 0 \\
+Phi-4 & Audio + transcript & 27.6 & 1424 & 38 \\
+ & Audio only & 38.7 & 1378 & 87 \\
+GPT-Realtime-2.1 & Audio + transcript & 86.1 & 1458 & 0 \\
+ & Audio only & 77.1 & 1458 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Contrast answer-order agreement and output validity.
+Agreement uses only recordings with valid responses in both orders;
+its coverage is the valid-both count out of 1,458 recordings. Invalid
+decisions are counted out of 2,916 recording/order decisions.
+Agreement can include consistently incorrect predictions.}
+\label{tab:order-validity}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrr}
+\toprule
+Category & Subset & First & Second\\
+\midrule
+Question/statement & Contrast & 228 & 228\\
+Question/statement & Perception & 9 & 703\\
+Genuine/sarcastic & Contrast & 229 & 229\\
+Genuine/sarcastic & Perception & 497 & 177\\
+\bottomrule
+\end{tabular}
+\caption{Semantic label supports, counting recordings. First and second
+refer to the readings in the category name, rather than to item-specific
+reading identifiers. Each recording contributes two order decisions.}
+\label{tab:semantic-supports}
+\end{table}
+
+Meaning-aligned scores use consistent semantic labels across items.
+Tables~\ref{tab:semantic-contrast} and~\ref{tab:semantic-perception}
+report both class recalls and macro F1; invalid responses remain false
+negatives for the reference class.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+& & \multicolumn{3}{c}{Question--statement} & \multicolumn{3}{c}{Sarcasm}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & Input & Q recall & S recall & F1 & G recall & S recall & F1\\
+\midrule
+Qwen2-Audio & Text only & 11.6 & 88.4 & 41.4 & 86.2 & 10.9 & 40.6 \\
+ & Audio + transcript & 28.5 & 88.6 & 54.7 & 86.7 & 15.9 & 44.3 \\
+ & Audio only & 54.8 & 67.3 & 61.0 & 59.6 & 42.4 & 50.9 \\
+Voxtral Mini & Text only & 10.1 & 89.9 & 40.5 & 89.5 & 10.5 & 40.7 \\
+ & Audio + transcript & 18.6 & 98.7 & 50.8 & 98.0 & 2.0 & 35.1 \\
+ & Audio only & 33.1 & 98.0 & 61.5 & 93.0 & 10.3 & 41.6 \\
+Qwen2.5-Omni & Text only & 1.5 & 98.5 & 34.7 & 88.0 & 12.0 & 41.6 \\
+ & Audio + transcript & 24.8 & 96.3 & 54.7 & 92.6 & 8.5 & 39.9 \\
+ & Audio only & 49.8 & 93.0 & 70.0 & 81.0 & 25.3 & 49.2 \\
+Phi-4 & Text only & 5.0 & 95.0 & 37.3 & 96.3 & 3.7 & 36.4 \\
+ & Audio + transcript & 38.2 & 73.5 & 54.8 & 63.5 & 37.6 & 50.1 \\
+ & Audio only & 48.0 & 71.9 & 59.7 & 76.2 & 24.9 & 47.1 \\
+GPT-Realtime-2.1 & Text only & 0.0 & 100.0 & 33.3 & 79.9 & 20.1 & 45.1 \\
+ & Audio + transcript & 3.5 & 100.0 & 37.1 & 76.0 & 30.3 & 50.6 \\
+ & Audio only & 78.7 & 92.5 & 85.6 & 59.2 & 49.3 & 54.1 \\
+\bottomrule
+\end{tabular}
+\caption{Contrast meaning-aligned recall and macro F1 on a 0--100
+scale, pooling both option orders. Q/S refer to question/statement in
+the first group; G/S refer to genuine/sarcastic in the second. F1
+averages the two semantic classes within each category.}
+\label{tab:semantic-contrast}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+& & \multicolumn{3}{c}{Question--statement} & \multicolumn{3}{c}{Sarcasm}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & Input & Q recall & S recall & F1 & G recall & S recall & F1\\
+\midrule
+Qwen2-Audio & Text only & 5.6 & 88.7 & 47.3 & 91.8 & 25.4 & 59.9 \\
+ & Audio + transcript & 11.1 & 89.3 & 48.2 & 92.0 & 32.8 & 63.8 \\
+ & Audio only & 44.4 & 71.6 & 43.5 & 73.6 & 59.6 & 65.2 \\
+Voxtral Mini & Text only & 5.6 & 85.6 & 46.3 & 91.4 & 26.6 & 59.7 \\
+ & Audio + transcript & 11.1 & 96.7 & 53.2 & 99.4 & 10.7 & 52.7 \\
+ & Audio only & 22.2 & 95.6 & 54.3 & 94.1 & 28.8 & 62.7 \\
+Qwen2.5-Omni & Text only & 0.0 & 97.7 & 49.1 & 89.7 & 52.5 & 72.4 \\
+ & Audio + transcript & 11.1 & 95.2 & 50.8 & 95.3 & 41.5 & 70.9 \\
+ & Audio only & 38.9 & 91.0 & 52.1 & 86.9 & 52.5 & 70.4 \\
+Phi-4 & Text only & 0.0 & 96.4 & 48.8 & 99.1 & 20.9 & 60.5 \\
+ & Audio + transcript & 27.8 & 70.3 & 42.2 & 71.2 & 44.4 & 57.3 \\
+ & Audio only & 44.4 & 68.6 & 42.3 & 83.4 & 41.8 & 63.2 \\
+GPT-Realtime-2.1 & Text only & 0.0 & 100.0 & 49.7 & 92.3 & 62.4 & 78.8 \\
+ & Audio + transcript & 5.6 & 100.0 & 55.0 & 88.1 & 67.5 & 77.7 \\
+ & Audio only & 77.8 & 89.5 & 54.9 & 77.8 & 77.4 & 74.1 \\
+\bottomrule
+\end{tabular}
+\caption{Perception meaning-aligned recall and macro F1 on a 0--100
+scale, pooling both option orders. Q/S refer to question/statement in
+the first group; G/S refer to genuine/sarcastic in the second. F1
+averages the two semantic classes within each category.}
+\label{tab:semantic-perception}
+\end{table*}
+
+
+% ===== construction_protocol_appendix.tex (included here for single-file replacement) =====
+\section{Construction and Evaluation Protocol Details}
+\label{app:construction-protocol}
+
+\subsection{Requested and Perceived Readings}
+Table~\ref{tab:requested-perceived} describes correspondence with
+production instructions. All 729 Contrast pairs are retained,
+including 126 whose perceived readings reverse the requested
+readings. Correspondence is descriptive and does not change the
+listener-selected evaluation target.
+
+\begin{table*}[t]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Category & Recordings & Requested match & Match (\%) & Aligned pairs & Reversed pairs\\
+\midrule
+Question/statement & 1,168 & 805 & 68.9 & 223 & 5\\
+Focus & 1,115 & 651 & 58.4 & 144 & 52\\
+Sarcasm & 1,132 & 727 & 64.2 & 195 & 34\\
+Attachment & 1,051 & 527 & 50.1 & 41 & 35\\
+\midrule
+Total & 4,466 & 2,710 & 60.7 & 603 & 126\\
+\bottomrule
+\end{tabular}
+\caption{Requested/perceived correspondence across all retained
+recordings, and alignment within Contrast pairs. A match is agreement
+with the production instruction, rather than an annotation reliability
+measure.}
+\label{tab:requested-perceived}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Category & Pairs & Items & Speakers\\
+\midrule
+Question/statement & 228 & 71/74 & 74\\
+Focus & 196 & 61/70 & 87\\
+Sarcasm & 229 & 65/71 & 96\\
+Attachment & 76 & 28/65 & 56\\
+\bottomrule
+\end{tabular}
+\caption{Contrast coverage. Items are covered/total authored or
+selected sentence items per category. Speaker counts overlap across
+categories and should not be summed.}
+\label{tab:contrast-coverage}
+\end{table}
+
+\subsection{Stimulus Preparation and Review}
+Experts selected corpus sentences from randomly sampled candidate
+pools. Most came from COCA's spoken and TV/movie sections, with
+additional material from its other sections and other corpora.
+Corpus wording was preserved. The authors wrote new sentences and
+used GPT-5 to suggest similar candidates, revising selected generated
+sentences where necessary.
+
+Interpretation paraphrases were prepared before contexts. Experts
+wrote examples for approximately 20 sentence items per ambiguity
+type, covering both readings; GPT-5 drafted most paraphrases from
+these examples. The same plain-language paraphrases served as
+interpretation options in human validation and model evaluation.
+Contexts were then created from scratch, guided by expert examples
+for the same items. Each reading received text before and after the
+target sentence to clarify interpretation and cue emphasis or emotion.
+Speakers received no separate delivery instructions. GPT-5 was used
+primarily through the API.
+
+Both reviewers were linguistics PhD students with master's degrees;
+one was an author. One was a native English speaker and the other had
+native-level English proficiency. Each checked every item once;
+revised materials were checked again. Review covered grammaticality,
+plausibility of both readings, clarity of paraphrases and contexts,
+familiar vocabulary, manageable length, and wording favoring one
+reading without audio. Approximately 40 items were rejected for
+implausible alternatives, difficult terminology, excessive length,
+or lexical cues. Reviewed materials were fixed before recording.
+
+\subsection{Collection Sessions}
+The production study requested native or native-like English
+proficiency and accepted RentAHuman participants screened at C1 or
+above. The first three rounds assigned 20 sentence pairs per
+participant (40 recordings); the final two assigned 60 pairs
+(120 recordings). Participants were paid at the same hourly rate
+across rounds and could replay and replace recordings before
+submission.
+
+Perception collection used three rounds, with 75 recordings per
+session in the first and 200 in each subsequent round. Listeners were
+paid hourly. Each session included three directed-choice attention
+checks and contributed judgments only if completed with at least two
+correct responses. Attachment recordings appeared first, shuffled
+within category; the remaining categories were shuffled together.
+Options were randomized. Listeners heard isolated recordings without
+production contexts or requested readings, never both members of a
+pair; production participants were excluded, and listeners could
+complete only one session.
+
+\subsection{Fixed Balanced-80 Selection}
+Balanced-80 was selected from the historical Core100
+participant-consensus Contrast pool. Eligibility required matching
+first-party consent evidence for both recordings and neither review
+flags nor noisy recordings. Within each category, eligible
+speaker-pair identifiers were ranked using SHA-256 with seed
+\texttt{oruk-ambiguity-bench-balanced-80-v1}; the first ten pairs were
+selected, with one pair from each of 40 speakers. The selection script
+reproduces this fixed sample from its historical source pool.
+
+Both recordings in a pair share the same option order, which varies
+deterministically across pairs. The shuffled release has 40 A and
+40 B answers. Its visible labels overlap its source pool; it is a
+compact evaluation sample rather than a held-out training partition.
+The full-benchmark five-model results do not include an additional
+Balanced-80 evaluation.
+
+\subsection{Saved Campaigns and Answer Extraction}
+The separate historical sarcastic/genuine classification diagnostic
+is excluded from the paper's main results. Original request
+identifiers and inference manifests are preserved alongside an
+analysis manifest recording partition rules, source hashes, and
+scoring code. Rescoring uses saved predictions and requires no new
+model inference.
+
+Archived campaigns used parser versions 1 and 2. Source comparison
+establishes identical behavior for the main interpretation task;
+their functional difference concerns the separate historical sarcasm
+diagnostic. Original parser versions and source hashes remain
+documented. Main-task extraction accepts bare A/B responses or exact
+labelled echoes of the corresponding option, with Unicode and
+whitespace normalization. Invalid, failed, and missing responses count
+as incorrect and are reported separately.
+
+\subsection{Acoustic Introduction Examples}
+\label{app:acoustic-examples}
+The two introduction figures describe individual productions from
+\texttt{speaker\_0077}. F0 was estimated with \texttt{librosa.pyin}
+at 16\,kHz, using 1,024-sample frames, 80-sample (5\,ms) hops, and a
+75--500\,Hz range. Default voiced/unvoiced decisions were retained,
+without interpolation or manual F0 correction. Gaps therefore remain
+where F0 was not estimated.
+
+The displayed \textit{violence} intervals are approximate boundaries
+from waveform/spectrogram inspection, without auditory verification:
+2.23--2.96\,s for the running-away-focus recording and
+2.17--2.89\,s for the violence-focus recording. Relative waveform
+level is $20\log_{10}(\mathrm{RMS})$, using 512-sample frames and
+80-sample hops, referenced to preceding speech within the same
+recording. This is uncalibrated amplitude, rather than sound-pressure
+level or perceived loudness. Elapsed time is preserved without time
+warping or duration normalization. The running-away-focus recording
+is flagged noisy but understandable; both recordings have
+participant-consensus labels. The figures illustrate production
+differences without identifying the cues responsible for model
+predictions.
+
+
+\end{document}

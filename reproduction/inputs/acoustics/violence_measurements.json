@@ -1,0 +1,48 @@
+{
+  "dataset_repo": "oruk/ambiguity-bench-release-candidate",
+  "dataset_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "split": "contrast",
+  "pair_id": "cf_005",
+  "speaker_id": "speaker_0077",
+  "transcript": "we ran away from violence",
+  "segmentation": "Approximate waveform/spectrogram boundaries; not forced aligned or auditorily checked.",
+  "pitch_method": "librosa.pyin; 16kHz; 1024-sample frames; 80-sample hops; 75\u2013500Hz; default voiced/unvoiced decisions; no interpolation or manual F0 correction.",
+  "level_method": "20log10(RMS), 512-sample frames, 80-sample hops; reference is RMS of preceding speech within the same recording. Uncalibrated amplitude, not SPL or direct perceived loudness.",
+  "comparison": "Descriptive comparison of two tokens; no inferential statistics. Original duration retained; no time warping.",
+  "measurements": [
+    {
+      "label": "r1",
+      "focus": "action",
+      "word_start_s": 2.23,
+      "word_end_s": 2.96,
+      "duration_s": 0.73,
+      "preceding_speech_start_s": 1.13,
+      "median_f0_hz": 128.33925385239033,
+      "mean_f0_hz": 128.8688685670856,
+      "word_rms_dbfs": -26.37424443336114,
+      "preceding_speech_rms_dbfs": -20.744845125170357,
+      "word_relative_rms_db": -5.629399308190784,
+      "csv": "cf_005_speaker_0077_r1.csv",
+      "recording_id": "91b4b3874e436f5a4d14175c959f1b15a6595120c1c0e7fa59cf2bb47ff52c29",
+      "audio_sha256": "6e90cfe7e8e806362c20459b837026df35a8bcba1508575b21b9598cbc90dca5",
+      "noise_flag": true
+    },
+    {
+      "label": "r2",
+      "focus": "violence",
+      "word_start_s": 2.17,
+      "word_end_s": 2.89,
+      "duration_s": 0.7200000000000002,
+      "preceding_speech_start_s": 1.18,
+      "median_f0_hz": 144.05594175765063,
+      "mean_f0_hz": 144.5109747078837,
+      "word_rms_dbfs": -21.263877431213658,
+      "preceding_speech_rms_dbfs": -20.378160559995074,
+      "word_relative_rms_db": -0.8857168712185839,
+      "csv": "cf_005_speaker_0077_r2.csv",
+      "recording_id": "3c0fa564f418a3319a0917ba7f987f5e3b2149572c8a69829d3629446b145521",
+      "audio_sha256": "c858ac2c0d0071b9a920b740b115110a9eaff2d3a0442d58db499dd67827ad2f",
+      "noise_flag": false
+    }
+  ]
+}

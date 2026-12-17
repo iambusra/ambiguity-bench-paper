@@ -1,0 +1,9 @@
+{
+  "name": "ambiguity-bench-model-experiments",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Optional offline figure rendering for the private sarcasm experiment archive",
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}

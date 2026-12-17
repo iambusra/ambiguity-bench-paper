@@ -1,0 +1,113 @@
+{
+  "partition": "perceived",
+  "audit": {
+    "schema_version": 1,
+    "partition": "perceived",
+    "rule": "A Contrast pair contains exactly two recordings with the same speaker, item, target text and interpretation options, and different validated perceived labels. Agreement with requested readings is not required. All other recordings belong to Perception.",
+    "recordings": 4466,
+    "before": {
+      "contrast": {
+        "recordings": 1206,
+        "speakers": 109,
+        "items": 216,
+        "pair_groups": 603,
+        "complete_pairs": 603,
+        "contrasting_pairs": 603,
+        "labels": {
+          "r1": 603,
+          "r2": 603
+        },
+        "categories": {
+          "contrastive_focus": 288,
+          "question_vs_statement": 446,
+          "sarcasm": 390,
+          "syntactic_attachment": 82
+        }
+      },
+      "perception": {
+        "recordings": 3260,
+        "speakers": 122,
+        "items": 280,
+        "pair_groups": 1675,
+        "complete_pairs": 1585,
+        "contrasting_pairs": 126,
+        "labels": {
+          "r1": 1803,
+          "r2": 1457
+        },
+        "categories": {
+          "contrastive_focus": 827,
+          "question_vs_statement": 722,
+          "sarcasm": 742,
+          "syntactic_attachment": 969
+        }
+      }
+    },
+    "after": {
+      "contrast": {
+        "recordings": 1458,
+        "speakers": 113,
+        "items": 225,
+        "pair_groups": 729,
+        "complete_pairs": 729,
+        "contrasting_pairs": 729,
+        "labels": {
+          "r1": 729,
+          "r2": 729
+        },
+        "categories": {
+          "contrastive_focus": 392,
+          "question_vs_statement": 456,
+          "sarcasm": 458,
+          "syntactic_attachment": 152
+        }
+      },
+      "perception": {
+        "recordings": 3008,
+        "speakers": 122,
+        "items": 279,
+        "pair_groups": 1549,
+        "complete_pairs": 1459,
+        "contrasting_pairs": 0,
+        "labels": {
+          "r1": 1677,
+          "r2": 1331
+        },
+        "categories": {
+          "contrastive_focus": 723,
+          "question_vs_statement": 712,
+          "sarcasm": 674,
+          "syntactic_attachment": 899
+        }
+      }
+    },
+    "eligible_contrast_pairs_under_perceived_rule": 729,
+    "recording_ids_unchanged": true,
+    "non_view_fields_unchanged": true,
+    "promoted_recording_ids_count": 252,
+    "demoted_recording_ids_count": 0,
+    "moved_recording_ids_count": 252,
+    "moved_speaker_pair_ids_count": 126
+  },
+  "helper_path": "REPOSITORY/irene-scripts/evaluation_partition.py",
+  "helper_sha256": "f913b3aaad677c4260ca068d5b6f90f1b91fe2f5d91874b58cacc67d1a8e0b5c",
+  "builder_sha256": "569c731488158dcf7569018642660301284d3ed4eb0a18f67afaa0f9296da961",
+  "arguments": {
+    "repository": "REPOSITORY/.",
+    "archive_root": "EXTERNAL/model_experiments_inputs",
+    "partition": "perceived"
+  },
+  "metadata_sha256": "8e8dfc3bdf3d3f78d03637b601c1f1c8d60f6745a9393cbf1b431e093e4c14b1",
+  "trials_sha256": "9c3252e733e0dfdb945ef04dd444e45b3707b01ca3627ac68b9af6f8c7b22f97",
+  "source_score_checks_partition": "historical",
+  "predictions_labels_and_request_identifiers_preserved": true,
+  "companion_sanitization": {
+    "bulk_membership_lists_removed": {
+      "/audit/promoted_recording_ids": 252,
+      "/audit/demoted_recording_ids": 0,
+      "/audit/moved_recording_ids": 252,
+      "/audit/moved_speaker_pair_ids": 126
+    },
+    "note": "Aggregate counts and source hashes retained; row-level membership stays with external dataset metadata."
+  }
+}

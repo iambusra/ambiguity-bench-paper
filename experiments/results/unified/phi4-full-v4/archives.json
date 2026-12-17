@@ -1,0 +1,24 @@
+{
+  "repository": "iambusra/ambiguity-bench-model-experiments",
+  "visibility": "private",
+  "release_tag": "unified-phi4-openai-pilot-2026-11-17",
+  "release_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/tag/unified-phi4-openai-pilot-2026-11-17",
+  "assets": [
+    {
+      "name": "phi4-full-results.zip",
+      "description": "Original complete Phi-4 full-run archive including raw receipts",
+      "bytes": 23678686,
+      "sha256": "309badcd4a61edf87a1d63d91ff1ff1a5c94321bd45f60c2f1f524866826e380",
+      "includes_raw_receipts": true,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-phi4-openai-pilot-2026-11-17/phi4-full-results.zip"
+    },
+    {
+      "name": "ambiguity-openai-pilot.zip",
+      "description": "Previously prepared and offline-tested 100-request GPT-Audio-1.5 CPU pilot package",
+      "bytes": 671047,
+      "sha256": "6b2023dc2d2c7033766e44b72d516bd21f4e1e90b654236248b8aeeaae893828",
+      "includes_raw_receipts": false,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-phi4-openai-pilot-2026-11-17/ambiguity-openai-pilot.zip"
+    }
+  ]
+}

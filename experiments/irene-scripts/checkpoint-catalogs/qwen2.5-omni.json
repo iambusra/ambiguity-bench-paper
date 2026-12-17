@@ -1,0 +1,92 @@
+{
+  "repo": "Qwen/Qwen2.5-Omni-7B",
+  "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+  "selection": "Root model/processor files only; no example media, training files in subfolders or duplicate adapter exports. Phi-4 speech/vision LoRA weights are embedded in its main checkpoint.",
+  "files": [
+    {
+      "name": "LICENSE",
+      "size": 11343,
+      "blob": "9b1dd49441cd594560125cc7d79e886d0816cd8f"
+    },
+    {
+      "name": "added_tokens.json",
+      "size": 579,
+      "blob": "4562256351969d3b68f81fd5623ae42a9c7fbb25"
+    },
+    {
+      "name": "chat_template.json",
+      "size": 1313,
+      "blob": "e696060ab7ab6e20f60e4e09b18e5da4c1830000"
+    },
+    {
+      "name": "config.json",
+      "size": 13186,
+      "blob": "633e1b2b157826cce16b51dee904750f02a7ac9c"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 74,
+      "blob": "1c1ac9d737684b833c80a438e30fc3ba53e89bd4"
+    },
+    {
+      "name": "merges.txt",
+      "size": 1671853,
+      "blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+    },
+    {
+      "name": "model-00001-of-00005.safetensors",
+      "size": 4985055504,
+      "blob": "5edb02fd7c98803239468375cc9dc1bff492865c2aa086b78f348597021d6cbc"
+    },
+    {
+      "name": "model-00002-of-00005.safetensors",
+      "size": 4991496800,
+      "blob": "7c99b55c6e5bc63fd4b19d4dc23cdc3ddac4b0101bb3c0958cc2b5d05c2bbafe"
+    },
+    {
+      "name": "model-00003-of-00005.safetensors",
+      "size": 4991496904,
+      "blob": "ad00c3ac296300db905934ed213c4077ff49b85d30c0099270c814e2c77ec812"
+    },
+    {
+      "name": "model-00004-of-00005.safetensors",
+      "size": 4969489824,
+      "blob": "152bc7d81441eaba22547d8d96c03d32dd592ce0e0e1d0e449347a4b23a532d3"
+    },
+    {
+      "name": "model-00005-of-00005.safetensors",
+      "size": 2425322160,
+      "blob": "b8b18276481ba8cdf4fe2c98ac4c7a2da6e0d1c8a51850d162a391760cb2b81e"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 233160,
+      "blob": "e8728f00dd29744bb14d7ed4f374c4f05c75b6c5"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 667,
+      "blob": "63c79f1c43bce173ab13d94096dea54b3688436f"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 832,
+      "blob": "8c2a71eaac0f526df324364d953503def113b7a1"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 11421870,
+      "blob": "8441917e39ae0244e06d704b95b3124795cec478e297f9afac39ba670d7e9d99"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 6469,
+      "blob": "22c6d3668a32e4fe6dc09331bff96e7cc3a2290f"
+    },
+    {
+      "name": "vocab.json",
+      "size": 2776833,
+      "blob": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  ]
+}

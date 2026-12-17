@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "task": "interpretation",
+  "fields": [
+    "recording_id",
+    "model",
+    "condition",
+    "order",
+    "prediction",
+    "status"
+  ],
+  "rows": 133980,
+  "models": [
+    {
+      "model": "qwen",
+      "archive": "qwen-voxtral-full-results.zip",
+      "archive_sha256": "7994ef526e41d42c51aee9ce50de6435a2d8da9d725a8387fa660670fa8bf3dc",
+      "member": "qwen/expanded-predictions.json",
+      "member_sha256": "4c8a6ccab0cd2b10bfc74b7f15a3ae8f66b2bc483213699d36f01cfd6b729efc",
+      "recordings": 4466,
+      "prediction_slots": 26796,
+      "output": "qwen.csv",
+      "output_sha256": "a36bbd2b8be69aeaeff5f21e16c7b961963396bb7f55481125d3692e7f917f93"
+    },
+    {
+      "model": "voxtral",
+      "archive": "qwen-voxtral-full-results.zip",
+      "archive_sha256": "7994ef526e41d42c51aee9ce50de6435a2d8da9d725a8387fa660670fa8bf3dc",
+      "member": "voxtral/expanded-predictions.json",
+      "member_sha256": "81d7e674b767ccfef21cd3ed61b20781f99cd77d8d4ec716087b845c855bcd40",
+      "recordings": 4466,
+      "prediction_slots": 26796,
+      "output": "voxtral.csv",
+      "output_sha256": "12a74df324e4b9d822e46401bc4b508612205dfc7264dce6e0a7a5b92c71dc8c"
+    },
+    {
+      "model": "qwen2.5-omni",
+      "archive": "qwen25-omni-full-results.zip",
+      "archive_sha256": "8645f7e28807b85cce0161ea79e5494884c18fe7aeda72dd033f61706d3f1364",
+      "member": "qwen2.5-omni/expanded-predictions.json",
+      "member_sha256": "8e402861a02596a84148331e1e4fd9fb886536a25b3132aacf120237b978c15f",
+      "recordings": 4466,
+      "prediction_slots": 26796,
+      "output": "qwen2.5-omni.csv",
+      "output_sha256": "2a3bcab135d53a1f12718fa621ed780988acdd66f9fd3b69db5c50a7246167f5"
+    },
+    {
+      "model": "phi4",
+      "archive": "phi4-full-results.zip",
+      "archive_sha256": "309badcd4a61edf87a1d63d91ff1ff1a5c94321bd45f60c2f1f524866826e380",
+      "member": "phi4/expanded-predictions.json",
+      "member_sha256": "5909ec5638f5e8f033450dbb3af50a729d921ef492e284f0fd82fd771d21a7cb",
+      "recordings": 4466,
+      "prediction_slots": 26796,
+      "output": "phi4.csv",
+      "output_sha256": "435eaf99348b2f3b731fac12167f089156f5f3e9695b5fe8a47bf3d0a2e956cf"
+    },
+    {
+      "model": "gpt-realtime-2.1",
+      "archive": "realtime-complete/realtime-complete-results.zip",
+      "archive_sha256": "6876b325f90c8501e03e1a005a3d4ced4bcd6659424664feab79cde05c084329",
+      "member": "gpt-realtime-2.1/expanded-predictions.json",
+      "member_sha256": "cc62d3fc640dc04a100006ad80b4b84dfbeb331295f39874168d3158640eb6b4",
+      "recordings": 4466,
+      "prediction_slots": 26796,
+      "output": "gpt-realtime-2.1.csv",
+      "output_sha256": "a1e862e282c0750b37655a3e1a78cc42984a26328118a584b9eab3a2efe09b7b"
+    }
+  ],
+  "source_dataset_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "data_revision_note": "Source request identity; no historical/current view membership is exported.",
+  "privacy": "No gold, transcripts, options, requested readings, recruitment data, or raw responses.",
+  "exporter_sha256": "ec17175b44363a1363a3272f0a2f00521bca155c674626fb9efe117a55ba454b"
+}

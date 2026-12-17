@@ -1,0 +1,56 @@
+{
+  "repository": "iambusra/ambiguity-bench-model-experiments",
+  "visibility": "private",
+  "release_tag": "unified-runs-2026-11-17",
+  "release_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/tag/unified-runs-2026-11-17",
+  "assets": [
+    {
+      "name": "qwen-voxtral-full-results.zip",
+      "description": "Original Qwen2-Audio/Voxtral exported predictions, scores and manifests",
+      "bytes": 3402128,
+      "sha256": "7994ef526e41d42c51aee9ce50de6435a2d8da9d725a8387fa660670fa8bf3dc",
+      "includes_raw_receipts": false,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-runs-2026-11-17/qwen-voxtral-full-results.zip"
+    },
+    {
+      "name": "qwen25-omni-full-results.zip",
+      "description": "Original complete Omni export including raw receipts",
+      "bytes": 22549547,
+      "sha256": "8645f7e28807b85cce0161ea79e5494884c18fe7aeda72dd033f61706d3f1364",
+      "includes_raw_receipts": true,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-runs-2026-11-17/qwen25-omni-full-results.zip"
+    },
+    {
+      "name": "phi4-pilot-fix2-results.zip",
+      "description": "Original completed Phi-4 retry pilot including raw receipts",
+      "bytes": 130174,
+      "sha256": "028a8480727297f81b2019d943ab92227220cbb81f33a88dcf5cad446c238fdd",
+      "includes_raw_receipts": true,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-runs-2026-11-17/phi4-pilot-fix2-results.zip"
+    },
+    {
+      "name": "bench-parallel-run.zip",
+      "description": "Exact Qwen2-Audio/Voxtral full-run deployment package",
+      "bytes": 729037,
+      "sha256": "4bd2525e847e3e34ddd1c7df7ff2be83b89b751a399db0469ba60e265a5f1ce4",
+      "includes_raw_receipts": false,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-runs-2026-11-17/bench-parallel-run.zip"
+    },
+    {
+      "name": "ambiguity-omni-full-phi4-retry.zip",
+      "description": "Qualified Omni full-run source and original Phi-4 pilot retry package",
+      "bytes": 1349800,
+      "sha256": "35a2825e2b7ffd05565ae1a54e4ae9e7f7dcb2ab376e5381458bc9e89340232d",
+      "includes_raw_receipts": false,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-runs-2026-11-17/ambiguity-omni-full-phi4-retry.zip"
+    },
+    {
+      "name": "ambiguity-phi4-full-run.zip",
+      "description": "Qualified Phi-4 full-run deployment package used by the active campaign",
+      "bytes": 713439,
+      "sha256": "001d26277b5ac0a98d6b4338e22dbeff9898191a411bc7bd8911b39c5356fcae",
+      "includes_raw_receipts": false,
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/unified-runs-2026-11-17/ambiguity-phi4-full-run.zip"
+    }
+  ]
+}

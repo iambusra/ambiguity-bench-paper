@@ -1,0 +1,2370 @@
+{
+  "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+  "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+  "scope": "Paper companion source and aggregate results; dataset metadata and raw observations excluded.",
+  "files": [
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "CLUSTER-RUN.md",
+      "destination_path": "CLUSTER-RUN.md",
+      "source_sha256": "8fb5453a4e34ab35a68773ef95e325bac6723576ec79469b8628333721fdb1b2",
+      "destination_sha256": "8fb5453a4e34ab35a68773ef95e325bac6723576ec79469b8628333721fdb1b2",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "CODE-MAP.md",
+      "destination_path": "CODE-MAP.md",
+      "source_sha256": "7e6ec9433469196c90f2ec814763607e3685dec63c86fa252fab2e2b3ab91d2e",
+      "destination_sha256": "7e6ec9433469196c90f2ec814763607e3685dec63c86fa252fab2e2b3ab91d2e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "REPRODUCIBILITY.md",
+      "destination_path": "REPRODUCIBILITY.md",
+      "source_sha256": "0e2f1e0e86ea142d5258a72a9970a99b706ba2dcc2c28a91365bc404868a57a2",
+      "destination_sha256": "8bbcc03acda3aa5af0522915d1bb248b4cda0bf90c07105dc610f71008821a83",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/README.md",
+      "destination_path": "analysis_tools/error_analysis/README.md",
+      "source_sha256": "9fda486612f9db485923944b79c6ca4823ef92bccd758a1d4e168beaae2d429b",
+      "destination_sha256": "a5b452e22d6fd7ec88588617eeb0d6953756797f42d022e597942e2435ebb1d4",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/analyze_cues.py",
+      "destination_path": "analysis_tools/error_analysis/analyze_cues.py",
+      "source_sha256": "8a61d5b5213f9db4c76719c9496912726deaa517276f186d0e7f38191ea9b954",
+      "destination_sha256": "8a61d5b5213f9db4c76719c9496912726deaa517276f186d0e7f38191ea9b954",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/behavior/analyze_behavior.py",
+      "destination_path": "analysis_tools/error_analysis/behavior/analyze_behavior.py",
+      "source_sha256": "bf720a72f53f86cafebe209007519feb53239263f99bda8d0ffa50c72c686f30",
+      "destination_sha256": "bf720a72f53f86cafebe209007519feb53239263f99bda8d0ffa50c72c686f30",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/compute_f1.py",
+      "destination_path": "analysis_tools/error_analysis/compute_f1.py",
+      "source_sha256": "964f04718d29754e42da297f80944e9bccdf5e6c421bc910d9c3c471ff45beb8",
+      "destination_sha256": "964f04718d29754e42da297f80944e9bccdf5e6c421bc910d9c3c471ff45beb8",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/data/build_harmonized.py",
+      "destination_path": "analysis_tools/error_analysis/data/build_harmonized.py",
+      "source_sha256": "569c731488158dcf7569018642660301284d3ed4eb0a18f67afaa0f9296da961",
+      "destination_sha256": "ec17ad6f2ea529fe2e20f726fbeadc44b0f6ef299833a73140627aac27ff5bc8",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/attachment-focus/focus_target_summary.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/attachment-focus/focus_target_summary.py",
+      "source_sha256": "f8e436349a1c20417007f695a37d994fb2f76d6bba2073f7c4f8b5baf13a2bb2",
+      "destination_sha256": "f8e436349a1c20417007f695a37d994fb2f76d6bba2073f7c4f8b5baf13a2bb2",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/attachment-focus/focus_targets.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/attachment-focus/focus_targets.py",
+      "source_sha256": "825f3878d27feb8deffb49b44a79788aa32da94912696453ae1fb00203d87baf",
+      "destination_sha256": "825f3878d27feb8deffb49b44a79788aa32da94912696453ae1fb00203d87baf",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/cross-model/analyze.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/cross-model/analyze.py",
+      "source_sha256": "031340012a4b9b81930477d48e0f2348aee9c36b44f21d1f2dd53a6b9273325f",
+      "destination_sha256": "031340012a4b9b81930477d48e0f2348aee9c36b44f21d1f2dd53a6b9273325f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/cross-model/conditional.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/cross-model/conditional.py",
+      "source_sha256": "b98008063c4a4a9185a1a1a133c4c4724ec02a09fe970a3ebba68857a244460e",
+      "destination_sha256": "b98008063c4a4a9185a1a1a133c4c4724ec02a09fe970a3ebba68857a244460e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/cross-model/rising_statements.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/cross-model/rising_statements.py",
+      "source_sha256": "6c6793c06504dcba7c38c2a1871832532d8f76b474db7ff9b8531a0a395d89eb",
+      "destination_sha256": "6c6793c06504dcba7c38c2a1871832532d8f76b474db7ff9b8531a0a395d89eb",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/question/analyze.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/question/analyze.py",
+      "source_sha256": "e23ef4b4da8b8384defa7bfe28f55b951722b720eb5ea311ceed62469da53055",
+      "destination_sha256": "e23ef4b4da8b8384defa7bfe28f55b951722b720eb5ea311ceed62469da53055",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/question/matched_patterns.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/question/matched_patterns.py",
+      "source_sha256": "18333b4b0c3a5eef98087b8e34507b0becad55872cf801aeb57bed73c5029b13",
+      "destination_sha256": "18333b4b0c3a5eef98087b8e34507b0becad55872cf801aeb57bed73c5029b13",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/sarcasm/analyze_same_meaning_pairs.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/sarcasm/analyze_same_meaning_pairs.py",
+      "source_sha256": "26ee29f19a89a69706bebc99ccc69de2d58827ac57decc8c3c00353ab7e44ce9",
+      "destination_sha256": "26ee29f19a89a69706bebc99ccc69de2d58827ac57decc8c3c00353ab7e44ce9",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/patterns-existing/sarcasm/analyze_sarcasm_patterns.py",
+      "destination_path": "analysis_tools/error_analysis/patterns-existing/sarcasm/analyze_sarcasm_patterns.py",
+      "source_sha256": "73cf11553db01114062df8b7d1f9e5ccf856102e4aecebe23e8970a230f763b7",
+      "destination_sha256": "73cf11553db01114062df8b7d1f9e5ccf856102e4aecebe23e8970a230f763b7",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/prepare_support.py",
+      "destination_path": "analysis_tools/error_analysis/prepare_support.py",
+      "source_sha256": "22f808587d117d3f0585eeee5bec833b90b2bb1d97a6a41b0a55709e324e4a87",
+      "destination_sha256": "22f808587d117d3f0585eeee5bec833b90b2bb1d97a6a41b0a55709e324e4a87",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/publish_results.py",
+      "destination_path": "analysis_tools/error_analysis/publish_results.py",
+      "source_sha256": "715a43c59052d76299732954bda95c3e305f44339ec16c244833b2cc072d6058",
+      "destination_sha256": "715a43c59052d76299732954bda95c3e305f44339ec16c244833b2cc072d6058",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/requirements-exploratory.txt",
+      "destination_path": "analysis_tools/error_analysis/requirements-exploratory.txt",
+      "source_sha256": "3f40579e8aa19cc27a8766f2867035c008ca79c7ce8bdf25f62b52cc7998c05d",
+      "destination_sha256": "3f40579e8aa19cc27a8766f2867035c008ca79c7ce8bdf25f62b52cc7998c05d",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/requirements.txt",
+      "destination_path": "analysis_tools/error_analysis/requirements.txt",
+      "source_sha256": "99f43573522565d7c480efd1f954892948033915df6a4e685327e995d3396eb6",
+      "destination_sha256": "99f43573522565d7c480efd1f954892948033915df6a4e685327e995d3396eb6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/run_analysis.py",
+      "destination_path": "analysis_tools/error_analysis/run_analysis.py",
+      "source_sha256": "dc4b2d2aeba1ef1867a24a18daaf47b1720e4d48c73a8020f54f50afc5fede3b",
+      "destination_sha256": "9065ce8296c1448561e010930ef513e222051ca93b80eb4f729a29ef716e3b61",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/source-provenance.json",
+      "destination_path": "analysis_tools/error_analysis/source-provenance.json",
+      "source_sha256": "462a1c041f2085461959add098b80472ee2c0b4807afc770b8312c649411c6e4",
+      "destination_sha256": "462a1c041f2085461959add098b80472ee2c0b4807afc770b8312c649411c6e4",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/test_prepare_support.py",
+      "destination_path": "analysis_tools/error_analysis/test_prepare_support.py",
+      "source_sha256": "9b0ebe48cbc9e5014082283b62ff0308054a0ccf5a7afd8c8e0bac2908bbffc9",
+      "destination_sha256": "9b0ebe48cbc9e5014082283b62ff0308054a0ccf5a7afd8c8e0bac2908bbffc9",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/test_publish_results.py",
+      "destination_path": "analysis_tools/error_analysis/test_publish_results.py",
+      "source_sha256": "79a99586afe738e95493af892b6e31c0bc78ae9d4a0f5fb93c5e51b6975a0b7f",
+      "destination_sha256": "79a99586afe738e95493af892b6e31c0bc78ae9d4a0f5fb93c5e51b6975a0b7f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/test_run_analysis.py",
+      "destination_path": "analysis_tools/error_analysis/test_run_analysis.py",
+      "source_sha256": "d01b26f2eefce009134fb67b8084fc348d43605d0b1b5daa48f3123ead7aeb5f",
+      "destination_sha256": "d01b26f2eefce009134fb67b8084fc348d43605d0b1b5daa48f3123ead7aeb5f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "analysis_tools/error_analysis/validation.json",
+      "destination_path": "analysis_tools/error_analysis/validation.json",
+      "source_sha256": "5d7b2e6c68927f279108b95fedf1a80200b5d1f19b250dfcfa03368014e7dae3",
+      "destination_sha256": "5d7b2e6c68927f279108b95fedf1a80200b5d1f19b250dfcfa03368014e7dae3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/FULL-RUN.md",
+      "destination_path": "irene-scripts/FULL-RUN.md",
+      "source_sha256": "268d07fbbb3550fe400205f237055a873083753b7c38cabf92d72a568f5c1238",
+      "destination_sha256": "268d07fbbb3550fe400205f237055a873083753b7c38cabf92d72a568f5c1238",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/NEXT-MODELS.md",
+      "destination_path": "irene-scripts/NEXT-MODELS.md",
+      "source_sha256": "bccce97493aa03b31bf0e9fd8c753dc77b4cd4b400cef09ecdf5d26c57e014c1",
+      "destination_sha256": "bccce97493aa03b31bf0e9fd8c753dc77b4cd4b400cef09ecdf5d26c57e014c1",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/OMNI-FULL-AND-PHI4-RETRY.md",
+      "destination_path": "irene-scripts/OMNI-FULL-AND-PHI4-RETRY.md",
+      "source_sha256": "20895b21b1feaa5869a14ff5b189dbf6e35a0060c1228651f916047fe5775e36",
+      "destination_sha256": "20895b21b1feaa5869a14ff5b189dbf6e35a0060c1228651f916047fe5775e36",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/OPENAI-PILOT.md",
+      "destination_path": "irene-scripts/OPENAI-PILOT.md",
+      "source_sha256": "c1c0f3e0ec60f3a0272000870c311b9c385fc285b9e63131dbaf440053f33a09",
+      "destination_sha256": "c1c0f3e0ec60f3a0272000870c311b9c385fc285b9e63131dbaf440053f33a09",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/PARALLEL-RUN.md",
+      "destination_path": "irene-scripts/PARALLEL-RUN.md",
+      "source_sha256": "d65a1bdffdd8b6dfcbdc4ad24572ddf3722a46813d2ef5b06d93e49ab35f0b78",
+      "destination_sha256": "d65a1bdffdd8b6dfcbdc4ad24572ddf3722a46813d2ef5b06d93e49ab35f0b78",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/PARSER-EQUIVALENCE.md",
+      "destination_path": "irene-scripts/PARSER-EQUIVALENCE.md",
+      "source_sha256": "28ba331124a572cf9cce3ed1bd545b1ad46a1c01e5012fc0892e49a6d35784db",
+      "destination_sha256": "28ba331124a572cf9cce3ed1bd545b1ad46a1c01e5012fc0892e49a6d35784db",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/PHI4-FULL-RUN.md",
+      "destination_path": "irene-scripts/PHI4-FULL-RUN.md",
+      "source_sha256": "4ec554a94a93a2234d1c6f45c9b6f06a191074941747455bc9b184932a0e9427",
+      "destination_sha256": "4ec554a94a93a2234d1c6f45c9b6f06a191074941747455bc9b184932a0e9427",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/PILOT-FIX.md",
+      "destination_path": "irene-scripts/PILOT-FIX.md",
+      "source_sha256": "b32f7adcf2be71d54c8c8542507571035ee492b5bb79a198ab87731eeac6172d",
+      "destination_sha256": "b32f7adcf2be71d54c8c8542507571035ee492b5bb79a198ab87731eeac6172d",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/PREFLIGHT.md",
+      "destination_path": "irene-scripts/PREFLIGHT.md",
+      "source_sha256": "c5c4dd24878ddda351bc9b2a5cb104eecb86dd34143977e05fa0bd769f9d72d6",
+      "destination_sha256": "c5c4dd24878ddda351bc9b2a5cb104eecb86dd34143977e05fa0bd769f9d72d6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/README.md",
+      "destination_path": "irene-scripts/README.md",
+      "source_sha256": "5dd272b432793e10f8d0fa1e98c8d5ef3761bc1f8d8eba68768c96d193ef8eb6",
+      "destination_sha256": "5dd272b432793e10f8d0fa1e98c8d5ef3761bc1f8d8eba68768c96d193ef8eb6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/REALTIME-FULL-RUN.md",
+      "destination_path": "irene-scripts/REALTIME-FULL-RUN.md",
+      "source_sha256": "74cb484d07162e132b544e3fbe41e680901e4f26e413fbbf54d79f0ef0f0d5d4",
+      "destination_sha256": "74cb484d07162e132b544e3fbe41e680901e4f26e413fbbf54d79f0ef0f0d5d4",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/REALTIME-PILOT.md",
+      "destination_path": "irene-scripts/REALTIME-PILOT.md",
+      "source_sha256": "984b64241f966342d57c5d6a15d699cc5781327c9a8f89bebbce13e7904c8720",
+      "destination_sha256": "984b64241f966342d57c5d6a15d699cc5781327c9a8f89bebbce13e7904c8720",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/REALTIME-RUN.md",
+      "destination_path": "irene-scripts/REALTIME-RUN.md",
+      "source_sha256": "c54e5410c19e639d7fd035f1a400998875b3973635b3c425aa2541722ecb7569",
+      "destination_sha256": "c54e5410c19e639d7fd035f1a400998875b3973635b3c425aa2541722ecb7569",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/RESCORE-SAVED.md",
+      "destination_path": "irene-scripts/RESCORE-SAVED.md",
+      "source_sha256": "37318e6433b9be8816c3fe26473a657afaddf0d5281caed1f7aa9455506278f6",
+      "destination_sha256": "37318e6433b9be8816c3fe26473a657afaddf0d5281caed1f7aa9455506278f6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/VALIDATION.md",
+      "destination_path": "irene-scripts/VALIDATION.md",
+      "source_sha256": "c172dfd4f6b3b9ec0f6c76eb59458eb0a94a76db78ced4612f4a3fa65ac5a5d5",
+      "destination_sha256": "c172dfd4f6b3b9ec0f6c76eb59458eb0a94a76db78ced4612f4a3fa65ac5a5d5",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/analyze_full_results.py",
+      "destination_path": "irene-scripts/analyze_full_results.py",
+      "source_sha256": "35b77a75acf7cf0c3795bc16cab0d0deaf3f1c92434fc547fc21fe628a5fd7a6",
+      "destination_sha256": "35b77a75acf7cf0c3795bc16cab0d0deaf3f1c92434fc547fc21fe628a5fd7a6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/answer_parsing.py",
+      "destination_path": "irene-scripts/answer_parsing.py",
+      "source_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "destination_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/check_dependencies.py",
+      "destination_path": "irene-scripts/check_dependencies.py",
+      "source_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "destination_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/check_full_results.py",
+      "destination_path": "irene-scripts/check_full_results.py",
+      "source_sha256": "153916ccef648400791104c82ab70a8a99e12cd24f8c27c42330734efe7818f0",
+      "destination_sha256": "153916ccef648400791104c82ab70a8a99e12cd24f8c27c42330734efe7818f0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/check_prepared.py",
+      "destination_path": "irene-scripts/check_prepared.py",
+      "source_sha256": "507a37e100b6655325ac6d85d99233edccdab5a5b9de9ae2f1abc01cc4398d44",
+      "destination_sha256": "507a37e100b6655325ac6d85d99233edccdab5a5b9de9ae2f1abc01cc4398d44",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/checkpoint-catalogs/phi4.json",
+      "destination_path": "irene-scripts/checkpoint-catalogs/phi4.json",
+      "source_sha256": "dbcd0c4407c25ce212fbaf14526ff49336a6f2b3209bbf95240da2e361630c17",
+      "destination_sha256": "dbcd0c4407c25ce212fbaf14526ff49336a6f2b3209bbf95240da2e361630c17",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/checkpoint-catalogs/qwen2.5-omni.json",
+      "destination_path": "irene-scripts/checkpoint-catalogs/qwen2.5-omni.json",
+      "source_sha256": "3830299786813a0d2db1c8fe480bbc602e4b91d88cc5c54b60c548e26c54fed7",
+      "destination_sha256": "3830299786813a0d2db1c8fe480bbc602e4b91d88cc5c54b60c548e26c54fed7",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/checkpoint_cache.py",
+      "destination_path": "irene-scripts/checkpoint_cache.py",
+      "source_sha256": "80d8b4a4cc058edf7739ca9aa266409dfc744dcd64778821f4d8b00a70319714",
+      "destination_sha256": "e867dfdc1426791b46dfa85977abc76c73c07eb977faf43c39c62e2bc090e12e",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/classification_metrics.py",
+      "destination_path": "irene-scripts/classification_metrics.py",
+      "source_sha256": "b26f24cf450f8f786f7b488b831de4d4780d7b34aa204d22fb9ef606b740f17d",
+      "destination_sha256": "b26f24cf450f8f786f7b488b831de4d4780d7b34aa204d22fb9ef606b740f17d",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/evaluation_partition.py",
+      "destination_path": "irene-scripts/evaluation_partition.py",
+      "source_sha256": "f913b3aaad677c4260ca068d5b6f90f1b91fe2f5d91874b58cacc67d1a8e0b5c",
+      "destination_sha256": "f913b3aaad677c4260ca068d5b6f90f1b91fe2f5d91874b58cacc67d1a8e0b5c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_corrected_pilot.py",
+      "destination_path": "irene-scripts/export_corrected_pilot.py",
+      "source_sha256": "6d9f6869c2a8e00664932fe6eeab1664f5d7858e0ed3c1ca013d37ed829bad2f",
+      "destination_sha256": "6d9f6869c2a8e00664932fe6eeab1664f5d7858e0ed3c1ca013d37ed829bad2f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_omni_full.py",
+      "destination_path": "irene-scripts/export_omni_full.py",
+      "source_sha256": "ebd43430106ef9d78f54b8d22019106ffce2a349a3a98ce4bf260fea144cd278",
+      "destination_sha256": "ebd43430106ef9d78f54b8d22019106ffce2a349a3a98ce4bf260fea144cd278",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_openai_pilot.py",
+      "destination_path": "irene-scripts/export_openai_pilot.py",
+      "source_sha256": "6f2d1e93361e60eaa0084bef58bda4743befb5e2d344cbe376d47e0046ee8ab7",
+      "destination_sha256": "6f2d1e93361e60eaa0084bef58bda4743befb5e2d344cbe376d47e0046ee8ab7",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_phi4_full.py",
+      "destination_path": "irene-scripts/export_phi4_full.py",
+      "source_sha256": "7310a62487b2c53181d71a5d207bd177f1c38606c8be074aaa26106e73e4e19e",
+      "destination_sha256": "7310a62487b2c53181d71a5d207bd177f1c38606c8be074aaa26106e73e4e19e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_phi4_pilot.py",
+      "destination_path": "irene-scripts/export_phi4_pilot.py",
+      "source_sha256": "70b63a81fe66845c5da86c1cd1a095953cba33279c27c37363e863c39d69e039",
+      "destination_sha256": "70b63a81fe66845c5da86c1cd1a095953cba33279c27c37363e863c39d69e039",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_realtime_full.py",
+      "destination_path": "irene-scripts/export_realtime_full.py",
+      "source_sha256": "ac5706b42ea46bacc15e591b8182746d36172dfad1952cce00d46f87e16870fa",
+      "destination_sha256": "ac5706b42ea46bacc15e591b8182746d36172dfad1952cce00d46f87e16870fa",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/export_realtime_pilot.py",
+      "destination_path": "irene-scripts/export_realtime_pilot.py",
+      "source_sha256": "06690f48b0ca60ff8fba6b5084f2fc67976a5fecb5835e427f8506f42563d621",
+      "destination_sha256": "06690f48b0ca60ff8fba6b5084f2fc67976a5fecb5835e427f8506f42563d621",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/hf_audio_stream.py",
+      "destination_path": "irene-scripts/hf_audio_stream.py",
+      "source_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "destination_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/launch_full.py",
+      "destination_path": "irene-scripts/launch_full.py",
+      "source_sha256": "e077916a15025864ad36ab6dd348be507cec37011a51a2791f350adcb2a468f0",
+      "destination_sha256": "a2572b11d3d04ba8e1ef1396b4a47e4aabe52e34e32944f89c86d70571b18b45",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/merge_full_workers.py",
+      "destination_path": "irene-scripts/merge_full_workers.py",
+      "source_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "destination_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/openai-pilot.sbatch",
+      "destination_path": "irene-scripts/openai-pilot.sbatch",
+      "source_sha256": "0c0b9a4238247ccd9af029612c8b8c4c4519f04ec6ca4da5f3867431c0acbc5d",
+      "destination_sha256": "8aecadeb8ba2e326732a5f2b718da2cbf6e6fa99480a6674bd9820f4028ec451",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/qualified-pilots/phi4.json",
+      "destination_path": "irene-scripts/qualified-pilots/phi4.json",
+      "source_sha256": "cdfaf35bb57300bfbc7ed41ee6928ec09f9d316ca88456b41a7e3a07c81bc238",
+      "destination_sha256": "cdfaf35bb57300bfbc7ed41ee6928ec09f9d316ca88456b41a7e3a07c81bc238",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/qualified-realtime-pilot.json",
+      "destination_path": "irene-scripts/qualified-realtime-pilot.json",
+      "source_sha256": "c3988c35ac26ea2bca412ebbba1006e5e2c578788eff8d0d2c4469f97552fad6",
+      "destination_sha256": "c3988c35ac26ea2bca412ebbba1006e5e2c578788eff8d0d2c4469f97552fad6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime-full-check.sbatch",
+      "destination_path": "irene-scripts/realtime-full-check.sbatch",
+      "source_sha256": "4c7747bac90c4b11adef221ae3e46190aca11af4fd2c260be9c3c71b55d035a9",
+      "destination_sha256": "9c9385eb38d36f5658adc9e301434d9dd942fba6fe530d608274fac9a5edfd6c",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime-full.sbatch",
+      "destination_path": "irene-scripts/realtime-full.sbatch",
+      "source_sha256": "f2c41139a5af743708c85b40e16562b3cc78f0b4650033317ee2d501c018f4a3",
+      "destination_sha256": "e74ac21eca607d2fbab253032bc8f35ad4dd5aae6bed1b0885101f2c6ba15556",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime-pilot.sbatch",
+      "destination_path": "irene-scripts/realtime-pilot.sbatch",
+      "source_sha256": "e4fdb45ea62680df334ac4596e031132b6b309f31b24a69eb303e5afc8f1b992",
+      "destination_sha256": "2b2804ee6080dc23d9cebbe4c411074f255e223b955cc5a9f2818739479b62a1",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime_adapter.py",
+      "destination_path": "irene-scripts/realtime_adapter.py",
+      "source_sha256": "09724dd1569121fb734ed95d9d74efc1cbf75a4ebf66b05c8e10f3e63434bcac",
+      "destination_sha256": "09724dd1569121fb734ed95d9d74efc1cbf75a4ebf66b05c8e10f3e63434bcac",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime_full.py",
+      "destination_path": "irene-scripts/realtime_full.py",
+      "source_sha256": "6f2906f705084586b4297c995c82ff684dc6cb561cb854802213aca827fae2ac",
+      "destination_sha256": "6f2906f705084586b4297c995c82ff684dc6cb561cb854802213aca827fae2ac",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime_pilot.py",
+      "destination_path": "irene-scripts/realtime_pilot.py",
+      "source_sha256": "2186d401cc4379e230b191787abeb9413f3d934432293797d0e4c3fcbc6e583e",
+      "destination_sha256": "2186d401cc4379e230b191787abeb9413f3d934432293797d0e4c3fcbc6e583e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime_reliability.py",
+      "destination_path": "irene-scripts/realtime_reliability.py",
+      "source_sha256": "975b6f831b3e74d34e5f3d15e0aa8a8a9c5ad1847e0e04e66e872c6aeb50fb58",
+      "destination_sha256": "975b6f831b3e74d34e5f3d15e0aa8a8a9c5ad1847e0e04e66e872c6aeb50fb58",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/realtime_run.py",
+      "destination_path": "irene-scripts/realtime_run.py",
+      "source_sha256": "ff4641a9cdf0a92b44ddc3b841ba940d6d932a982f6a7a28b78dbe535137beea",
+      "destination_sha256": "d750fc71934d982fbdb885d558fd6562e48c318713d6c175926a3afdcdd15580",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/rescore_saved.py",
+      "destination_path": "irene-scripts/rescore_saved.py",
+      "source_sha256": "73881f844b10657145281653eb510ce8acf194c27e49dfba0709e704385f2f10",
+      "destination_sha256": "73881f844b10657145281653eb510ce8acf194c27e49dfba0709e704385f2f10",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-corrected-pilots.sh",
+      "destination_path": "irene-scripts/run-corrected-pilots.sh",
+      "source_sha256": "22f2471a1f37559a90a07270c305b052c5eca08625371ede22229a2e3c7b7ffb",
+      "destination_sha256": "5d16a73da445490f5c5d575879f341a67b20088a77acfe5bbc9f4f3891707c47",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-omni-full.sh",
+      "destination_path": "irene-scripts/run-omni-full.sh",
+      "source_sha256": "b52f929053428c746d1114c525fcfe946c022cc12ae61d366f4bd8ae1d13747b",
+      "destination_sha256": "8b37f8af8d7c01de8198a7201bd086a09c0dca375b4539e37dd63d2753b765ca",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-openai-pilot.sh",
+      "destination_path": "irene-scripts/run-openai-pilot.sh",
+      "source_sha256": "3fac9c88437730a4e9677100ae42b9d4c0d7865a34420f2f28c106b1b2d0b585",
+      "destination_sha256": "a8436df52ed0256774db56271434882877198d0442eb09f9c4f36819598fe502",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-phi4-full.sh",
+      "destination_path": "irene-scripts/run-phi4-full.sh",
+      "source_sha256": "db2e55b18b1b7e3f5200024cdc9ac89304ff623af92c62b15bcca03dd8fbc56d",
+      "destination_sha256": "ed8013f32d273d1ec698d732a83f253d09cd6d6370dde576538fead05d00205c",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-phi4-pilot.sh",
+      "destination_path": "irene-scripts/run-phi4-pilot.sh",
+      "source_sha256": "5c32d52d3d2bef893e51fc99fd0e2168b2bf5cec58a9e55a9a917bfb261c57e7",
+      "destination_sha256": "ed0f2af57f76f782e20e757212c959c8690ad7acc327a8dc3e27c92528122d67",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-realtime-full.sh",
+      "destination_path": "irene-scripts/run-realtime-full.sh",
+      "source_sha256": "e3658c776eb9c6c3b73ff494eb965c8dca25326872c827c96b54dc1d3b8bd5b0",
+      "destination_sha256": "a5b524b77419463c4bf26a9d8c31b30fa41d8284646f5de2c7070d53912ac80a",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run-realtime-pilot.sh",
+      "destination_path": "irene-scripts/run-realtime-pilot.sh",
+      "source_sha256": "37c68090f3183a2450bdaee897ef051837e86f32d4aaa494a1b8904240859e87",
+      "destination_sha256": "551f921af107bfa1b808c9fdfe53ab71977107722ee3000f2f548034a9da37c2",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/run_full_worker.py",
+      "destination_path": "irene-scripts/run_full_worker.py",
+      "source_sha256": "c87231899ebe7165c72e8a9612d2d69efddc2123085beddbd2ab8ff89867b10a",
+      "destination_sha256": "c87231899ebe7165c72e8a9612d2d69efddc2123085beddbd2ab8ff89867b10a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/submit-unified-full.sh",
+      "destination_path": "irene-scripts/submit-unified-full.sh",
+      "source_sha256": "a09d85432b5c49830eaaafde26a1e3c30aae59e41ea9752178929d974bd63ed5",
+      "destination_sha256": "a09d85432b5c49830eaaafde26a1e3c30aae59e41ea9752178929d974bd63ed5",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/submit-unified-pilot.sh",
+      "destination_path": "irene-scripts/submit-unified-pilot.sh",
+      "source_sha256": "39fbfce2f01b9b824324a7ed7ecc5c839fe51519c0e0dbd191c53cb1f2b21aaa",
+      "destination_sha256": "39fbfce2f01b9b824324a7ed7ecc5c839fe51519c0e0dbd191c53cb1f2b21aaa",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/submit_openai_pilot.py",
+      "destination_path": "irene-scripts/submit_openai_pilot.py",
+      "source_sha256": "ca58bc8d56ff78a518d2822ecdbf4ad9a8ab5d8d7dbb532f25fad6123fd2b86b",
+      "destination_sha256": "f9926401493d5eaeab47040f59163ea19eaff35cb82d2f9187c850a2ec0ce196",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/submit_realtime_full.py",
+      "destination_path": "irene-scripts/submit_realtime_full.py",
+      "source_sha256": "9c27e5c54739fc81cc781bd6141924dc8072a90df61907606aa865ddfe69ff38",
+      "destination_sha256": "155c57d1ad4a6f80baa2066ccfa8bc9bfd6258381377f2dfa79d256c7735afb9",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/submit_realtime_pilot.py",
+      "destination_path": "irene-scripts/submit_realtime_pilot.py",
+      "source_sha256": "778f04054257059a9e4c54877c373ecb0a44752758d72e0ab4bfc3a355304430",
+      "destination_sha256": "a54be10d3babd5475c173100411f4014c2fd940b631e24b5a5227c90c3efade3",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_adapter_compatibility.py",
+      "destination_path": "irene-scripts/test_adapter_compatibility.py",
+      "source_sha256": "6f63fa97146283721a438d33e452c3f8866e33b21be4014f938d9095c928041c",
+      "destination_sha256": "6f63fa97146283721a438d33e452c3f8866e33b21be4014f938d9095c928041c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_answer_parsing.py",
+      "destination_path": "irene-scripts/test_answer_parsing.py",
+      "source_sha256": "a8f90cb13889f92a6bda9782ab61e536643cbfe36e8ec22afb2161c82b557349",
+      "destination_sha256": "a8f90cb13889f92a6bda9782ab61e536643cbfe36e8ec22afb2161c82b557349",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_audio_stream.py",
+      "destination_path": "irene-scripts/test_audio_stream.py",
+      "source_sha256": "dbba9675044da7543c716db5a4ed8f3703eaedd54d0e5729c7443ba8d6190a52",
+      "destination_sha256": "dbba9675044da7543c716db5a4ed8f3703eaedd54d0e5729c7443ba8d6190a52",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_balanced_pilot.py",
+      "destination_path": "irene-scripts/test_balanced_pilot.py",
+      "source_sha256": "277d19a97eb8d139dd43f2deda46cb8a4ec82a73a81437622087b70aafed64bf",
+      "destination_sha256": "277d19a97eb8d139dd43f2deda46cb8a4ec82a73a81437622087b70aafed64bf",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_checkpoint_cache.py",
+      "destination_path": "irene-scripts/test_checkpoint_cache.py",
+      "source_sha256": "6b5377a51b2ce80a10a1e21a51a8009cc8b0795f3ca53aef452c654b04f1a35a",
+      "destination_sha256": "6b5377a51b2ce80a10a1e21a51a8009cc8b0795f3ca53aef452c654b04f1a35a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_classification_metrics.py",
+      "destination_path": "irene-scripts/test_classification_metrics.py",
+      "source_sha256": "774ea4defa7b5f7b11711bb139f204f98be848f93c6ce1d8302f16e2f8630a1a",
+      "destination_sha256": "774ea4defa7b5f7b11711bb139f204f98be848f93c6ce1d8302f16e2f8630a1a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_evaluation_partition.py",
+      "destination_path": "irene-scripts/test_evaluation_partition.py",
+      "source_sha256": "e6b31f107b1a37cb326df012d4868ee6160583eb4fdff19806dae15eb86ce1a1",
+      "destination_sha256": "e6b31f107b1a37cb326df012d4868ee6160583eb4fdff19806dae15eb86ce1a1",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_full_qualification.py",
+      "destination_path": "irene-scripts/test_full_qualification.py",
+      "source_sha256": "7871d7b14f7d891e5f0369e1e680d70a4852d8be99e281c6df8c3bb4c576e1be",
+      "destination_sha256": "7871d7b14f7d891e5f0369e1e680d70a4852d8be99e281c6df8c3bb4c576e1be",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_full_runs.py",
+      "destination_path": "irene-scripts/test_full_runs.py",
+      "source_sha256": "6695a113ea58722e0a083342061d0be835ed682d5927fe042cbe3c124bd5dcac",
+      "destination_sha256": "6695a113ea58722e0a083342061d0be835ed682d5927fe042cbe3c124bd5dcac",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_interpretation_parser_equivalence.py",
+      "destination_path": "irene-scripts/test_interpretation_parser_equivalence.py",
+      "source_sha256": "1d5eddf74e1acca9891db96ccb92a66589c4534d9edf59f0ffc7e52577258d39",
+      "destination_sha256": "1d5eddf74e1acca9891db96ccb92a66589c4534d9edf59f0ffc7e52577258d39",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_openai_pilot.py",
+      "destination_path": "irene-scripts/test_openai_pilot.py",
+      "source_sha256": "12b89c6ae743f323f30e15dce7c3fc97f0a3969031bec5d658218d71a5626c15",
+      "destination_sha256": "12b89c6ae743f323f30e15dce7c3fc97f0a3969031bec5d658218d71a5626c15",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_parallel_runs.py",
+      "destination_path": "irene-scripts/test_parallel_runs.py",
+      "source_sha256": "de2ff2097757f43bda3a5a7a67d2da36801a71ba5f7c1e8dbeb1b0c19f7cfa85",
+      "destination_sha256": "de2ff2097757f43bda3a5a7a67d2da36801a71ba5f7c1e8dbeb1b0c19f7cfa85",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_realtime_full.py",
+      "destination_path": "irene-scripts/test_realtime_full.py",
+      "source_sha256": "70ee631fc691aba6143793ba34ae4cd1a349e18184b650deb9436b03cb590016",
+      "destination_sha256": "f24e9258e21242ecdb722187a77880102d46e99b60f1fe16165cdda4d77eccc2",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_realtime_pilot.py",
+      "destination_path": "irene-scripts/test_realtime_pilot.py",
+      "source_sha256": "78d7b29c8d97c6addece40b426517a66eb2cecb55bc33c591fc83030b33b9251",
+      "destination_sha256": "78d7b29c8d97c6addece40b426517a66eb2cecb55bc33c591fc83030b33b9251",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_realtime_reliability.py",
+      "destination_path": "irene-scripts/test_realtime_reliability.py",
+      "source_sha256": "65e9d8da3701ca0106f49de9fe0bebb1dbbc712791c822c7c54b996211654a03",
+      "destination_sha256": "65e9d8da3701ca0106f49de9fe0bebb1dbbc712791c822c7c54b996211654a03",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_realtime_run.py",
+      "destination_path": "irene-scripts/test_realtime_run.py",
+      "source_sha256": "a28c8c5dae095c507ebbc2bcbf41a929a965ae3a6c0fe2479cfba6db97f051c7",
+      "destination_sha256": "a28c8c5dae095c507ebbc2bcbf41a929a965ae3a6c0fe2479cfba6db97f051c7",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_unified_bench.py",
+      "destination_path": "irene-scripts/test_unified_bench.py",
+      "source_sha256": "26ca967646b07d363d4e29437b2c7dd5d02859fa59d08fad5a813d7eea121933",
+      "destination_sha256": "26ca967646b07d363d4e29437b2c7dd5d02859fa59d08fad5a813d7eea121933",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_unified_cluster.py",
+      "destination_path": "irene-scripts/test_unified_cluster.py",
+      "source_sha256": "27d6f7a3f384514e73551555eaa63d7adf38198ac3163945f5796c8becd8a022",
+      "destination_sha256": "27d6f7a3f384514e73551555eaa63d7adf38198ac3163945f5796c8becd8a022",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_verify_openai_pilot.py",
+      "destination_path": "irene-scripts/test_verify_openai_pilot.py",
+      "source_sha256": "57f14bbb66eea1d8880ecab389aade275c07efacfd396437bb394df10afecdeb",
+      "destination_sha256": "c48815f7c9bcf78177bc1f8676496353f8ff1e97a545ce973bb7f8d92105a443",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/test_verify_unified_archive.py",
+      "destination_path": "irene-scripts/test_verify_unified_archive.py",
+      "source_sha256": "00f4d421178f954ff46f4c311f618fdb1d1017c19ca7905336d093e30cd50ea2",
+      "destination_sha256": "00f4d421178f954ff46f4c311f618fdb1d1017c19ca7905336d093e30cd50ea2",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/unified-full-local.sbatch",
+      "destination_path": "irene-scripts/unified-full-local.sbatch",
+      "source_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "destination_sha256": "9b930eb46fdaa0d1bc915149962f337bcd0e08d93bbf784572cf36bb3083d791",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/unified-full-score.sbatch",
+      "destination_path": "irene-scripts/unified-full-score.sbatch",
+      "source_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "destination_sha256": "65b3aca716bb211e6d699cc98771d87cbd9b9c8b366c5d6aab8f7ad85cc2ae5d",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/unified-hosted.sbatch",
+      "destination_path": "irene-scripts/unified-hosted.sbatch",
+      "source_sha256": "de41e99fea9905f251a260fbda23431f49509b866049e46084165141ec510b91",
+      "destination_sha256": "ddd668f76815798ac5777913445bfe2446d74d2b404571a74342ee294dc3f9b9",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/unified-local.sbatch",
+      "destination_path": "irene-scripts/unified-local.sbatch",
+      "source_sha256": "f365d1e60f5f33fffd6329c61d62f3296eb137b3b369b4e1a5d8534899293748",
+      "destination_sha256": "462e130da5e34052fbc5cc81a049f2b05722a006a9c398e7af3ea05076219287",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/unified-score.sbatch",
+      "destination_path": "irene-scripts/unified-score.sbatch",
+      "source_sha256": "10525cab5b0f92f3dc3d49e369cefa9364734d0a33b5c0558e460c64b18c1e89",
+      "destination_sha256": "30968a6b7e940d7569612ae6fd6122044bd11b5ece34fabebe810d46ea3d43f0",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/unified_bench.py",
+      "destination_path": "irene-scripts/unified_bench.py",
+      "source_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "destination_sha256": "f6bb5770f0c0f8f5eb05809cf8c35dba4cd36df6bff3e5b34bad63e8fd3e585d",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/verify_openai_pilot.py",
+      "destination_path": "irene-scripts/verify_openai_pilot.py",
+      "source_sha256": "7a16e4abd61b21a8a3574211066af08a3b3f11f59d813d2117a890e718efe191",
+      "destination_sha256": "7a16e4abd61b21a8a3574211066af08a3b3f11f59d813d2117a890e718efe191",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/verify_unified_archive.py",
+      "destination_path": "irene-scripts/verify_unified_archive.py",
+      "source_sha256": "4b83af071cace91c4659507455ee116ca0a3813e8ffafd9307271570c15614a3",
+      "destination_sha256": "4b83af071cace91c4659507455ee116ca0a3813e8ffafd9307271570c15614a3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "irene-scripts/verify_unified_export.py",
+      "destination_path": "irene-scripts/verify_unified_export.py",
+      "source_sha256": "06069052770227e34f4ea96bfb29c4bf1cb6b6546d3b9c977cb1c1f12ecf6f99",
+      "destination_sha256": "06069052770227e34f4ea96bfb29c4bf1cb6b6546d3b9c977cb1c1f12ecf6f99",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/RUN-CORE.txt",
+      "destination_path": "outputs/core-update/RUN-CORE.txt",
+      "source_sha256": "9f2bdefd271bfc4c0c434696214b0c7ac26831e2cf83a8af40b06dbce33e3313",
+      "destination_sha256": "9f2bdefd271bfc4c0c434696214b0c7ac26831e2cf83a8af40b06dbce33e3313",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/check-pilot.py",
+      "destination_path": "outputs/core-update/check-pilot.py",
+      "source_sha256": "288736425cd5eecb2217f20841c2d2cabcf25fa7dd07ecead99c857c463610cf",
+      "destination_sha256": "288736425cd5eecb2217f20841c2d2cabcf25fa7dd07ecead99c857c463610cf",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/experiment.py",
+      "destination_path": "outputs/core-update/experiment.py",
+      "source_sha256": "b219a3e0b3892f76cbe6fa2b528f62b152511a150aea39d9cf1f9be24d8ddb14",
+      "destination_sha256": "b219a3e0b3892f76cbe6fa2b528f62b152511a150aea39d9cf1f9be24d8ddb14",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/local-v2.sbatch",
+      "destination_path": "outputs/core-update/local-v2.sbatch",
+      "source_sha256": "424ed9e8294068b9c00fdfd5ac43f9a7cb2cbefdc785cc7b84417d7da69e6438",
+      "destination_sha256": "424ed9e8294068b9c00fdfd5ac43f9a7cb2cbefdc785cc7b84417d7da69e6438",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/oruk-core.sbatch",
+      "destination_path": "outputs/core-update/oruk-core.sbatch",
+      "source_sha256": "4140aa80e4e82f688547f0563e9519eb88cacc7f41f9821bbb23c05452179eb4",
+      "destination_sha256": "4140aa80e4e82f688547f0563e9519eb88cacc7f41f9821bbb23c05452179eb4",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/oruk-pilot.sbatch",
+      "destination_path": "outputs/core-update/oruk-pilot.sbatch",
+      "source_sha256": "7fa91e094b82dbe10cda48c4ef7a9aac1eb572fe9157bc5eed2d129bd52c59dd",
+      "destination_sha256": "7fa91e094b82dbe10cda48c4ef7a9aac1eb572fe9157bc5eed2d129bd52c59dd",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/score-core.sbatch",
+      "destination_path": "outputs/core-update/score-core.sbatch",
+      "source_sha256": "7fdef47a5ffd029f1068c0906471ebf820d657a20054db1d4b482f242325dd1e",
+      "destination_sha256": "7fdef47a5ffd029f1068c0906471ebf820d657a20054db1d4b482f242325dd1e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/score-pilot.sbatch",
+      "destination_path": "outputs/core-update/score-pilot.sbatch",
+      "source_sha256": "f2ef1da8b57656dd9522c4b6750f5c2bfc2b316e2a40fa15ad7fe57488657099",
+      "destination_sha256": "f2ef1da8b57656dd9522c4b6750f5c2bfc2b316e2a40fa15ad7fe57488657099",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/submit-core.sh",
+      "destination_path": "outputs/core-update/submit-core.sh",
+      "source_sha256": "726b0f31b8a79940e9381ee3212ec4fad18a42cfa1b8e28bd31030ad6fe33a81",
+      "destination_sha256": "726b0f31b8a79940e9381ee3212ec4fad18a42cfa1b8e28bd31030ad6fe33a81",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/submit-pilot.sh",
+      "destination_path": "outputs/core-update/submit-pilot.sh",
+      "source_sha256": "0d317651b58e394709f0ed3d1dc1c94101f9ab8cad06f8542fc0b9e5d1311271",
+      "destination_sha256": "0d317651b58e394709f0ed3d1dc1c94101f9ab8cad06f8542fc0b9e5d1311271",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/core-update/test_v2.py",
+      "destination_path": "outputs/core-update/test_v2.py",
+      "source_sha256": "075aa83db7dc90211679916be6d0634936c78248cec88bc9d0d4fd1971997b7e",
+      "destination_sha256": "075aa83db7dc90211679916be6d0634936c78248cec88bc9d0d4fd1971997b7e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/sarcasm-cluster/README.txt",
+      "destination_path": "outputs/sarcasm-cluster/README.txt",
+      "source_sha256": "60e883b29907087a9a3b13e9f560d4e5987d8a6a6e78ece9dad8a929a2e652ac",
+      "destination_sha256": "60e883b29907087a9a3b13e9f560d4e5987d8a6a6e78ece9dad8a929a2e652ac",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/sarcasm-cluster/experiment.py",
+      "destination_path": "outputs/sarcasm-cluster/experiment.py",
+      "source_sha256": "718d308560b3c3c18e71b232e83a2de4509c5f1a2f33a0668628fea0c5c13094",
+      "destination_sha256": "718d308560b3c3c18e71b232e83a2de4509c5f1a2f33a0668628fea0c5c13094",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/sarcasm-cluster/local.sbatch",
+      "destination_path": "outputs/sarcasm-cluster/local.sbatch",
+      "source_sha256": "9a75c8213fabac9a877b365355ae8d34f5e01545b9db313059e8970d66cf6e1e",
+      "destination_sha256": "9a75c8213fabac9a877b365355ae8d34f5e01545b9db313059e8970d66cf6e1e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/sarcasm-cluster/oruk.sbatch",
+      "destination_path": "outputs/sarcasm-cluster/oruk.sbatch",
+      "source_sha256": "d6e4ac540529293785ba07de0b60cc0c0ad3c3c1f8b8a51cad97559849ba3dae",
+      "destination_sha256": "d6e4ac540529293785ba07de0b60cc0c0ad3c3c1f8b8a51cad97559849ba3dae",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/sarcasm-cluster/setup.sh",
+      "destination_path": "outputs/sarcasm-cluster/setup.sh",
+      "source_sha256": "85b1fcd239229bbb545737271647043833c17815c7549686a32de9e8bac5bea6",
+      "destination_sha256": "85b1fcd239229bbb545737271647043833c17815c7549686a32de9e8bac5bea6",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "outputs/sarcasm-cluster/test_experiment.py",
+      "destination_path": "outputs/sarcasm-cluster/test_experiment.py",
+      "source_sha256": "21881cabac43b0067b596c9ed42b5b56bc34f245cb60b5326c704fbd29021aad",
+      "destination_sha256": "21881cabac43b0067b596c9ed42b5b56bc34f245cb60b5326c704fbd29021aad",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/answer_parsing.py",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/answer_parsing.py",
+      "source_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "destination_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/check_dependencies.py",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/check_dependencies.py",
+      "source_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "destination_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/check_prepared.py",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/check_prepared.py",
+      "source_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "destination_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/hf_audio_stream.py",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/hf_audio_stream.py",
+      "source_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "destination_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/openai-pilot.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/openai-pilot.sbatch",
+      "source_sha256": "fa4376ecd9cbc0a9b3050867b3fa74d9e9b0cf4399dcacab35c9d2c8e4599e82",
+      "destination_sha256": "fa4376ecd9cbc0a9b3050867b3fa74d9e9b0cf4399dcacab35c9d2c8e4599e82",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/submit_openai_pilot.py",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/submit_openai_pilot.py",
+      "source_sha256": "7119b264319e389a2c5317fec274e4dc9298e0ca8ec4140067c2bde634f5655c",
+      "destination_sha256": "7119b264319e389a2c5317fec274e4dc9298e0ca8ec4140067c2bde634f5655c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/unified-score.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/unified-score.sbatch",
+      "source_sha256": "10525cab5b0f92f3dc3d49e369cefa9364734d0a33b5c0558e460c64b18c1e89",
+      "destination_sha256": "10525cab5b0f92f3dc3d49e369cefa9364734d0a33b5c0558e460c64b18c1e89",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-audio15-pilot-v4/unified_bench.py",
+      "destination_path": "provenance/unified-runs/gpt-audio15-pilot-v4/unified_bench.py",
+      "source_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "destination_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/answer_parsing.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/answer_parsing.py",
+      "source_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "destination_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/check_full_results.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/check_full_results.py",
+      "source_sha256": "153916ccef648400791104c82ab70a8a99e12cd24f8c27c42330734efe7818f0",
+      "destination_sha256": "153916ccef648400791104c82ab70a8a99e12cd24f8c27c42330734efe7818f0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/check_prepared.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/check_prepared.py",
+      "source_sha256": "507a37e100b6655325ac6d85d99233edccdab5a5b9de9ae2f1abc01cc4398d44",
+      "destination_sha256": "507a37e100b6655325ac6d85d99233edccdab5a5b9de9ae2f1abc01cc4398d44",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/export_realtime_full.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/export_realtime_full.py",
+      "source_sha256": "ac5706b42ea46bacc15e591b8182746d36172dfad1952cce00d46f87e16870fa",
+      "destination_sha256": "ac5706b42ea46bacc15e591b8182746d36172dfad1952cce00d46f87e16870fa",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/hf_audio_stream.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/hf_audio_stream.py",
+      "source_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "destination_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/merge_full_workers.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/merge_full_workers.py",
+      "source_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "destination_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime-full-check.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime-full-check.sbatch",
+      "source_sha256": "4c7747bac90c4b11adef221ae3e46190aca11af4fd2c260be9c3c71b55d035a9",
+      "destination_sha256": "4c7747bac90c4b11adef221ae3e46190aca11af4fd2c260be9c3c71b55d035a9",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime-full.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime-full.sbatch",
+      "source_sha256": "f2c41139a5af743708c85b40e16562b3cc78f0b4650033317ee2d501c018f4a3",
+      "destination_sha256": "f2c41139a5af743708c85b40e16562b3cc78f0b4650033317ee2d501c018f4a3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_adapter.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_adapter.py",
+      "source_sha256": "09724dd1569121fb734ed95d9d74efc1cbf75a4ebf66b05c8e10f3e63434bcac",
+      "destination_sha256": "09724dd1569121fb734ed95d9d74efc1cbf75a4ebf66b05c8e10f3e63434bcac",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_full.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_full.py",
+      "source_sha256": "6f2906f705084586b4297c995c82ff684dc6cb561cb854802213aca827fae2ac",
+      "destination_sha256": "6f2906f705084586b4297c995c82ff684dc6cb561cb854802213aca827fae2ac",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_pilot.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_pilot.py",
+      "source_sha256": "2186d401cc4379e230b191787abeb9413f3d934432293797d0e4c3fcbc6e583e",
+      "destination_sha256": "2186d401cc4379e230b191787abeb9413f3d934432293797d0e4c3fcbc6e583e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_reliability.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_reliability.py",
+      "source_sha256": "975b6f831b3e74d34e5f3d15e0aa8a8a9c5ad1847e0e04e66e872c6aeb50fb58",
+      "destination_sha256": "975b6f831b3e74d34e5f3d15e0aa8a8a9c5ad1847e0e04e66e872c6aeb50fb58",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_run.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_run.py",
+      "source_sha256": "ff4641a9cdf0a92b44ddc3b841ba940d6d932a982f6a7a28b78dbe535137beea",
+      "destination_sha256": "ff4641a9cdf0a92b44ddc3b841ba940d6d932a982f6a7a28b78dbe535137beea",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_worker_recovery.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/realtime_worker_recovery.py",
+      "source_sha256": "001ed8601935068c691e7e51e8ed216360ce7a3c623143092f5c948a8c276222",
+      "destination_sha256": "001ed8601935068c691e7e51e8ed216360ce7a3c623143092f5c948a8c276222",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/recovery-collect.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/recovery-collect.sbatch",
+      "source_sha256": "9f713bebda85437a2d1cb5ff5baa3361e73c9b8f39f011572544a524f6b0e089",
+      "destination_sha256": "9f713bebda85437a2d1cb5ff5baa3361e73c9b8f39f011572544a524f6b0e089",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/recovery-worker.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/recovery-worker.sbatch",
+      "source_sha256": "04e7cd16dde8299941befec9e17bc06d6d1924ac98f3244bf2e068f2359256d8",
+      "destination_sha256": "04e7cd16dde8299941befec9e17bc06d6d1924ac98f3244bf2e068f2359256d8",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/resumable-full.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/resumable-full.sbatch",
+      "source_sha256": "fe11d376020f5f678166c7215356a49ab35fe4d07079dde0f2e8b3370745771c",
+      "destination_sha256": "fe11d376020f5f678166c7215356a49ab35fe4d07079dde0f2e8b3370745771c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/resumable-test.sbatch",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/resumable-test.sbatch",
+      "source_sha256": "381fd092251aec4489e130d2716e1b3c8e9a703cb6c5d46b657082d7829dd669",
+      "destination_sha256": "381fd092251aec4489e130d2716e1b3c8e9a703cb6c5d46b657082d7829dd669",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/run-realtime-full.sh",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/run-realtime-full.sh",
+      "source_sha256": "e3658c776eb9c6c3b73ff494eb965c8dca25326872c827c96b54dc1d3b8bd5b0",
+      "destination_sha256": "e3658c776eb9c6c3b73ff494eb965c8dca25326872c827c96b54dc1d3b8bd5b0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/run_full_worker.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/run_full_worker.py",
+      "source_sha256": "c87231899ebe7165c72e8a9612d2d69efddc2123085beddbd2ab8ff89867b10a",
+      "destination_sha256": "c87231899ebe7165c72e8a9612d2d69efddc2123085beddbd2ab8ff89867b10a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/submit_realtime_full.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/submit_realtime_full.py",
+      "source_sha256": "9c27e5c54739fc81cc781bd6141924dc8072a90df61907606aa865ddfe69ff38",
+      "destination_sha256": "9c27e5c54739fc81cc781bd6141924dc8072a90df61907606aa865ddfe69ff38",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/submit_realtime_pilot.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/submit_realtime_pilot.py",
+      "source_sha256": "778f04054257059a9e4c54877c373ecb0a44752758d72e0ab4bfc3a355304430",
+      "destination_sha256": "778f04054257059a9e4c54877c373ecb0a44752758d72e0ab4bfc3a355304430",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/gpt-realtime21-resumable/unified_bench.py",
+      "destination_path": "provenance/unified-runs/gpt-realtime21-resumable/unified_bench.py",
+      "source_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "destination_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/answer_parsing.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/answer_parsing.py",
+      "source_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "destination_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/check_dependencies.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/check_dependencies.py",
+      "source_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "destination_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/check_full_results.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/check_full_results.py",
+      "source_sha256": "153916ccef648400791104c82ab70a8a99e12cd24f8c27c42330734efe7818f0",
+      "destination_sha256": "153916ccef648400791104c82ab70a8a99e12cd24f8c27c42330734efe7818f0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/check_prepared.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/check_prepared.py",
+      "source_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "destination_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/hf_audio_stream.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/hf_audio_stream.py",
+      "source_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "destination_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/merge_full_workers.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/merge_full_workers.py",
+      "source_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "destination_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/run_full_worker.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/run_full_worker.py",
+      "source_sha256": "c87231899ebe7165c72e8a9612d2d69efddc2123085beddbd2ab8ff89867b10a",
+      "destination_sha256": "c87231899ebe7165c72e8a9612d2d69efddc2123085beddbd2ab8ff89867b10a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/unified-full-local.sbatch",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/unified-full-local.sbatch",
+      "source_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "destination_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/unified-full-score.sbatch",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/unified-full-score.sbatch",
+      "source_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "destination_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/phi4-full-v4/unified_bench.py",
+      "destination_path": "provenance/unified-runs/phi4-full-v4/unified_bench.py",
+      "source_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "destination_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/answer_parsing.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/answer_parsing.py",
+      "source_sha256": "6122fe291499c6b519e0beff58f4217bd940aced976734dcb5b6d2510b2d2126",
+      "destination_sha256": "6122fe291499c6b519e0beff58f4217bd940aced976734dcb5b6d2510b2d2126",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/check_dependencies.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/check_dependencies.py",
+      "source_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "destination_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/check_full_results.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/check_full_results.py",
+      "source_sha256": "86b48472e556c8e1c200678d2850d47adeec6c215349169e9654798b91d4e7f2",
+      "destination_sha256": "86b48472e556c8e1c200678d2850d47adeec6c215349169e9654798b91d4e7f2",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/check_prepared.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/check_prepared.py",
+      "source_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "destination_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/hf_audio_stream.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/hf_audio_stream.py",
+      "source_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "destination_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/merge_full_workers.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/merge_full_workers.py",
+      "source_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "destination_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/run_full_worker.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/run_full_worker.py",
+      "source_sha256": "e00f5accda245328cb6e3f7849e3acd0e53538b8b79aa6472f91b16df613d3a8",
+      "destination_sha256": "e00f5accda245328cb6e3f7849e3acd0e53538b8b79aa6472f91b16df613d3a8",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/unified-full-local.sbatch",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/unified-full-local.sbatch",
+      "source_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "destination_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/unified-full-score.sbatch",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/unified-full-score.sbatch",
+      "source_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "destination_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen-voxtral-full-v4/unified_bench.py",
+      "destination_path": "provenance/unified-runs/qwen-voxtral-full-v4/unified_bench.py",
+      "source_sha256": "eb563076f0cfb07830a455ed40933078f4685d75ac3a0e827be225bde8fefa6c",
+      "destination_sha256": "eb563076f0cfb07830a455ed40933078f4685d75ac3a0e827be225bde8fefa6c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/answer_parsing.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/answer_parsing.py",
+      "source_sha256": "6122fe291499c6b519e0beff58f4217bd940aced976734dcb5b6d2510b2d2126",
+      "destination_sha256": "6122fe291499c6b519e0beff58f4217bd940aced976734dcb5b6d2510b2d2126",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/check_dependencies.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/check_dependencies.py",
+      "source_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "destination_sha256": "8da453d99cac3880633eb60840111c1d483d27c872c7bb2b495163aab314636c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/check_full_results.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/check_full_results.py",
+      "source_sha256": "b9540e31a35ce07f212f84d3fbd6ba952f3ca26a3b67254d5a20c3b5e5ab48fc",
+      "destination_sha256": "b9540e31a35ce07f212f84d3fbd6ba952f3ca26a3b67254d5a20c3b5e5ab48fc",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/check_prepared.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/check_prepared.py",
+      "source_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "destination_sha256": "ceaf794c6b23fe9150fd80be6ac2c9cf7bc98af86dafbb73270f9dd3088a19f3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/hf_audio_stream.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/hf_audio_stream.py",
+      "source_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "destination_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/merge_full_workers.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/merge_full_workers.py",
+      "source_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "destination_sha256": "31fec31f8aa26ca9f6561e8ab998b910d1a7646fae16270b125e5bbdb11c2221",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/run_full_worker.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/run_full_worker.py",
+      "source_sha256": "42a2975f6df07d528d89701eec434c808995a6e2242d9b88491602f15650320f",
+      "destination_sha256": "42a2975f6df07d528d89701eec434c808995a6e2242d9b88491602f15650320f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/unified-full-local.sbatch",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/unified-full-local.sbatch",
+      "source_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "destination_sha256": "dfd4af9ad53739c0000c8728a48732210184f20c6a03aab0b64356c038786270",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/unified-full-score.sbatch",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/unified-full-score.sbatch",
+      "source_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "destination_sha256": "1ca1f9ce627d095f4bddc4d42e392fca536cddc47785f9299395f8e8606f2a9b",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "provenance/unified-runs/qwen25-omni-full-v4/unified_bench.py",
+      "destination_path": "provenance/unified-runs/qwen25-omni-full-v4/unified_bench.py",
+      "source_sha256": "ac54aae2d8ad02a72066d26879cd459ef146404b8d07322bec2190196204245a",
+      "destination_sha256": "ac54aae2d8ad02a72066d26879cd459ef146404b8d07322bec2190196204245a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/README.md",
+      "destination_path": "results/derived/perceived-contrast-v1/README.md",
+      "source_sha256": "9a9f94bfcd001c1b118781eb50684f65738bbee17d21af6fe9fe0913ec45dfb1",
+      "destination_sha256": "9a9f94bfcd001c1b118781eb50684f65738bbee17d21af6fe9fe0913ec45dfb1",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/analysis-partition.json",
+      "destination_path": "results/derived/perceived-contrast-v1/analysis-partition.json",
+      "source_sha256": "40f7e8f2e96ac64a595cfacfb11399c3e870eccadb085570ecd4dd026ae8cfd5",
+      "destination_sha256": "59eb78ce7ad23da2c1da4ed46b6bfe848f701c305d5c39caffaf330da5a31bc5",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/behavior_diagnostics.json",
+      "destination_path": "results/derived/perceived-contrast-v1/behavior_diagnostics.json",
+      "source_sha256": "9b8dd5a2c9bc740b9155eb5b499927578b8ed32a7a7cd39511f0300b616d4730",
+      "destination_sha256": "9b8dd5a2c9bc740b9155eb5b499927578b8ed32a7a7cd39511f0300b616d4730",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/category_results.csv",
+      "destination_path": "results/derived/perceived-contrast-v1/category_results.csv",
+      "source_sha256": "d761a313c5d6dfce5fc6c117fea8bdb74031d670b4ec3af61cf26c5daff1e03a",
+      "destination_sha256": "d761a313c5d6dfce5fc6c117fea8bdb74031d670b4ec3af61cf26c5daff1e03a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/figures/contrast_perception.pdf",
+      "destination_path": "results/derived/perceived-contrast-v1/figures/contrast_perception.pdf",
+      "source_sha256": "aeffabd116bbb7dabe705ec67233b52f17cbe0d157924f67e51c698931f62b4c",
+      "destination_sha256": "aeffabd116bbb7dabe705ec67233b52f17cbe0d157924f67e51c698931f62b4c",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/figures/contrast_perception.png",
+      "destination_path": "results/derived/perceived-contrast-v1/figures/contrast_perception.png",
+      "source_sha256": "9c47ee34fdd72c161f9fe0a98f89191e794174f32f47118b1cac2d6e9887aea0",
+      "destination_sha256": "9c47ee34fdd72c161f9fe0a98f89191e794174f32f47118b1cac2d6e9887aea0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/figures/input_conds.pdf",
+      "destination_path": "results/derived/perceived-contrast-v1/figures/input_conds.pdf",
+      "source_sha256": "4e35fdec1e933dbea9589c8325cfefdbccd09fa9effa629081a41ba4725ad3c7",
+      "destination_sha256": "4e35fdec1e933dbea9589c8325cfefdbccd09fa9effa629081a41ba4725ad3c7",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/figures/input_conds.png",
+      "destination_path": "results/derived/perceived-contrast-v1/figures/input_conds.png",
+      "source_sha256": "994c50b5fcb0665c5b42f564a1ba8beecae58dd9b70a18d105204630369e5db0",
+      "destination_sha256": "994c50b5fcb0665c5b42f564a1ba8beecae58dd9b70a18d105204630369e5db0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/macro_f1.json",
+      "destination_path": "results/derived/perceived-contrast-v1/macro_f1.json",
+      "source_sha256": "a895e823157cda32f330bbdfdfd93f4ce6989a2767751211f72e9a47456ed74b",
+      "destination_sha256": "a895e823157cda32f330bbdfdfd93f4ce6989a2767751211f72e9a47456ed74b",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/publication-manifest.json",
+      "destination_path": "results/derived/perceived-contrast-v1/publication-manifest.json",
+      "source_sha256": "25e041b167f5c43982458c2bf9ffce884aa5c6280528aceacc9ab71b04b565f5",
+      "destination_sha256": "25e041b167f5c43982458c2bf9ffce884aa5c6280528aceacc9ab71b04b565f5",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/run-manifest.json",
+      "destination_path": "results/derived/perceived-contrast-v1/run-manifest.json",
+      "source_sha256": "728e26064d3f6cedc7612ab253ae85e55c1f42894c839c3987f20096d1dc0edf",
+      "destination_sha256": "728e26064d3f6cedc7612ab253ae85e55c1f42894c839c3987f20096d1dc0edf",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/source-manifest.json",
+      "destination_path": "results/derived/perceived-contrast-v1/source-manifest.json",
+      "source_sha256": "c66eb875ea71a4eccf43b0743f8d7608c9e694d65e35c1a5533b98312b1fefd1",
+      "destination_sha256": "c66eb875ea71a4eccf43b0743f8d7608c9e694d65e35c1a5533b98312b1fefd1",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/summary.csv",
+      "destination_path": "results/derived/perceived-contrast-v1/summary.csv",
+      "source_sha256": "6c15ca1cbb16077074aaaae764c745b3a6946187264e521fd539c1c4a607a099",
+      "destination_sha256": "6c15ca1cbb16077074aaaae764c745b3a6946187264e521fd539c1c4a607a099",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/derived/perceived-contrast-v1/summary.json",
+      "destination_path": "results/derived/perceived-contrast-v1/summary.json",
+      "source_sha256": "20b9a7f91a12292d426649130f87c12288ef1a97b3563d60a110a26680399c91",
+      "destination_sha256": "20b9a7f91a12292d426649130f87c12288ef1a97b3563d60a110a26680399c91",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/README.md",
+      "destination_path": "results/unified/README.md",
+      "source_sha256": "0978650f01148c4dcd1a473ac46132b2ec5d4d57a2f186f6ef858a112fceb590",
+      "destination_sha256": "0978650f01148c4dcd1a473ac46132b2ec5d4d57a2f186f6ef858a112fceb590",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/archives.json",
+      "destination_path": "results/unified/archives.json",
+      "source_sha256": "e704d9803239be6c365a509a97d6f78fde48b058d0bfce83ec9b9bc8e96fb3a3",
+      "destination_sha256": "e704d9803239be6c365a509a97d6f78fde48b058d0bfce83ec9b9bc8e96fb3a3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-audio15-pilot-v4/README.md",
+      "destination_path": "results/unified/gpt-audio15-pilot-v4/README.md",
+      "source_sha256": "5eb779141eb1bc9abce10d6b6dd44209d3117926eebc7ec2a0ef3412c1528d9d",
+      "destination_sha256": "5eb779141eb1bc9abce10d6b6dd44209d3117926eebc7ec2a0ef3412c1528d9d",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-audio15-pilot-v4/archives.json",
+      "destination_path": "results/unified/gpt-audio15-pilot-v4/archives.json",
+      "source_sha256": "c68f4900ab27beac374b15a8ceaa560c7e2e15f2ff39e4183fc356a139042fb0",
+      "destination_sha256": "c68f4900ab27beac374b15a8ceaa560c7e2e15f2ff39e4183fc356a139042fb0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-audio15-pilot-v4/original/gpt-audio-1.5/manifest.json",
+      "destination_path": "results/unified/gpt-audio15-pilot-v4/original/gpt-audio-1.5/manifest.json",
+      "source_sha256": "2b6229d7f1548da12d43917b257597cac0bc363e5908af9a620c081285a64e28",
+      "destination_sha256": "2b6229d7f1548da12d43917b257597cac0bc363e5908af9a620c081285a64e28",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-audio15-pilot-v4/original/gpt-audio-1.5/scores.json",
+      "destination_path": "results/unified/gpt-audio15-pilot-v4/original/gpt-audio-1.5/scores.json",
+      "source_sha256": "8e7a85e5850e90236327a6acf61ecf9f1998082834d6239b1ae6d6eb62afd5b9",
+      "destination_sha256": "8e7a85e5850e90236327a6acf61ecf9f1998082834d6239b1ae6d6eb62afd5b9",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/README.md",
+      "destination_path": "results/unified/gpt-realtime21-resumable/README.md",
+      "source_sha256": "85d9ff987d906a52b4309a20934204ffed56f2f8d4f469342b3808f8958a1ab5",
+      "destination_sha256": "85d9ff987d906a52b4309a20934204ffed56f2f8d4f469342b3808f8958a1ab5",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/archives.json",
+      "destination_path": "results/unified/gpt-realtime21-resumable/archives.json",
+      "source_sha256": "1c3459a8208bb4ba63ba87fe5d85a6e08859c3634ae0226afe344afcc6b34794",
+      "destination_sha256": "1c3459a8208bb4ba63ba87fe5d85a6e08859c3634ae0226afe344afcc6b34794",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/manifest.json",
+      "destination_path": "results/unified/gpt-realtime21-resumable/manifest.json",
+      "source_sha256": "726b1514741156cd80a63f5ad64953c7cafa64afbab8afba466aec21ab739337",
+      "destination_sha256": "726b1514741156cd80a63f5ad64953c7cafa64afbab8afba466aec21ab739337",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/scores-original.json",
+      "destination_path": "results/unified/gpt-realtime21-resumable/scores-original.json",
+      "source_sha256": "0ad7e9662ec441fb02f0fa9c558d015680dc7983a4e19611a26cb085a16bf6e3",
+      "destination_sha256": "0ad7e9662ec441fb02f0fa9c558d015680dc7983a4e19611a26cb085a16bf6e3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/scores-parser-v2.json",
+      "destination_path": "results/unified/gpt-realtime21-resumable/scores-parser-v2.json",
+      "source_sha256": "4c10e72dd61e464f3f599758abc7c9f2c361d69bdbb67b795e371988c3656d42",
+      "destination_sha256": "4c10e72dd61e464f3f599758abc7c9f2c361d69bdbb67b795e371988c3656d42",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/scores-strict.json",
+      "destination_path": "results/unified/gpt-realtime21-resumable/scores-strict.json",
+      "source_sha256": "532e47c57c1df29c91592e324eb79c3173bb5f5386b37959ef98d35cb5eb86eb",
+      "destination_sha256": "532e47c57c1df29c91592e324eb79c3173bb5f5386b37959ef98d35cb5eb86eb",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/gpt-realtime21-resumable/usage-summary.json",
+      "destination_path": "results/unified/gpt-realtime21-resumable/usage-summary.json",
+      "source_sha256": "7e97eca6bc73ce5139a866ade37b767767261d43e173a068957225b691005bfc",
+      "destination_sha256": "7e97eca6bc73ce5139a866ade37b767767261d43e173a068957225b691005bfc",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/phi4-full-v4/README.md",
+      "destination_path": "results/unified/phi4-full-v4/README.md",
+      "source_sha256": "15511c2e529da5e31b11cd01114f30734ab35f09970cf7a43b71c896df262b57",
+      "destination_sha256": "15511c2e529da5e31b11cd01114f30734ab35f09970cf7a43b71c896df262b57",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/phi4-full-v4/archives.json",
+      "destination_path": "results/unified/phi4-full-v4/archives.json",
+      "source_sha256": "3bca6c13090fcf41c4a3ad6e4b7fa4a63c73fac6197791de440d1e3c50bcce44",
+      "destination_sha256": "3bca6c13090fcf41c4a3ad6e4b7fa4a63c73fac6197791de440d1e3c50bcce44",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/phi4-full-v4/manifest.json",
+      "destination_path": "results/unified/phi4-full-v4/manifest.json",
+      "source_sha256": "97bd9489af381ddf9ec1e9c050f1cd475d4a47bbfcdff323feecbf10c8f87031",
+      "destination_sha256": "97bd9489af381ddf9ec1e9c050f1cd475d4a47bbfcdff323feecbf10c8f87031",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/phi4-full-v4/scores-original.json",
+      "destination_path": "results/unified/phi4-full-v4/scores-original.json",
+      "source_sha256": "eb827adf4dabd7909712797cea34fdd83e44d5d583373c6b05f75bbd01208341",
+      "destination_sha256": "eb827adf4dabd7909712797cea34fdd83e44d5d583373c6b05f75bbd01208341",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/phi4-full-v4/scores-parser-v2.json",
+      "destination_path": "results/unified/phi4-full-v4/scores-parser-v2.json",
+      "source_sha256": "ec7aec86e9f3de51683107a0a84c1ba911247bb8fa4d141d647d922bb8abb343",
+      "destination_sha256": "ec7aec86e9f3de51683107a0a84c1ba911247bb8fa4d141d647d922bb8abb343",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/phi4-full-v4/scores-strict.json",
+      "destination_path": "results/unified/phi4-full-v4/scores-strict.json",
+      "source_sha256": "65dc55fa098efa8366a1d552e1182b12845d89fcd23422770aacef37f11f9059",
+      "destination_sha256": "65dc55fa098efa8366a1d552e1182b12845d89fcd23422770aacef37f11f9059",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen-voxtral-full-v4/README.md",
+      "destination_path": "results/unified/qwen-voxtral-full-v4/README.md",
+      "source_sha256": "3d9d6bfb02ed29cebd44f5183d6621d67476624ebf74256d0759893357e4ed6b",
+      "destination_sha256": "3d9d6bfb02ed29cebd44f5183d6621d67476624ebf74256d0759893357e4ed6b",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen-voxtral-full-v4/qwen/manifest.json",
+      "destination_path": "results/unified/qwen-voxtral-full-v4/qwen/manifest.json",
+      "source_sha256": "398d936d21d2908c7d486deca955c22905f590429475c97d0ce4e18bb4d44a7f",
+      "destination_sha256": "398d936d21d2908c7d486deca955c22905f590429475c97d0ce4e18bb4d44a7f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen-voxtral-full-v4/qwen/scores.json",
+      "destination_path": "results/unified/qwen-voxtral-full-v4/qwen/scores.json",
+      "source_sha256": "8520ca1a0b4a6583040aa6712838c3b5a2fa3f21411922f98be64cec61173e8e",
+      "destination_sha256": "8520ca1a0b4a6583040aa6712838c3b5a2fa3f21411922f98be64cec61173e8e",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen-voxtral-full-v4/voxtral/manifest.json",
+      "destination_path": "results/unified/qwen-voxtral-full-v4/voxtral/manifest.json",
+      "source_sha256": "a6b705ed680beb402ab62a1f741d1978dbf67383aad9e181adf5cd3dea7b9a75",
+      "destination_sha256": "a6b705ed680beb402ab62a1f741d1978dbf67383aad9e181adf5cd3dea7b9a75",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen-voxtral-full-v4/voxtral/scores.json",
+      "destination_path": "results/unified/qwen-voxtral-full-v4/voxtral/scores.json",
+      "source_sha256": "275b0f9a884886832de579fc8873ac6725459c76f58eee78c94ee0dc1992184a",
+      "destination_sha256": "275b0f9a884886832de579fc8873ac6725459c76f58eee78c94ee0dc1992184a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen25-omni-full-v4/README.md",
+      "destination_path": "results/unified/qwen25-omni-full-v4/README.md",
+      "source_sha256": "95e9df9408f565346c796cefbade6318a3857b8b3019de2b141ef1cf6f5908b0",
+      "destination_sha256": "95e9df9408f565346c796cefbade6318a3857b8b3019de2b141ef1cf6f5908b0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen25-omni-full-v4/manifest.json",
+      "destination_path": "results/unified/qwen25-omni-full-v4/manifest.json",
+      "source_sha256": "94a0249ebe3ab8d8d2bd85572d66eaa093d870373433a2e6582dd9dbdab93fe3",
+      "destination_sha256": "94a0249ebe3ab8d8d2bd85572d66eaa093d870373433a2e6582dd9dbdab93fe3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen25-omni-full-v4/scores-original.json",
+      "destination_path": "results/unified/qwen25-omni-full-v4/scores-original.json",
+      "source_sha256": "c2a963847c790d9c61f5464f203edf8583b6f3a756a465b3a6fea0632bb9772a",
+      "destination_sha256": "c2a963847c790d9c61f5464f203edf8583b6f3a756a465b3a6fea0632bb9772a",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen25-omni-full-v4/scores-parser-v2.json",
+      "destination_path": "results/unified/qwen25-omni-full-v4/scores-parser-v2.json",
+      "source_sha256": "f0059a209631faaca797278553b15698399696a2887a56f358fb87e2002969d0",
+      "destination_sha256": "f0059a209631faaca797278553b15698399696a2887a56f358fb87e2002969d0",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "results/unified/qwen25-omni-full-v4/scores-strict.json",
+      "destination_path": "results/unified/qwen25-omni-full-v4/scores-strict.json",
+      "source_sha256": "4d7622a2d138ab1bd2c6e8625001b3f55252fa7afc76e840df3db24751693f56",
+      "destination_sha256": "4d7622a2d138ab1bd2c6e8625001b3f55252fa7afc76e840df3db24751693f56",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "scripts/check_experiment2.py",
+      "destination_path": "scripts/check_experiment2.py",
+      "source_sha256": "2e0e3c662fff10e2118d06e3e4cf8e3c5bbeeff9cddf98eedc6a203ed8cd1fe9",
+      "destination_sha256": "2e0e3c662fff10e2118d06e3e4cf8e3c5bbeeff9cddf98eedc6a203ed8cd1fe9",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "scripts/setup-experiment2.sh",
+      "destination_path": "scripts/setup-experiment2.sh",
+      "source_sha256": "9eff6a04092ee3ed5541675e99d433ddecdffb309a743e82233e5b1d5f6415a2",
+      "destination_sha256": "9eff6a04092ee3ed5541675e99d433ddecdffb309a743e82233e5b1d5f6415a2",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "scripts/stage_cluster.py",
+      "destination_path": "scripts/stage_cluster.py",
+      "source_sha256": "b3d42840eb677b9b2fb48e64eb1bec526c415b3ac0f174e372659d050f5c264d",
+      "destination_sha256": "cef8a4e4be01cadbf8b2c6c08dbf43261d241c1d732647f7bb356f5a49b793a5",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "scripts/stage_unified.py",
+      "destination_path": "scripts/stage_unified.py",
+      "source_sha256": "40c254d48efcc4cc5a103ccc0bf724af510332c30491dff33fee4fad47c1727a",
+      "destination_sha256": "893aea2546ebd30ca17daea9485e435864a1b156ae2b64804d08abad5a243b8f",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "scripts/verify_saved_results.py",
+      "destination_path": "scripts/verify_saved_results.py",
+      "source_sha256": "f9ba259ad50278ab3a935f3c6c04ddc6c6c0ed3ed7d9855337c887d8bdbc78a7",
+      "destination_sha256": "6479a28512d37d0d447f7212f2886190c97554bbc4de4111c9e36a29365e2ff3",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "tests/test_pilot.py",
+      "destination_path": "tests/test_pilot.py",
+      "source_sha256": "bd9409e726170e8f482aefd0b41da9db631ec318903f37682e4fec2842a2c889",
+      "destination_sha256": "bd9409e726170e8f482aefd0b41da9db631ec318903f37682e4fec2842a2c889",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "tests/test_run_readiness.py",
+      "destination_path": "tests/test_run_readiness.py",
+      "source_sha256": "e097f39eec9fbd4bddaad7389ac3dbc2e8e4495334db372c284c6d82a1b50586",
+      "destination_sha256": "e097f39eec9fbd4bddaad7389ac3dbc2e8e4495334db372c284c6d82a1b50586",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "work/audit_core.py",
+      "destination_path": "work/audit_core.py",
+      "source_sha256": "b149c8a7d963744df0a0a932dd0ff03d9e1e1514608851195acecdb4bb8200a3",
+      "destination_sha256": "b149c8a7d963744df0a0a932dd0ff03d9e1e1514608851195acecdb4bb8200a3",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "work/build_analysis.py",
+      "destination_path": "work/build_analysis.py",
+      "source_sha256": "1d7878c122f0d9f6f81be5102a8e23b4ea394e056f09b2ea2c921191a1208498",
+      "destination_sha256": "1d7878c122f0d9f6f81be5102a8e23b4ea394e056f09b2ea2c921191a1208498",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "work/build_report.py",
+      "destination_path": "work/build_report.py",
+      "source_sha256": "a3817e4633f1029bacd3ffb260a8c73ede429d8bc8a1013cb7080245ed171c82",
+      "destination_sha256": "a3817e4633f1029bacd3ffb260a8c73ede429d8bc8a1013cb7080245ed171c82",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "work/export.py",
+      "destination_path": "work/export.py",
+      "source_sha256": "7154faa5980ec94872ce2a1c412c0af19dfdef76268d51007993a28b45f9479a",
+      "destination_sha256": "0cbb289c3f9c07c6eb0a5a2fe14208e0488075f0478f568e30d0ac8048e44384",
+      "adapted": true
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "work/patch_core.py",
+      "destination_path": "work/patch_core.py",
+      "source_sha256": "2cb618f847caee771ea83d658275e8acf7c68ae405c74dfd42789599383b3efb",
+      "destination_sha256": "2cb618f847caee771ea83d658275e8acf7c68ae405c74dfd42789599383b3efb",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "work/render_charts.cjs",
+      "destination_path": "work/render_charts.cjs",
+      "source_sha256": "397ba4ea8bf127c4a3918a4fc4ff1bad0a913c2c829eaff0b5277bd97245315b",
+      "destination_sha256": "397ba4ea8bf127c4a3918a4fc4ff1bad0a913c2c829eaff0b5277bd97245315b",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "package.json",
+      "destination_path": "package.json",
+      "source_sha256": "39ea447b692fe61c0bedef2d8e5fe130dc7a4dd2905c63a12945e8fa823bc09f",
+      "destination_sha256": "39ea447b692fe61c0bedef2d8e5fe130dc7a4dd2905c63a12945e8fa823bc09f",
+      "adapted": false
+    },
+    {
+      "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+      "source_commit": "077cef9c9373e6883f195294e24b606bf94a9602",
+      "source_path": "SARCASM-CLUSTER-RUN.md",
+      "destination_path": "SARCASM-CLUSTER-RUN.md",
+      "source_sha256": "336ca41196cd2f862de9f292a215daad555e0629b5c7bac59724cd45716b81ef",
+      "destination_sha256": "336ca41196cd2f862de9f292a215daad555e0629b5c7bac59724cd45716b81ef",
+      "adapted": false
+    }
+  ],
+  "adaptation_notes": [
+    "Maintained input loading uses explicit external data roots; no private GitHub metadata fallback.",
+    "Historical execution sources retain original bytes and configuration; corpus references and raw responses omitted.",
+    "Derived analysis-partition membership lists replaced with counts.",
+    "Synthetic test proofs describe temporary fixture source, not a live model qualification.",
+    "Compact prediction CSVs exported through a field allowlist after source archive hash verification.",
+    "Runtime ignore rules are anchored so archived provenance source files remain tracked in clean checkouts."
+  ],
+  "companion_additions": [
+    {
+      "path": ".gitignore",
+      "sha256": "a84f9a7da855ddec6f57edd503d01861d52dca35233a7b699574e17d3e6b8ca9",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "EXTERNAL_INPUTS.md",
+      "sha256": "87c9077ebff06606d0f5f5e753bbbdfc25820dc8282e082e0242ae4a36df42c0",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "README.md",
+      "sha256": "466965ed1d7f1a62ae486260252a4aa7726c0c41d2c078eb73a5df84ca53754c",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "SARCASM-CLUSTER-RUN.md",
+      "sha256": "336ca41196cd2f862de9f292a215daad555e0629b5c7bac59724cd45716b81ef",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "irene-scripts/test_compact_prediction_export.py",
+      "sha256": "8e049c36f328288289707b4334afc4439addd08bc9d59189a3382f28b7718fd4",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "irene-scripts/test_external_data.py",
+      "sha256": "a45540f1470aee575e6ec573ac370b90eed40f7835276e5aed7279f887960378",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "package.json",
+      "sha256": "39ea447b692fe61c0bedef2d8e5fe130dc7a4dd2905c63a12945e8fa823bc09f",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "requirements-analysis.txt",
+      "sha256": "36332559b86b80b32b734246a2b0917a92d3a8f3eaca0e92c3389dd4a06cb1df",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "requirements-inference.txt",
+      "sha256": "6804c490f04cd99961646289051be4be2b5496e0cbbdf40e22c2882058eff143",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "results/compact-predictions/gpt-realtime-2.1.csv",
+      "sha256": "a1e862e282c0750b37655a3e1a78cc42984a26328118a584b9eab3a2efe09b7b",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "results/compact-predictions/manifest.json",
+      "sha256": "31329e4c33a2455153b3d66993925cfd934000719d95d7009fe484f49ba9ac26",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "results/compact-predictions/phi4.csv",
+      "sha256": "435eaf99348b2f3b731fac12167f089156f5f3e9695b5fe8a47bf3d0a2e956cf",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "results/compact-predictions/qwen.csv",
+      "sha256": "a36bbd2b8be69aeaeff5f21e16c7b961963396bb7f55481125d3692e7f917f93",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "results/compact-predictions/qwen2.5-omni.csv",
+      "sha256": "2a3bcab135d53a1f12718fa621ed780988acdd66f9fd3b69db5c50a7246167f5",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "results/compact-predictions/voxtral.csv",
+      "sha256": "12a74df324e4b9d822e46401bc4b508612205dfc7264dce6e0a7a5b92c71dc8c",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "scripts/export_compact_predictions.py",
+      "sha256": "ec17175b44363a1363a3272f0a2f00521bca155c674626fb9efe117a55ba454b",
+      "origin": "companion adaptation or derived prediction export"
+    },
+    {
+      "path": "work/render_charts.cjs",
+      "sha256": "397ba4ea8bf127c4a3918a4fc4ff1bad0a913c2c829eaff0b5277bd97245315b",
+      "origin": "companion adaptation or derived prediction export"
+    }
+  ]
+}

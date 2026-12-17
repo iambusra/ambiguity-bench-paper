@@ -1,0 +1,22 @@
+{
+  "name": "oruk-human-validation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check balanced-allocation.mjs && node --check expert-allocation.mjs && node --check researcher-review.mjs && node --check researcher-ui/app.js && node --check hf-source.mjs && node --check validation-logic.mjs && node --check validation-report.mjs && node --check scripts/export_validation_results.mjs && node --check public/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.864.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.8"
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "source_repository": "https://github.com/iambusra/ambiguity-bench-model-experiments",
+  "source_commit": "887c18bd4dbafb55280a76ca7e3848cfe264b9da",
+  "dataset_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "metadata_sources": [
+    {
+      "path": "REPOSITORY/provenance/unified-runs/gpt-realtime21-resumable/release-metadata/contrast/metadata.jsonl",
+      "sha256": "f5878880515735ea2c11f0c3755c16c3b97d3508dc39186c9d5c3e99210fbea5",
+      "view": "contrast",
+      "rows": 1206
+    },
+    {
+      "path": "REPOSITORY/provenance/unified-runs/gpt-realtime21-resumable/release-metadata/perception/metadata.jsonl",
+      "sha256": "b1c2614774946e7bd40e7256138a9ebe86bcd3ac5e1002f679060988e076c90a",
+      "view": "perception",
+      "rows": 3260
+    }
+  ],
+  "models": [
+    {
+      "model": "qwen",
+      "display_name": "Qwen2-Audio-7B-Instruct",
+      "archive_path": "EXTERNAL/qwen-voxtral-full-results.zip",
+      "archive_sha256": "7994ef526e41d42c51aee9ce50de6435a2d8da9d725a8387fa660670fa8bf3dc",
+      "prediction_member": "qwen/expanded-predictions.json",
+      "prediction_member_sha256": "4c8a6ccab0cd2b10bfc74b7f15a3ae8f66b2bc483213699d36f01cfd6b729efc",
+      "scores_path": "REPOSITORY/results/unified/qwen-voxtral-full-v4/qwen/scores.json",
+      "scores_sha256": "8520ca1a0b4a6583040aa6712838c3b5a2fa3f21411922f98be64cec61173e8e",
+      "main_trials": 26796,
+      "excluded_historical_trials": 776,
+      "groups": [
+        {
+          "track": "audio_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5464974174874337,
+          "micro_accuracy": 0.5563847429519071,
+          "status_counts": {
+            "ok": 2399,
+            "invalid_output": 13
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.7052025977021441,
+          "micro_accuracy": 0.7119631901840491,
+          "status_counts": {
+            "ok": 6483,
+            "invalid_output": 37
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5300024514048391,
+          "micro_accuracy": 0.5406301824212272,
+          "status_counts": {
+            "ok": 2399,
+            "invalid_output": 13
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.783719489325403,
+          "micro_accuracy": 0.7868098159509203,
+          "status_counts": {
+            "ok": 6480,
+            "invalid_output": 40
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.4951722756410256,
+          "micro_accuracy": 0.494195688225539,
+          "status_counts": {
+            "ok": 2384,
+            "invalid_output": 28
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.7753304373719877,
+          "micro_accuracy": 0.7782208588957055,
+          "status_counts": {
+            "ok": 6470,
+            "invalid_output": 50
+          },
+          "saved_scores_matched": true
+        }
+      ]
+    },
+    {
+      "model": "voxtral",
+      "display_name": "Voxtral-Mini-3B-2507",
+      "archive_path": "EXTERNAL/qwen-voxtral-full-results.zip",
+      "archive_sha256": "7994ef526e41d42c51aee9ce50de6435a2d8da9d725a8387fa660670fa8bf3dc",
+      "prediction_member": "voxtral/expanded-predictions.json",
+      "prediction_member_sha256": "81d7e674b767ccfef21cd3ed61b20781f99cd77d8d4ec716087b845c855bcd40",
+      "scores_path": "REPOSITORY/results/unified/qwen-voxtral-full-v4/voxtral/scores.json",
+      "scores_sha256": "275b0f9a884886832de579fc8873ac6725459c76f58eee78c94ee0dc1992184a",
+      "main_trials": 26796,
+      "excluded_historical_trials": 776,
+      "groups": [
+        {
+          "track": "audio_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.559823905934062,
+          "micro_accuracy": 0.5725538971807629,
+          "status_counts": {
+            "ok": 2393,
+            "invalid_output": 19
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.7702146606847361,
+          "micro_accuracy": 0.7656441717791411,
+          "status_counts": {
+            "ok": 6362,
+            "invalid_output": 158
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5245337014048391,
+          "micro_accuracy": 0.5339966832504146,
+          "status_counts": {
+            "ok": 2378,
+            "invalid_output": 34
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.7878843775216599,
+          "micro_accuracy": 0.7866564417177914,
+          "status_counts": {
+            "ok": 6290,
+            "invalid_output": 230
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5,
+          "micro_accuracy": 0.5,
+          "status_counts": {
+            "ok": 2412
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.7015543220013976,
+          "micro_accuracy": 0.6958588957055215,
+          "status_counts": {
+            "ok": 6506,
+            "invalid_output": 14
+          },
+          "saved_scores_matched": true
+        }
+      ]
+    },
+    {
+      "model": "qwen2.5-omni",
+      "display_name": "Qwen2.5-Omni-7B",
+      "archive_path": "EXTERNAL/qwen25-omni-full-results.zip",
+      "archive_sha256": "8645f7e28807b85cce0161ea79e5494884c18fe7aeda72dd033f61706d3f1364",
+      "prediction_member": "qwen2.5-omni/expanded-predictions.json",
+      "prediction_member_sha256": "8e402861a02596a84148331e1e4fd9fb886536a25b3132aacf120237b978c15f",
+      "scores_path": "REPOSITORY/results/unified/qwen25-omni-full-v4/scores-parser-v2.json",
+      "scores_sha256": "f0059a209631faaca797278553b15698399696a2887a56f358fb87e2002969d0",
+      "main_trials": 26796,
+      "excluded_historical_trials": 776,
+      "groups": [
+        {
+          "track": "audio_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5645872237681716,
+          "micro_accuracy": 0.5974295190713101,
+          "status_counts": {
+            "ok": 2412
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.8150850696820675,
+          "micro_accuracy": 0.8170245398773006,
+          "status_counts": {
+            "ok": 6520
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5369345752869179,
+          "micro_accuracy": 0.5464344941956882,
+          "status_counts": {
+            "ok": 2411,
+            "invalid_output": 1
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.8320965294999513,
+          "micro_accuracy": 0.8326687116564417,
+          "status_counts": {
+            "ok": 6519,
+            "invalid_output": 1
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5,
+          "micro_accuracy": 0.5,
+          "status_counts": {
+            "ok": 2412
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.8229215989297742,
+          "micro_accuracy": 0.8230061349693252,
+          "status_counts": {
+            "ok": 6520
+          },
+          "saved_scores_matched": true
+        }
+      ]
+    },
+    {
+      "model": "phi4",
+      "display_name": "Phi-4-multimodal-instruct",
+      "archive_path": "EXTERNAL/phi4-full-results.zip",
+      "archive_sha256": "309badcd4a61edf87a1d63d91ff1ff1a5c94321bd45f60c2f1f524866826e380",
+      "prediction_member": "phi4/expanded-predictions.json",
+      "prediction_member_sha256": "5909ec5638f5e8f033450dbb3af50a729d921ef492e284f0fd82fd771d21a7cb",
+      "scores_path": "REPOSITORY/results/unified/phi4-full-v4/scores-parser-v2.json",
+      "scores_sha256": "ec7aec86e9f3de51683107a0a84c1ba911247bb8fa4d141d647d922bb8abb343",
+      "main_trials": 26796,
+      "excluded_historical_trials": 776,
+      "groups": [
+        {
+          "track": "audio_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5247616697854414,
+          "micro_accuracy": 0.5310945273631841,
+          "status_counts": {
+            "ok": 2340,
+            "invalid_output": 72
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.6566819013185162,
+          "micro_accuracy": 0.658282208588957,
+          "status_counts": {
+            "ok": 6381,
+            "invalid_output": 139
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5171131588805971,
+          "micro_accuracy": 0.5236318407960199,
+          "status_counts": {
+            "ok": 2380,
+            "invalid_output": 32
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.6421865914739435,
+          "micro_accuracy": 0.644478527607362,
+          "status_counts": {
+            "ok": 6458,
+            "invalid_output": 62
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.49804158197831977,
+          "micro_accuracy": 0.49917081260364843,
+          "status_counts": {
+            "ok": 2408,
+            "invalid_output": 4
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.7929809576692896,
+          "micro_accuracy": 0.7907975460122699,
+          "status_counts": {
+            "ok": 6494,
+            "invalid_output": 26
+          },
+          "saved_scores_matched": true
+        }
+      ]
+    },
+    {
+      "model": "gpt-realtime-2.1",
+      "display_name": "GPT-Realtime-2.1",
+      "archive_path": "EXTERNAL/realtime-complete-results.zip",
+      "archive_sha256": "6876b325f90c8501e03e1a005a3d4ced4bcd6659424664feab79cde05c084329",
+      "prediction_member": "gpt-realtime-2.1/expanded-predictions.json",
+      "prediction_member_sha256": "cc62d3fc640dc04a100006ad80b4b84dfbeb331295f39874168d3158640eb6b4",
+      "scores_path": "REPOSITORY/results/unified/gpt-realtime21-resumable/scores-parser-v2.json",
+      "scores_sha256": "4c10e72dd61e464f3f599758abc7c9f2c361d69bdbb67b795e371988c3656d42",
+      "main_trials": 26796,
+      "excluded_historical_trials": 776,
+      "groups": [
+        {
+          "track": "audio_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.6234911766077174,
+          "micro_accuracy": 0.664179104477612,
+          "status_counts": {
+            "ok": 2412
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.794271633821659,
+          "micro_accuracy": 0.7953987730061349,
+          "status_counts": {
+            "ok": 6520
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.532360614344868,
+          "micro_accuracy": 0.5302653399668324,
+          "status_counts": {
+            "ok": 2412
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "audio_reference",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.8435613621034863,
+          "micro_accuracy": 0.8430981595092024,
+          "status_counts": {
+            "ok": 6520
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "contrast",
+          "recordings": 1206,
+          "trials": 2412,
+          "macro_accuracy": 0.5,
+          "micro_accuracy": 0.5,
+          "status_counts": {
+            "ok": 2412
+          },
+          "saved_scores_matched": true
+        },
+        {
+          "track": "text_only",
+          "view": "perception",
+          "recordings": 3260,
+          "trials": 6520,
+          "macro_accuracy": 0.8442494360447602,
+          "micro_accuracy": 0.8437116564417177,
+          "status_counts": {
+            "ok": 6520
+          },
+          "saved_scores_matched": true
+        }
+      ]
+    }
+  ],
+  "total_main_trials": 133980,
+  "metadata_recordings": 4466,
+  "oruk_results_included": false,
+  "historical_diagnostic_included": false,
+  "parser_note": "Frozen v1 and v2 parsers implement identical behavior for task=interpretation: v2 changes the option-echo separator only for task=sarcasm. Main-task predictions are preserved; raw receipts are not claimed to have been reparsed. Historical sarcasm remains separate. Omni/Phi4/Realtime raw-receipt audits report zero changes under the common policy; Qwen/Voxtral exports omit raw receipts.",
+  "verification": "Original historical views: prediction labels, grouping, both orders, duplicate trial keys, fixed denominator, category means, macro and micro reproduced from expanded saved predictions before analysis repartitioning. No inference or frozen source scripts executed.",
+  "analysis_partition_manifest": "analysis-partition.json"
+}

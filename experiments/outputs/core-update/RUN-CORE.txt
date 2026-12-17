@@ -1,0 +1,104 @@
+CORE UPDATE, OCTOBER 15, 2026
+
+Apply this update inside the existing /nlp/scr/busra/bench directory.
+It does not install packages or change experiment2. Preserve all existing data,
+audio, model-lock.json, original results and ledgers. Do not run old jobs at the
+same time as the update. No inference was performed to prepare this update.
+
+CHANGES
+Core is the frozen 84 unanimous pairs, 168 recordings. Core membership is in
+ data/core.json; no gold labels are read by inference. Scoring reads gold only.
+The four already inspected primary pilot pairs are included in the all-core
+report and excluded from the separate 80-pair primary_uninspected report.
+Uninspected does not mean unseen sentences or speakers.
+
+Oruk reuses the original results/resonance1 and results/resonance2 responses,
+validating their hashes and HTTP status. With the current pilot cache, each
+model reuses 8 core recordings and processes 160 new ones: 320 new API calls.
+The 16 secondary-pilot API responses also remain in the shared spending ledger.
+No secondary full run is submitted by these scripts.
+
+Qwen and Voxtral use the original prompt and both A/B orders. No threshold or
+prompt is selected using the pilot labels. Singular audio=[wave] fixes Qwen's
+processor call. Both processors must return finite, nonempty audio features;
+Qwen must also return valid audio-frame masks. Shapes are saved per response.
+
+New local results go to results/v2/qwen and results/v2/voxtral. Old generations
+are preserved, but cannot supply the new answer probabilities. Each v2 result
+includes normalized first-position A/B probabilities, the total vocabulary
+probability mass of A+B, generated response, and audio input shapes. A/B must
+be distinct single tokens, or the runner stops. These relative probabilities
+are conditional on choosing A or B, not calibrated certainty about sarcasm.
+Very low A+B mass should be treated as a diagnostic limitation.
+
+The main local-model score is the arithmetic mean of sarcasm probabilities
+across both option orders. Oruk uses its existing sarcasm score, with no fitted
+threshold. Main metrics: AUROC and within-pair ranking (ties get half credit).
+Each local model's generated classification metrics remain separate by order;
+Oruk's provider-threshold classification remains a secondary metric. Absence
+of a sarcasm label is our binary 'genuine' mapping, not an explicit genuine
+classification by Oruk. Mean scores are not turned into a new binary rule.
+
+Scoring also reports sentence-cluster bootstrap intervals (1000 replicates).
+Repeated speakers across sentences are still a dependence limitation.
+Scoring now uses the Python standard library, avoiding sklearn import delays.
+
+BUDGET
+Original results/oruk-ledger.json is never changed. The runner initializes
+ results/oruk-ledger-v2.json by reconciling completed old entries against saved
+HTTP-success responses, usage and request IDs. Original reservations remain as
+legacy_reserved_usd. Uncertain or failed reservations are not released.
+Any pending request blocks new calls. Do not delete ledgers to retry inference.
+
+The shared cap remains $50, including pilot usage. Each new call reserves
+$0.10/audio minute (one-second minimum) plus $0.01/request, or a higher actual
+reported cost. Published relevant reference and standard subscription-overage
+rates must be at most $0.10/min before calling inference. Reference catalog
+and actual reported usage are saved; missing/unrecognized pricing stops the
+run. New requests are rejected before crossing the shared reservation cap.
+No automatic paid retries. A timeout is pending until manually reconciled.
+This client guard cannot constrain other account users, subscription base
+fees, custom pricing terms or sudden provider billing changes. An account-side
+cap is required for an enforceable account-wide dollar limit.
+
+Resonance 2 model/calibration revision drift stops subsequent requests; the
+new response is retained. Resonance 1 does not expose an equivalent pinned
+revision in the saved API response.
+
+RUN ORDER
+1. Copy update ZIP, back up experiment.py, then unzip into bench.
+2. On SCDT in tmux with experiment2 and HF_TOKEN:
+     python -u experiment.py prepare --scope core
+   Existing model revisions/downloads and pilot audio are reused. This only
+   fetches missing core recordings and prepares audio; no inference.
+3. On sc, inside bench with ORUK_API_KEY and HF_TOKEN exported:
+     mkdir -p logs
+     qcheck=$(sbatch --parsable local-v2.sbatch qwen pilot)
+     vcheck=$(sbatch --parsable local-v2.sbatch voxtral pilot)
+     qcore=$(sbatch --parsable --dependency=afterok:${qcheck} local-v2.sbatch qwen core)
+     vcore=$(sbatch --parsable --dependency=afterok:${vcheck} local-v2.sbatch voxtral core)
+     ocore=$(sbatch --parsable oruk-core.sbatch)
+     sbatch --dependency=afterok:${qcore}:${vcore}:${ocore} score-core.sbatch
+   Preflight jobs check the new runner on the 16 pilot clips. Core local jobs
+   proceed only after their corresponding preflight exits successfully and
+   reuse v2 primary-pilot results. This is an interface check, not model or
+   prompt selection. Core scoring requires all three main jobs to succeed.
+   If a preflight fails, its dependent job remains pending. Fix the error and
+   resubmit dependencies explicitly; do not remove audio assertions to proceed.
+4. Final output: results/summary-v2-core.json.
+
+Oruk output log: logs/oruk_core_JOBID.log. Existing responses print 'reused saved
+response'. Local v2 logs: logs/v2_JOBID.log and .err. Scoring log:
+ logs/score_core_JOBID.log. Keep the submitted IDs. Jobs need not run in tmux;
+they continue after SSH disconnects. Use tmux only for preparation/downloads.
+
+VALIDATION
+Seven local protocol tests passed, including tied AUROC, pair scoring, exact core
+membership, budget arithmetic, and a mocked replay of all 32 saved API results
+that forbids any POST request. Shell syntax and Python compilation passed.
+No GPU execution or new live API inference has been performed. The queued
+preflight jobs verify GPU/model compatibility before local core execution.
+
+Shortcut for all six dependent submissions: bash submit-core.sh. It saves job
+IDs to logs/core-submission-TIMESTAMP.txt. If submission fails partway, do not
+rerun the whole script; inspect that record to avoid duplicate jobs.

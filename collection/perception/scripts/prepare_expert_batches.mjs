@@ -1,0 +1,25 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {digest} from '../hf-source.mjs';
+import {buildExpertPlan,auditExpertPlan} from '../expert-allocation.mjs';
+
+const [manifestFile,out]=process.argv.slice(2);
+if(!manifestFile||!out)throw Error('Usage: node scripts/prepare_expert_batches.mjs MANIFEST OUTPUT_DIRECTORY');
+const manifestBytes=await fs.readFile(manifestFile),manifest=JSON.parse(manifestBytes);
+const remote=`import pg from 'pg';import {recordingStates} from './validation-logic.mjs';
+const c=new pg.Client({connectionString:process.env.DATABASE_URL});await c.connect();await c.query('BEGIN TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY');
+const rows=(await c.query(\"SELECT a.source_recording_id,a.selected_interpretation,a.unusable,a.responded_at,s.validator_id,s.status,s.attention_passed FROM validation_hf_assignments a JOIN validation_hf_sessions s ON s.id=a.session_id WHERE s.is_demo=FALSE AND (s.status='completed' OR (s.status='active' AND s.updated_at>NOW()-($1::text||' minutes')::interval)) ORDER BY s.completed_at,a.id\",[process.env.SESSION_LEASE_MINUTES||60])).rows;
+const at=(await c.query('SELECT NOW() AS at')).rows[0].at;
+await c.query('COMMIT');await c.end();
+const states=recordingStates(rows.map(r=>({...r,validator_id:r.validator_id.trim().toLowerCase()})));
+console.log(JSON.stringify({at,manifest_sha256:process.env.HF_MANIFEST_SHA256,states:[...states].map(([id,s])=>({id,...s}))}));`;
+const output=execFileSync('railway',['ssh','--project','925a4ec3-3450-4c95-9b3c-6595db4494b1','--environment','23da6ca9-dbc9-4416-a4ed-f2a87aaa43e9','--service','53a1715e-66d1-4c33-924d-f350795d887a','--','node','--input-type=module','-e',remote],{encoding:'utf8',maxBuffer:20*1024*1024,timeout:90000});
+const snapshot=JSON.parse(output.split('\n').find(line=>line.startsWith('{"at"')));
+if(snapshot.manifest_sha256!==digest(manifestBytes))throw Error('Local and live manifests differ');
+const pending=snapshot.states.filter(s=>s.status==='needs_tiebreaker'&&s.active_reservations===0).map(s=>s.id);
+const review=snapshot.states.filter(s=>s.status==='researcher_review').map(s=>s.id);
+const plan=buildExpertPlan(manifest.recordings,pending,review,{manifest_sha256:snapshot.manifest_sha256,dataset_revision:manifest.data_revision,snapshot_at:snapshot.at});
+await fs.mkdir(out,{recursive:true,mode:0o700});
+for(const [name,value] of [['snapshot.json',snapshot],['expert-plan.json',plan]])await fs.writeFile(path.join(out,name),JSON.stringify(value,null,2)+'\n',{flag:'wx',mode:0o600});
+console.log(JSON.stringify({...auditExpertPlan(plan,manifest.recordings),active_reserved_ties:snapshot.states.filter(s=>s.status==='needs_tiebreaker'&&s.active_reservations>0).length,output_directory:out}));

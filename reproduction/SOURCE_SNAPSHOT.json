@@ -1,0 +1,167 @@
+{
+  "scope": "Paper revision and maintained plot sources; local source roots are expressed relative to the task workspace.",
+  "files": [
+    {
+      "source": "outputs/six_page_revision/ambiguity_bench_revised.tex",
+      "packaged": "paper/main.tex",
+      "source_sha256": "15c2ed7020d259c2252892b56936008daa6d3c814b2cdc369958201d0386a658",
+      "packaged_sha256": "52549751de33c80625eefb17f4a80ed859e8ea1450f72fb955c4d79c692d9d1d"
+    },
+    {
+      "source": "outputs/six_page_revision/figures/system_workflow.pdf",
+      "packaged": "figures/system_workflow.pdf",
+      "source_sha256": "eac8fbed8380bbde5ef65ed1ba6b9397da160da52d7af491dbee56519465ef8f",
+      "packaged_sha256": "eac8fbed8380bbde5ef65ed1ba6b9397da160da52d7af491dbee56519465ef8f"
+    },
+    {
+      "source": "outputs/six_page_revision/figures/statement-question.pdf",
+      "packaged": "figures/statement-question.pdf",
+      "source_sha256": "70fb92c5480380694ee4d5cb2019fff4e7486561395a8df86913b8fad820dff6",
+      "packaged_sha256": "70fb92c5480380694ee4d5cb2019fff4e7486561395a8df86913b8fad820dff6"
+    },
+    {
+      "source": "outputs/six_page_revision/figures/violence.pdf",
+      "packaged": "figures/violence.pdf",
+      "source_sha256": "fa54acb2f32134e19187eb0e249ca071729e58496aac07ba0e347443346ab30a",
+      "packaged_sha256": "fa54acb2f32134e19187eb0e249ca071729e58496aac07ba0e347443346ab30a"
+    },
+    {
+      "source": "outputs/six_page_revision/figures/perceived-contrast-v1/contrast_perception.pdf",
+      "packaged": "figures/perceived-contrast-v1/contrast_perception.pdf",
+      "source_sha256": "0d497836b8ede006e7a3c4aa91255e6ed0c527679ebd46e2ccde9c4f107857aa",
+      "packaged_sha256": "0d497836b8ede006e7a3c4aa91255e6ed0c527679ebd46e2ccde9c4f107857aa"
+    },
+    {
+      "source": "outputs/six_page_revision/figures/perceived-contrast-v1/transcript_delta.pdf",
+      "packaged": "figures/perceived-contrast-v1/transcript_delta.pdf",
+      "source_sha256": "010bc09cbcf0e33e87461933ea89808519cf919cadb72bcc6524555ffdf94686",
+      "packaged_sha256": "010bc09cbcf0e33e87461933ea89808519cf919cadb72bcc6524555ffdf94686"
+    },
+    {
+      "source": "outputs/six_page_revision/figures/perceived-contrast-v1/input_conds.pdf",
+      "packaged": "figures/perceived-contrast-v1/input_conds.pdf",
+      "source_sha256": "769eb157c5ca6757dcd856deddeb9e4bdca81b0bc5aa12cf43ee6fdba8c0a12a",
+      "packaged_sha256": "769eb157c5ca6757dcd856deddeb9e4bdca81b0bc5aa12cf43ee6fdba8c0a12a"
+    },
+    {
+      "source": "outputs/plot_repair/rebuild_intro_figures.py",
+      "packaged": "reproduction/rebuild_intro_figures.py",
+      "source_sha256": "a3503017c5ac12054ecc55e8fb8528a873b0c732331f3afe31e61408d593bf85",
+      "packaged_sha256": "5ee82771e00d169017df96c476d3a13b446ca516795761d83c4a0265480459a0"
+    },
+    {
+      "source": "outputs/plot_repair/rebuild_results_figures.py",
+      "packaged": "reproduction/rebuild_results_figures.py",
+      "source_sha256": "9d790f086e4fbec10802f9a9b20e5c46ed8aee9a5380714ca28a254848925862",
+      "packaged_sha256": "7bf4d5822c122a0484ddae0d40b5f09e6ad17176bee4957c4dad200af93022bb"
+    },
+    {
+      "source": "outputs/plot_repair/rebuild_workflow_figure.py",
+      "packaged": "reproduction/rebuild_workflow_figure.py",
+      "source_sha256": "c681568b9b04248c64ce65523873a96092a87d17ef4578bd3bf99dfdd824afec",
+      "packaged_sha256": "b8cb40cf1fb4055dcaf6da234a47afe7075301c0a9744ca07541e7313e3f1ae3"
+    },
+    {
+      "source": "outputs/intro_figures_revised/qvs_058_speaker_0077_r2.csv",
+      "packaged": "reproduction/inputs/acoustics/qvs_058_speaker_0077_r2.csv",
+      "source_sha256": "41de95eccecaa285995580806a7071c8b806995a826bccdc445e4583d6850ea5",
+      "packaged_sha256": "41de95eccecaa285995580806a7071c8b806995a826bccdc445e4583d6850ea5"
+    },
+    {
+      "source": "outputs/intro_figures_revised/qvs_058_speaker_0077_r1.csv",
+      "packaged": "reproduction/inputs/acoustics/qvs_058_speaker_0077_r1.csv",
+      "source_sha256": "ebb097bb5ffc11bcbdf5cd56f546c16ee11e5cfbbf7ae1ca9c3176999366077d",
+      "packaged_sha256": "ebb097bb5ffc11bcbdf5cd56f546c16ee11e5cfbbf7ae1ca9c3176999366077d"
+    },
+    {
+      "source": "outputs/intro_figures_revised/cf_005_speaker_0077_r1.csv",
+      "packaged": "reproduction/inputs/acoustics/cf_005_speaker_0077_r1.csv",
+      "source_sha256": "9712eddabf236b15c0fa50718c43f43afe345486976f44e0cd8127fd2a78c02b",
+      "packaged_sha256": "9712eddabf236b15c0fa50718c43f43afe345486976f44e0cd8127fd2a78c02b"
+    },
+    {
+      "source": "outputs/intro_figures_revised/cf_005_speaker_0077_r2.csv",
+      "packaged": "reproduction/inputs/acoustics/cf_005_speaker_0077_r2.csv",
+      "source_sha256": "be387e206f862e68bea0090a18fcc48b9f8379ed08b6fd930f26398c25979b40",
+      "packaged_sha256": "be387e206f862e68bea0090a18fcc48b9f8379ed08b6fd930f26398c25979b40"
+    },
+    {
+      "source": "outputs/intro_figures_revised/statement_question_measurements.json",
+      "packaged": "reproduction/inputs/acoustics/statement_question_measurements.json",
+      "source_sha256": "39876fe177d6eda81bd81c496c6d2b0295bc6ba27668e96adeb0aa4ac288eecd",
+      "packaged_sha256": "86f25404cf51e2d76ad7026912573cf0f6b493112f88fa73791ede5b8401a110"
+    },
+    {
+      "source": "outputs/intro_figures_revised/violence_measurements.json",
+      "packaged": "reproduction/inputs/acoustics/violence_measurements.json",
+      "source_sha256": "0d3a004fdaeab8766ec503c011f4ef519afbe615ab782531737595cbe8123beb",
+      "packaged_sha256": "2f75728c4e633f0218433f7cc9170bb889c43d5cd068bd511a398d755266bebf"
+    },
+    {
+      "source": "checkouts/ambiguity-bench-model-experiments/results/derived/perceived-contrast-v1/summary.csv",
+      "packaged": "reproduction/inputs/results/summary.csv",
+      "source_sha256": "6c15ca1cbb16077074aaaae764c745b3a6946187264e521fd539c1c4a607a099",
+      "packaged_sha256": "6c15ca1cbb16077074aaaae764c745b3a6946187264e521fd539c1c4a607a099"
+    },
+    {
+      "source": "checkouts/ambiguity-bench-model-experiments/results/derived/perceived-contrast-v1/category_results.csv",
+      "packaged": "reproduction/inputs/results/category_results.csv",
+      "source_sha256": "d761a313c5d6dfce5fc6c117fea8bdb74031d670b4ec3af61cf26c5daff1e03a",
+      "packaged_sha256": "d761a313c5d6dfce5fc6c117fea8bdb74031d670b4ec3af61cf26c5daff1e03a"
+    },
+    {
+      "source": "checkouts/ambiguity-bench-model-experiments/results/derived/perceived-contrast-v1/summary.json",
+      "packaged": "reproduction/inputs/results/summary.json",
+      "source_sha256": "20b9a7f91a12292d426649130f87c12288ef1a97b3563d60a110a26680399c91",
+      "packaged_sha256": "20b9a7f91a12292d426649130f87c12288ef1a97b3563d60a110a26680399c91"
+    },
+    {
+      "source": "checkouts/ambiguity-bench-model-experiments/results/derived/perceived-contrast-v1/macro_f1.json",
+      "packaged": "reproduction/inputs/results/macro_f1.json",
+      "source_sha256": "a895e823157cda32f330bbdfdfd93f4ce6989a2767751211f72e9a47456ed74b",
+      "packaged_sha256": "a895e823157cda32f330bbdfdfd93f4ce6989a2767751211f72e9a47456ed74b"
+    },
+    {
+      "source": "checkouts/ambiguity-bench-model-experiments/results/derived/perceived-contrast-v1/analysis-partition.json",
+      "packaged": "reproduction/inputs/results/analysis-partition.json",
+      "source_sha256": "40f7e8f2e96ac64a595cfacfb11399c3e870eccadb085570ecd4dd026ae8cfd5",
+      "packaged_sha256": "5b318ee3a0b8705237e6bdfd5d811cce16e5e155d447caa5a10625362ade177e"
+    },
+    {
+      "source": "outputs/plot_repair/assets/figures/perceived-contrast-v1/transcript_delta_values.csv",
+      "packaged": "reproduction/inputs/results/expected_transcript_delta_values.csv",
+      "source_sha256": "9a695b8d3538731edd4496f24ff3def436d1c444431741ad771887df0f983b54",
+      "packaged_sha256": "9a695b8d3538731edd4496f24ff3def436d1c444431741ad771887df0f983b54"
+    },
+    {
+      "source": "outputs/violence_focus_comparison/compare_violence.py",
+      "packaged": "reproduction/historical/compare_violence.py",
+      "source_sha256": "9e7f47764fc19af0483dec52569fd3aefc193228db0bf7f716e3636b27a6cbc1",
+      "packaged_sha256": "669071d3a01b34209101fe5e1f014bf017d2572f701c2ec775224e2cd1970501"
+    },
+    {
+      "source": "outputs/ambiguity_intro_figures/prepare_acoustics.py",
+      "packaged": "reproduction/historical/prepare_acoustics_2048.py",
+      "source_sha256": "0b2d5528b419e89afda329b26d73b3466f5da0d499719c81374e13c80ae0acee",
+      "packaged_sha256": "92ca8d682054c48655967b9f085e5e5d4f0e26d1c0348b7c2c63f15bc88bd9b1"
+    },
+    {
+      "source": "outputs/intro_figures_revised/verified_pairs.json",
+      "packaged": "reproduction/inputs/acoustics/verified_pairs.json",
+      "source_sha256": "5b1aa987435879ed9b3ac1c743cadb17c2a55514d4a38c81a530104ce35a039f",
+      "packaged_sha256": "c18adc60962e95c165bc7dc030d96e8e78ecc9cd3107d9cd10f0011eb34fd139",
+      "adaptation": "Only four paper-example rows and minimal non-recruitment fields retained."
+    }
+  ],
+  "adaptations": [
+    "Manuscript figure paths resolve from paper/ to ../figures/.",
+    "Plot default paths target the packaged numeric inputs and ignored build/ outputs.",
+    "Four-example metadata was minimized; local/raw paths and full annotations excluded.",
+    "Analysis partition input contains aggregate counts only; all metrics preserved.",
+    "Historical 2048-frame extractor accepts external metadata/specs; its original numerical settings are unchanged."
+  ],
+  "new_support_implementations": [
+    "reproduction/redraw_all.py",
+    "reproduction/extract_example_acoustics.py"
+  ]
+}

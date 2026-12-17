@@ -1,0 +1,878 @@
+{
+  "schema_version": 1,
+  "scope": "Generation, production/perception collection, screening and preparation source snapshots",
+  "dataset_included": false,
+  "sources": [
+    {
+      "source_tree": "ambiguity-bench",
+      "origin": "https://github.com/iambusra/ambiguity-bench.git",
+      "commit": "c4128bea3e6474886cf18e37c104486e9e6e3811",
+      "working_tree_dirty": true,
+      "copied_from": "audited working tree, including eligible uncommitted source",
+      "destination": "generation"
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "origin": "https://github.com/iambusra/voicedata-collection.git",
+      "commit": "acfb83902f1ba1430d2425158b92d659a01d3ffe",
+      "working_tree_dirty": true,
+      "copied_from": "audited working tree, including eligible uncommitted source",
+      "destination": "collection/production"
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "origin": "https://github.com/iambusra/voicedata-validation.git",
+      "commit": "f037df79835bfe657c14ad051eca197050150304",
+      "working_tree_dirty": true,
+      "copied_from": "audited working tree, including eligible uncommitted source",
+      "destination": "collection/perception"
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "origin": "https://github.com/iambusra/voicedata-validation.git",
+      "commit": "6dd28b6cbdede1e8234bab9622bf306a2fe520dd",
+      "working_tree_dirty": false,
+      "copied_from": "audited working tree, including eligible uncommitted source",
+      "destination": "preparation/automated"
+    }
+  ],
+  "files": [
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "author_qvs_items.py",
+      "packaged_path": "generation/author_qvs_items.py",
+      "source_sha256": "18235ab07673ebae369223e8a78d0aab9182d1109ed787b154ca46a47b56a86e",
+      "packaged_sha256": "18235ab07673ebae369223e8a78d0aab9182d1109ed787b154ca46a47b56a86e",
+      "transformation": null
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "build_sarcasm_pool.py",
+      "packaged_path": "generation/build_sarcasm_pool.py",
+      "source_sha256": "60ad2e7ca7fed584b5847a4948e4028eb191232aaeb5178821dbc66d28554cf4",
+      "packaged_sha256": "60ad2e7ca7fed584b5847a4948e4028eb191232aaeb5178821dbc66d28554cf4",
+      "transformation": null
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "item-pipeline.md",
+      "packaged_path": "generation/item-pipeline.md",
+      "source_sha256": "ceb8eca6ad562ecb413fd7ae17de6f6a17fd244c3cff366140aa6207326cce70",
+      "packaged_sha256": "ceb8eca6ad562ecb413fd7ae17de6f6a17fd244c3cff366140aa6207326cce70",
+      "transformation": null
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "mine_spoken_candidates.py",
+      "packaged_path": "generation/mine_spoken_candidates.py",
+      "source_sha256": "362e281d99be8eeb350833250b2fad98b2a1569550c7c41f655c84c81fad1687",
+      "packaged_sha256": "362e281d99be8eeb350833250b2fad98b2a1569550c7c41f655c84c81fad1687",
+      "transformation": null
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "sample_iteration_1.py",
+      "packaged_path": "generation/sample_iteration_1.py",
+      "source_sha256": "e9c6687ee2daaff7ff55347a38cc79f5f7ce7efc0956a888990ebe0d473ae16e",
+      "packaged_sha256": "e9c6687ee2daaff7ff55347a38cc79f5f7ce7efc0956a888990ebe0d473ae16e",
+      "transformation": null
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "sample_negation_scope.py",
+      "packaged_path": "generation/sample_negation_scope.py",
+      "source_sha256": "95276cfd17e4c4f638efa81c5c461b2080f463652448a0bf9af276d44a08b21b",
+      "packaged_sha256": "320d91c197843c6d31cd5b8d6ff4472c801a796b5265a59efc1c3060964022eb",
+      "transformation": "Expose external --corpora and --output-dir CLI arguments; retain original sampling logic and seeds."
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "sample_syntactic_attachment.py",
+      "packaged_path": "generation/sample_syntactic_attachment.py",
+      "source_sha256": "975d324413cbea4eeec41f9def5f34941078d9a9ead8d70abd4b7add0bf985fb",
+      "packaged_sha256": "fc6650f7d454cecd21487c12367cb2da9bc4339a4ee685372dc5185f3cc9a788",
+      "transformation": "Expose external --corpora and --output-dir CLI arguments; retain original sampling logic and seeds."
+    },
+    {
+      "source_tree": "ambiguity-bench",
+      "source_relative_path": "validate_items.py",
+      "packaged_path": "generation/validate_items.py",
+      "source_sha256": "72e02aa49e08abb539686d6b54ff3c0c891d4449f5b55b65b9115ad23a9186fb",
+      "packaged_sha256": "72e02aa49e08abb539686d6b54ff3c0c891d4449f5b55b65b9115ad23a9186fb",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "config.js",
+      "packaged_path": "collection/production/config.js",
+      "source_sha256": "ad69bc87a2366331b5bda319f7e7c985ba5550ce8150bed40ded995e9f1c5b58",
+      "packaged_sha256": "e524cc6709acd9ccfccb06731ff1bc7df67ea3dd488062f31ff6435379619248",
+      "transformation": "Replace live collection defaults and corpus-derived demo item with uploads-disabled synthetic preview settings and placeholder completion code."
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "experiment.js",
+      "packaged_path": "collection/production/experiment.js",
+      "source_sha256": "6b0d4072e1ede67f5b3b59195b588f125b4b21486c4815fbd5854dfb6059923b",
+      "packaged_sha256": "6b0d4072e1ede67f5b3b59195b588f125b4b21486c4815fbd5854dfb6059923b",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "index.html",
+      "packaged_path": "collection/production/index.html",
+      "source_sha256": "045fbb39a4ee47a0e96f1891a2dfe3251eedd710d3c333cf946519d8ce6583cf",
+      "packaged_sha256": "2a574ff14e3e84d883a3fce8b6dc5721a03c613d87c5ca63e5d4628ea9889f41",
+      "transformation": "Remove historical platform-specific participant support wording; retain original JavaScript behavior."
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "package.json",
+      "packaged_path": "collection/production/package.json",
+      "source_sha256": "97f7e630b7bff6aa1133b3895c8184682c364b9e938e79587ba87529dfe5d263",
+      "packaged_sha256": "f3f3b0cd6149b062d9a8217cccbfc254bbf2e2ed93f64bccb1a529a34a3855b2",
+      "transformation": "Default npm start to the static synthetic non-uploading preview unless DATABASE_URL is explicit; add preview and check commands, without changing dependencies."
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "pnpm-lock.yaml",
+      "packaged_path": "collection/production/pnpm-lock.yaml",
+      "source_sha256": "03e179544a60f440f03969b43b5b967f8514a8e72282217e6da7a3cd2dfa62cf",
+      "packaged_sha256": "03e179544a60f440f03969b43b5b967f8514a8e72282217e6da7a3cd2dfa62cf",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "railway.json",
+      "packaged_path": "collection/production/railway.json",
+      "source_sha256": "757c7f0883fd8cbc684e2c88209b0df9cac54331fc0d2c26476b89a60bf12c53",
+      "packaged_sha256": "757c7f0883fd8cbc684e2c88209b0df9cac54331fc0d2c26476b89a60bf12c53",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "recording-trial.js",
+      "packaged_path": "collection/production/recording-trial.js",
+      "source_sha256": "80ef56687c94ef0a1f6d2a93614cfaec77b7490df53e867a63d66e6bc177a186",
+      "packaged_sha256": "80ef56687c94ef0a1f6d2a93614cfaec77b7490df53e867a63d66e6bc177a186",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "scripts/backup-railway.mjs",
+      "packaged_path": "collection/production/scripts/backup-railway.mjs",
+      "source_sha256": "7b24920446093f02201409dc821f2cf18bffd93151ed18b872dade0feb0bad4e",
+      "packaged_sha256": "7b24920446093f02201409dc821f2cf18bffd93151ed18b872dade0feb0bad4e",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "scripts/import-osf.mjs",
+      "packaged_path": "collection/production/scripts/import-osf.mjs",
+      "source_sha256": "eddad2b3c5d2020dd2fbad09965ce42ac9aed62930ba082e249fa598d7335f89",
+      "packaged_sha256": "eddad2b3c5d2020dd2fbad09965ce42ac9aed62930ba082e249fa598d7335f89",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "server.js",
+      "packaged_path": "collection/production/server.js",
+      "source_sha256": "ca6580328386241fbb4c4096e1fa07d44374b5f1180b622956e549fe8762feb5",
+      "packaged_sha256": "ca6580328386241fbb4c4096e1fa07d44374b5f1180b622956e549fe8762feb5",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-collection",
+      "source_relative_path": "styles.css",
+      "packaged_path": "collection/production/styles.css",
+      "source_sha256": "0ce7f140631da21d497ec7fe52d54018bcc2a1f8cbbdecd577231ab2a1f0bda5",
+      "packaged_sha256": "0ce7f140631da21d497ec7fe52d54018bcc2a1f8cbbdecd577231ab2a1f0bda5",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": ".env.example",
+      "packaged_path": "collection/perception/.env.example",
+      "source_sha256": "8dfc76fd725d5ce44ab6e77749ba0fbcbae26f245e6def04040ae018590be1cc",
+      "packaged_sha256": "c702433998ff4cdd16f24aa6026582216bf0a1415bcff7bff17b9db154b60a18",
+      "transformation": "Replace deployment defaults with local database placeholder, empty credentials and preview-only adaptive allocation. Historical allocation remains configurable."
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "alternative-audit-ui/app.js",
+      "packaged_path": "collection/perception/alternative-audit-ui/app.js",
+      "source_sha256": "4c02ef4d75f726b984ea8cce416ec41eeb6df51aa888075ff992e772b7603875",
+      "packaged_sha256": "4c02ef4d75f726b984ea8cce416ec41eeb6df51aa888075ff992e772b7603875",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "alternative-audit-ui/index.html",
+      "packaged_path": "collection/perception/alternative-audit-ui/index.html",
+      "source_sha256": "8254d5fb0ad5c78a010f763a6ff1be5e239a09ce35d4c3691e99741bafdff887",
+      "packaged_sha256": "8254d5fb0ad5c78a010f763a6ff1be5e239a09ce35d4c3691e99741bafdff887",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "alternative-audit-ui/style.css",
+      "packaged_path": "collection/perception/alternative-audit-ui/style.css",
+      "source_sha256": "541b7ac7ce028fbf8237644ea20241968866de35abb7ea01fb5c200c286104de",
+      "packaged_sha256": "541b7ac7ce028fbf8237644ea20241968866de35abb7ea01fb5c200c286104de",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "alternative-audit.mjs",
+      "packaged_path": "collection/perception/alternative-audit.mjs",
+      "source_sha256": "3f23a7d7755458870c5730484b407e77b8acdf7211e83dd2f21cf5c2b6dbbeab",
+      "packaged_sha256": "3f23a7d7755458870c5730484b407e77b8acdf7211e83dd2f21cf5c2b6dbbeab",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "balanced-allocation.mjs",
+      "packaged_path": "collection/perception/balanced-allocation.mjs",
+      "source_sha256": "0e84b9cc9abce8f72f7e2d30d23ee4e3fc94baaec8db2654a3c04a93143d32e5",
+      "packaged_sha256": "0e84b9cc9abce8f72f7e2d30d23ee4e3fc94baaec8db2654a3c04a93143d32e5",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "expert-allocation.mjs",
+      "packaged_path": "collection/perception/expert-allocation.mjs",
+      "source_sha256": "e852e1943d99c990b0b3d75d83c23cd666dcc0354d8ac5503959b2dba8acd946",
+      "packaged_sha256": "e852e1943d99c990b0b3d75d83c23cd666dcc0354d8ac5503959b2dba8acd946",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "hf-source.mjs",
+      "packaged_path": "collection/perception/hf-source.mjs",
+      "source_sha256": "67bfd505d4fc60c592c0bf58f4a13c4ae94feee4e9e67ef2fc89ed92ff20205c",
+      "packaged_sha256": "67bfd505d4fc60c592c0bf58f4a13c4ae94feee4e9e67ef2fc89ed92ff20205c",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "package-lock.json",
+      "packaged_path": "collection/perception/package-lock.json",
+      "source_sha256": "832c0c07e4e26bc27b3a2306092ff7c544c06ba4f35b607e725840c6fdbaaa18",
+      "packaged_sha256": "832c0c07e4e26bc27b3a2306092ff7c544c06ba4f35b607e725840c6fdbaaa18",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "package.json",
+      "packaged_path": "collection/perception/package.json",
+      "source_sha256": "6963d74cd29bc826275fb743d076cc5c8126ba66de08a728167aea008c8444b6",
+      "packaged_sha256": "6963d74cd29bc826275fb743d076cc5c8126ba66de08a728167aea008c8444b6",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "paired-audit-ui/app.js",
+      "packaged_path": "collection/perception/paired-audit-ui/app.js",
+      "source_sha256": "ab2f2314d77c2209adf1ad79f69174a2b076d1150f6f20ce7783f56cc67c9f91",
+      "packaged_sha256": "ab2f2314d77c2209adf1ad79f69174a2b076d1150f6f20ce7783f56cc67c9f91",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "paired-audit-ui/index.html",
+      "packaged_path": "collection/perception/paired-audit-ui/index.html",
+      "source_sha256": "c63932528ce510e9a93d81ecd076e593fb270fb94a6761b789560789f7ce5803",
+      "packaged_sha256": "c63932528ce510e9a93d81ecd076e593fb270fb94a6761b789560789f7ce5803",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "paired-audit-ui/style.css",
+      "packaged_path": "collection/perception/paired-audit-ui/style.css",
+      "source_sha256": "4a082a423fa647ac5df156ae01813671f479f71724ba214392178c4fdf4f9740",
+      "packaged_sha256": "4a082a423fa647ac5df156ae01813671f479f71724ba214392178c4fdf4f9740",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "paired-audit.mjs",
+      "packaged_path": "collection/perception/paired-audit.mjs",
+      "source_sha256": "26415b0eeaff92438a371a21e424abc0fac03e3a9dc9cb1b07d5b020a4aab186",
+      "packaged_sha256": "26415b0eeaff92438a371a21e424abc0fac03e3a9dc9cb1b07d5b020a4aab186",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "public/app.js",
+      "packaged_path": "collection/perception/public/app.js",
+      "source_sha256": "5662a67ea73a94c003113a3383181ac8198075ab8f61efa383275574aa196b9f",
+      "packaged_sha256": "5662a67ea73a94c003113a3383181ac8198075ab8f61efa383275574aa196b9f",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "public/index.html",
+      "packaged_path": "collection/perception/public/index.html",
+      "source_sha256": "1796062898f454cac4d842b14bf9c1cd31cbd4134729b0c9c1924af0fc13c64d",
+      "packaged_sha256": "1796062898f454cac4d842b14bf9c1cd31cbd4134729b0c9c1924af0fc13c64d",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "public/styles.css",
+      "packaged_path": "collection/perception/public/styles.css",
+      "source_sha256": "4e5a121a279dcff7df8c99880442e4a5c8d55abaa5461527b5577e33f2d79945",
+      "packaged_sha256": "4e5a121a279dcff7df8c99880442e4a5c8d55abaa5461527b5577e33f2d79945",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "railway.json",
+      "packaged_path": "collection/perception/railway.json",
+      "source_sha256": "628180887d2ab7059ef81cb49c3e7f5bf1b49a0dbcc53f97c9621b4cde00045d",
+      "packaged_sha256": "628180887d2ab7059ef81cb49c3e7f5bf1b49a0dbcc53f97c9621b4cde00045d",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "researcher-review.mjs",
+      "packaged_path": "collection/perception/researcher-review.mjs",
+      "source_sha256": "ce79b936cdba41197d9733c07fbefd9a688e061894e3a09aa36282d8f985ffb6",
+      "packaged_sha256": "ce79b936cdba41197d9733c07fbefd9a688e061894e3a09aa36282d8f985ffb6",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "researcher-ui/app.js",
+      "packaged_path": "collection/perception/researcher-ui/app.js",
+      "source_sha256": "ca058bbf6331413605f6c98a4e288dd36ea5a8706ebf9cff3960241c10793e3a",
+      "packaged_sha256": "ca058bbf6331413605f6c98a4e288dd36ea5a8706ebf9cff3960241c10793e3a",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "researcher-ui/index.html",
+      "packaged_path": "collection/perception/researcher-ui/index.html",
+      "source_sha256": "fdfe9e0e6559f54f125301e1a6f212ffb7d6ea76c9e12ca312729624b03d584f",
+      "packaged_sha256": "fdfe9e0e6559f54f125301e1a6f212ffb7d6ea76c9e12ca312729624b03d584f",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "researcher-ui/style.css",
+      "packaged_path": "collection/perception/researcher-ui/style.css",
+      "source_sha256": "a8671179b5a67addd4b8d97a0a928c17892beac621585b4cbfd09a97d1a9c705",
+      "packaged_sha256": "a8671179b5a67addd4b8d97a0a928c17892beac621585b4cbfd09a97d1a9c705",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "scripts/build_validation_manifest.py",
+      "packaged_path": "collection/perception/scripts/build_validation_manifest.py",
+      "source_sha256": "35e13806dfe4d232c90d105eb4b76a713981e8a8e04df0c36731ee5c463b680e",
+      "packaged_sha256": "8e63f5789643f835bc637a73c98efa607e920bc0ec4258961e13beac80f26626",
+      "transformation": "Use Hugging Face default cache location rather than a macOS-specific temporary path."
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "scripts/collection_history.py",
+      "packaged_path": "collection/perception/scripts/collection_history.py",
+      "source_sha256": "b3a9985eb3fad521f3b8b4e80bcee8a3c856224f37936eb387a01c4b47a90d5e",
+      "packaged_sha256": "b3a9985eb3fad521f3b8b4e80bcee8a3c856224f37936eb387a01c4b47a90d5e",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "scripts/export_validation_results.mjs",
+      "packaged_path": "collection/perception/scripts/export_validation_results.mjs",
+      "source_sha256": "c5cdad777af79ee1602121353fec851ffa1b566074fe5a265fa1a4c0c0aa1299",
+      "packaged_sha256": "c5cdad777af79ee1602121353fec851ffa1b566074fe5a265fa1a4c0c0aa1299",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "scripts/prepare_alternative_audit.mjs",
+      "packaged_path": "collection/perception/scripts/prepare_alternative_audit.mjs",
+      "source_sha256": "b386f210bacb30e5593f4c6cf5048579efa134ee6a87a5a209622b5af33337c0",
+      "packaged_sha256": "b386f210bacb30e5593f4c6cf5048579efa134ee6a87a5a209622b5af33337c0",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "scripts/prepare_expert_batches.mjs",
+      "packaged_path": "collection/perception/scripts/prepare_expert_batches.mjs",
+      "source_sha256": "1e6f2834a5c0d73b54ba7bd2a7c641dc596f2b126955950cd602df8f7b15a8d6",
+      "packaged_sha256": "1e6f2834a5c0d73b54ba7bd2a7c641dc596f2b126955950cd602df8f7b15a8d6",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "scripts/prepare_paired_audit.mjs",
+      "packaged_path": "collection/perception/scripts/prepare_paired_audit.mjs",
+      "source_sha256": "e616022da6bcce932efa38cd3481932c8b02c343c5e306311266f2e15b4482f1",
+      "packaged_sha256": "e616022da6bcce932efa38cd3481932c8b02c343c5e306311266f2e15b4482f1",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "server.mjs",
+      "packaged_path": "collection/perception/server.mjs",
+      "source_sha256": "a758f6cc071af42700bf5ef2efe9387e90faff15ffad7f474bb006f73823cf87",
+      "packaged_sha256": "a758f6cc071af42700bf5ef2efe9387e90faff15ffad7f474bb006f73823cf87",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "storage.mjs",
+      "packaged_path": "collection/perception/storage.mjs",
+      "source_sha256": "9934f7fb5fe381ced435b9c4c5c49b4f6e3a1aed06e8e66e5eabdf9961209ecf",
+      "packaged_sha256": "9934f7fb5fe381ced435b9c4c5c49b4f6e3a1aed06e8e66e5eabdf9961209ecf",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/alternative-audit.test.mjs",
+      "packaged_path": "collection/perception/test/alternative-audit.test.mjs",
+      "source_sha256": "def92524098fa7756c887c1916281819484ecdf2f328e7ce2a58160aa47e7818",
+      "packaged_sha256": "def92524098fa7756c887c1916281819484ecdf2f328e7ce2a58160aa47e7818",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/app-integration.test.mjs",
+      "packaged_path": "collection/perception/test/app-integration.test.mjs",
+      "source_sha256": "bd3cb8a065013409e8b2d8bd9a288c183163f2455ec17a9cfad9de5a49edd98e",
+      "packaged_sha256": "bd3cb8a065013409e8b2d8bd9a288c183163f2455ec17a9cfad9de5a49edd98e",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/balanced-allocation.test.mjs",
+      "packaged_path": "collection/perception/test/balanced-allocation.test.mjs",
+      "source_sha256": "997697373783fcccaf9167696d234d018544144b7f6d3b774b045308a1632c26",
+      "packaged_sha256": "997697373783fcccaf9167696d234d018544144b7f6d3b774b045308a1632c26",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/browser-flow.test.mjs",
+      "packaged_path": "collection/perception/test/browser-flow.test.mjs",
+      "source_sha256": "44cc47e7c002e22a1fc40d6b22a4d3f1da03c1cba5af41cf0ff9a426ab4a5669",
+      "packaged_sha256": "44cc47e7c002e22a1fc40d6b22a4d3f1da03c1cba5af41cf0ff9a426ab4a5669",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/expert-allocation.test.mjs",
+      "packaged_path": "collection/perception/test/expert-allocation.test.mjs",
+      "source_sha256": "6bfce294c1f7cff144cd02fb77b11955832be11de1fe7acf8f6ba747800262ab",
+      "packaged_sha256": "6bfce294c1f7cff144cd02fb77b11955832be11de1fe7acf8f6ba747800262ab",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/hf-source.test.mjs",
+      "packaged_path": "collection/perception/test/hf-source.test.mjs",
+      "source_sha256": "50abe18ca2afc07bbfcdcd305f229034755e422a9b503055895eed8d816d1565",
+      "packaged_sha256": "50abe18ca2afc07bbfcdcd305f229034755e422a9b503055895eed8d816d1565",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/paired-audit.test.mjs",
+      "packaged_path": "collection/perception/test/paired-audit.test.mjs",
+      "source_sha256": "cd91ef010b06ede138258e792f40b2fee0a790f45c0642749356c8a03072d14f",
+      "packaged_sha256": "cd91ef010b06ede138258e792f40b2fee0a790f45c0642749356c8a03072d14f",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/recovery-browser.test.mjs",
+      "packaged_path": "collection/perception/test/recovery-browser.test.mjs",
+      "source_sha256": "1316559a62279dd4f02ea9656e5ebe759aacf762b0f6071caed44ff05c1c2f47",
+      "packaged_sha256": "1316559a62279dd4f02ea9656e5ebe759aacf762b0f6071caed44ff05c1c2f47",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/researcher-review.test.mjs",
+      "packaged_path": "collection/perception/test/researcher-review.test.mjs",
+      "source_sha256": "335c990867f58965ac34785e5818c5f10861aa9221ed88e34b162c9be1548e08",
+      "packaged_sha256": "335c990867f58965ac34785e5818c5f10861aa9221ed88e34b162c9be1548e08",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/speaker-browser.test.mjs",
+      "packaged_path": "collection/perception/test/speaker-browser.test.mjs",
+      "source_sha256": "bc30a6a21d1f8e1fa04222f9951b100eb1c2da608691d0e734ada34104b2052f",
+      "packaged_sha256": "bc30a6a21d1f8e1fa04222f9951b100eb1c2da608691d0e734ada34104b2052f",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/speaker-check.test.mjs",
+      "packaged_path": "collection/perception/test/speaker-check.test.mjs",
+      "source_sha256": "db51cb88921439e70dbfeaf57b0c62a6b07d461648268c3c71c87bfa80ead2f6",
+      "packaged_sha256": "db51cb88921439e70dbfeaf57b0c62a6b07d461648268c3c71c87bfa80ead2f6",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/stimuli.test.mjs",
+      "packaged_path": "collection/perception/test/stimuli.test.mjs",
+      "source_sha256": "c7a263ca86d5b9a4313c4e907d598f4d09e8b54d512487cce08e1c74e235721e",
+      "packaged_sha256": "6a8e84e86ced3af86217efa49e28ac80b31a49fe10185555d00a9313dc0754a9",
+      "transformation": "Replace test dependency on bundled canonical dataset with explicitly skipped opt-in external dataset integration check; synthetic app tests remain separate."
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/test_collection_history.py",
+      "packaged_path": "collection/perception/test/test_collection_history.py",
+      "source_sha256": "cea4f3a960c5ffa67e5a68f80360794ef507a98fb6a1955072016b8cb1c23d23",
+      "packaged_sha256": "cea4f3a960c5ffa67e5a68f80360794ef507a98fb6a1955072016b8cb1c23d23",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "test/validation-logic.test.mjs",
+      "packaged_path": "collection/perception/test/validation-logic.test.mjs",
+      "source_sha256": "d4215c4b885e39aba1e6450aad896d66d9e506c1e3a5d7577b97409843d61099",
+      "packaged_sha256": "d4215c4b885e39aba1e6450aad896d66d9e506c1e3a5d7577b97409843d61099",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "validation-logic.mjs",
+      "packaged_path": "collection/perception/validation-logic.mjs",
+      "source_sha256": "649b296adba11a6fc86434e9cbd8d59724848d20c8c689ce3d1964b942c21a25",
+      "packaged_sha256": "649b296adba11a6fc86434e9cbd8d59724848d20c8c689ce3d1964b942c21a25",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation-human",
+      "source_relative_path": "validation-report.mjs",
+      "packaged_path": "collection/perception/validation-report.mjs",
+      "source_sha256": "22a3c55467afc2094db316c6e7246548cbcc3d765220fc1fe5a0c8abfe594905",
+      "packaged_sha256": "22a3c55467afc2094db316c6e7246548cbcc3d765220fc1fe5a0c8abfe594905",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "package.json",
+      "packaged_path": "preparation/automated/package.json",
+      "source_sha256": "d71698ed79ecf784e35a5dc9de5bbcf24886674c999a0cd55a7d5afd1b7f86c9",
+      "packaged_sha256": "d71698ed79ecf784e35a5dc9de5bbcf24886674c999a0cd55a7d5afd1b7f86c9",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "requirements-audio.txt",
+      "packaged_path": "preparation/automated/requirements-audio.txt",
+      "source_sha256": "69e6ecffcfe8c52adae4fedaf4f875a5659be4f0fe8f834edfe48870462e9582",
+      "packaged_sha256": "69e6ecffcfe8c52adae4fedaf4f875a5659be4f0fe8f834edfe48870462e9582",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "review-ui/app.js",
+      "packaged_path": "preparation/automated/review-ui/app.js",
+      "source_sha256": "bfdc037fc0c29327ea5d3c36c7aac998510fb8383632a7460a5eb89931a94d3f",
+      "packaged_sha256": "bfdc037fc0c29327ea5d3c36c7aac998510fb8383632a7460a5eb89931a94d3f",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "review-ui/index.html",
+      "packaged_path": "preparation/automated/review-ui/index.html",
+      "source_sha256": "f77c70e5deb6a8530e5b4b27dd957fbca753534a4a5a8be0977c4d5a310ef3b6",
+      "packaged_sha256": "f77c70e5deb6a8530e5b4b27dd957fbca753534a4a5a8be0977c4d5a310ef3b6",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "review-ui/style.css",
+      "packaged_path": "preparation/automated/review-ui/style.css",
+      "source_sha256": "5c88ff023182633cfa061b4cf448a18d7dbea78b991d3d777b831d9e6bc860ab",
+      "packaged_sha256": "5c88ff023182633cfa061b4cf448a18d7dbea78b991d3d777b831d9e6bc860ab",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/apply_listening_exclusions_20260909.py",
+      "packaged_path": "preparation/automated/scripts/apply_listening_exclusions_20260909.py",
+      "source_sha256": "38d15326dd04d0db047b1049b4e07db24f994cf87a25984ced064cc81470eff2",
+      "packaged_sha256": "b0d84b61f0f03712a190fe86d06859b30bc941223111613b3c783d3615a51b11",
+      "transformation": "Externalize seven private filename/reason targets behind required revision/hash-bound --approval-policy; retain review hash, exact-set and parent-commit checks; use portable HF cache."
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/audit-audio-integrity.mjs",
+      "packaged_path": "preparation/automated/scripts/audit-audio-integrity.mjs",
+      "source_sha256": "a9a78eb1f3a4aafb8a552843e11b9fcce7d0135799b2022a3a38de7346ee10ab",
+      "packaged_sha256": "e5e23727761fa1451ea7a568e139a13531f4cd876033eb85829454239c4caff6",
+      "transformation": "Replace private absolute recording path with explicit --dir or AMBIGUITY_DATA_ROOT/recordings; fail closed when neither is configured."
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/audit_hf_snapshot.py",
+      "packaged_path": "preparation/automated/scripts/audit_hf_snapshot.py",
+      "source_sha256": "e95418d91f732ec0e505f9a5b0a5b5763cd167fac7e3e777bf50158e56272ce9",
+      "packaged_sha256": "e95418d91f732ec0e505f9a5b0a5b5763cd167fac7e3e777bf50158e56272ce9",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/build_audio_review.py",
+      "packaged_path": "preparation/automated/scripts/build_audio_review.py",
+      "source_sha256": "7a1fdd56e3e3ceb3c34e033cbd9a745decd5afadc68a435825e75fc0d90a2baa",
+      "packaged_sha256": "7a1fdd56e3e3ceb3c34e033cbd9a745decd5afadc68a435825e75fc0d90a2baa",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/download_hf_audio.mjs",
+      "packaged_path": "preparation/automated/scripts/download_hf_audio.mjs",
+      "source_sha256": "e1af6cf7250e6fafa7c1fc1822f13a8082244ee8539b253929664ef3e3ffacd5",
+      "packaged_sha256": "e1af6cf7250e6fafa7c1fc1822f13a8082244ee8539b253929664ef3e3ffacd5",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/export_review_metadata.py",
+      "packaged_path": "preparation/automated/scripts/export_review_metadata.py",
+      "source_sha256": "f15b1921be9ca9ad8af72de8008cd6504240d09f124d6691556fc8d72e48eb2c",
+      "packaged_sha256": "f15b1921be9ca9ad8af72de8008cd6504240d09f124d6691556fc8d72e48eb2c",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/pg_dump_reader.py",
+      "packaged_path": "preparation/automated/scripts/pg_dump_reader.py",
+      "source_sha256": "ce6acaeaa87c44ceb340f4c46956f8f689c4ac6745f7cfab727659fdd4d4ecde",
+      "packaged_sha256": "ce6acaeaa87c44ceb340f4c46956f8f689c4ac6745f7cfab727659fdd4d4ecde",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/prepare_hf_import.py",
+      "packaged_path": "preparation/automated/scripts/prepare_hf_import.py",
+      "source_sha256": "08793daab78b51b55c48c87896ecd129087d7bb7d7e0555c91451d8380fce553",
+      "packaged_sha256": "08793daab78b51b55c48c87896ecd129087d7bb7d7e0555c91451d8380fce553",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/publish_noise_annotations.py",
+      "packaged_path": "preparation/automated/scripts/publish_noise_annotations.py",
+      "source_sha256": "f6ab1a903c6ff6ef42335409e980e2d0911fb46c716bfa32af22830104062094",
+      "packaged_sha256": "22dc84b9da428877e437cba21784b735a1fff6d16681a7e68aa97fe14c5b57a1",
+      "transformation": "Use the default Hugging Face cache rather than a macOS-specific temporary directory."
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/quarantine_unusable_20260909.py",
+      "packaged_path": "preparation/automated/scripts/quarantine_unusable_20260909.py",
+      "source_sha256": "102af269311c13ec6846990ded9ef554c6fcee107834aadf76ec220737bfea50",
+      "packaged_sha256": "d1aa52646f0ead8f981614623da70f11f272840cd345b5ccb8ea93c69c427b98",
+      "transformation": "Externalize private session identity behind required revision/count-bound --approval-policy; preserve exact 22+3 selection, checksums, source guards and parent commit; use portable HF cache."
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/review_audio.py",
+      "packaged_path": "preparation/automated/scripts/review_audio.py",
+      "source_sha256": "759888dfa3e2be2a6400952ff52c86ceb16111f2c1d360c1e3bd33338dfb850f",
+      "packaged_sha256": "759888dfa3e2be2a6400952ff52c86ceb16111f2c1d360c1e3bd33338dfb850f",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "scripts/upload_hf_batch.py",
+      "packaged_path": "preparation/automated/scripts/upload_hf_batch.py",
+      "source_sha256": "a3b5b5dd4ec6a8d8a02e40390ddb0b136b6cb5f39a6c5cd2e7bcf59b6bb63e32",
+      "packaged_sha256": "a3b5b5dd4ec6a8d8a02e40390ddb0b136b6cb5f39a6c5cd2e7bcf59b6bb63e32",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "storage.mjs",
+      "packaged_path": "preparation/automated/storage.mjs",
+      "source_sha256": "6fe7c77b17bae2d11bf0f199153d386bc913a3842e501fc41ad16fce8431eff6",
+      "packaged_sha256": "6fe7c77b17bae2d11bf0f199153d386bc913a3842e501fc41ad16fce8431eff6",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/audio_quality_test.py",
+      "packaged_path": "preparation/automated/test/audio_quality_test.py",
+      "source_sha256": "b13c0e3442e43a5370f7f28d134c928226ce572a6b57ceb1de75aef59cbba0d0",
+      "packaged_sha256": "b13c0e3442e43a5370f7f28d134c928226ce572a6b57ceb1de75aef59cbba0d0",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/hf-download.test.mjs",
+      "packaged_path": "preparation/automated/test/hf-download.test.mjs",
+      "source_sha256": "aeb1e96f359d3878c767fc1b310122f7faefdee45a5102bba550b6d2e4cefc84",
+      "packaged_sha256": "aeb1e96f359d3878c767fc1b310122f7faefdee45a5102bba550b6d2e4cefc84",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_hf_import.py",
+      "packaged_path": "preparation/automated/test/test_hf_import.py",
+      "source_sha256": "1d9b9a6e17dd40717c79cc95a40a4f8979fa50b45fa15f6560e202621b1c5951",
+      "packaged_sha256": "1d9b9a6e17dd40717c79cc95a40a4f8979fa50b45fa15f6560e202621b1c5951",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_hf_upload.py",
+      "packaged_path": "preparation/automated/test/test_hf_upload.py",
+      "source_sha256": "2534803f1818ff1c7a49fc7c865350ffc8cbf63844dc25220b0b80ebcbda3fcb",
+      "packaged_sha256": "2534803f1818ff1c7a49fc7c865350ffc8cbf63844dc25220b0b80ebcbda3fcb",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_listening_exclusions.py",
+      "packaged_path": "preparation/automated/test/test_listening_exclusions.py",
+      "source_sha256": "ac99597323f51d70dd04daba6a4a244b6dbd890c70844851dc972959aab0c163",
+      "packaged_sha256": "7a1944aecc063907bdd73ab9398599051ba18cab0c0d6b70471d5097b598a969",
+      "transformation": "Use explicitly synthetic filename/reason policy with the preserved exact-set rejection tests."
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_noise_publish.py",
+      "packaged_path": "preparation/automated/test/test_noise_publish.py",
+      "source_sha256": "e8cca51425d31bebd348d4a969ec4b1cf87b7e9381576d45d108e657476335fc",
+      "packaged_sha256": "e8cca51425d31bebd348d4a969ec4b1cf87b7e9381576d45d108e657476335fc",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_quarantine_selection.py",
+      "packaged_path": "preparation/automated/test/test_quarantine_selection.py",
+      "source_sha256": "2a92ae4213f210e9bba6f1f2f99e8e7f0205f387d6e519a3b437e783a82b3c4b",
+      "packaged_sha256": "9ef40c6bf61d13c232d5c1c4cb2765fdc984282b4f458a5cfbdc10d7165d3304",
+      "transformation": "Use synthetic session identity with the preserved selection count, source and overlap checks."
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_review_audio.py",
+      "packaged_path": "preparation/automated/test/test_review_audio.py",
+      "source_sha256": "46b43faef7635ee7b059b091e1dcf5ab2cb24da007b5adfccfe9c6abb6de55db",
+      "packaged_sha256": "46b43faef7635ee7b059b091e1dcf5ab2cb24da007b5adfccfe9c6abb6de55db",
+      "transformation": null
+    },
+    {
+      "source_tree": "voicedata-validation",
+      "source_relative_path": "test/test_review_metadata.py",
+      "packaged_path": "preparation/automated/test/test_review_metadata.py",
+      "source_sha256": "1f57ccd2837ebbb838ac376afa5fc52d8445909db9610be0a66ebc382d4bc1b6",
+      "packaged_sha256": "1f57ccd2837ebbb838ac376afa5fc52d8445909db9610be0a66ebc382d4bc1b6",
+      "transformation": null
+    },
+    {
+      "source_tree": "oruk-local-tools",
+      "source_relative_path": "prepare_recordings.py",
+      "packaged_path": "preparation/prepare_recordings.py",
+      "source_sha256": "b1885d43b66c2cc932e422c9cf82206b9476e2a04565214e14b5588e62775a58",
+      "packaged_sha256": "b1885d43b66c2cc932e422c9cf82206b9476e2a04565214e14b5588e62775a58",
+      "transformation": null
+    },
+    {
+      "source_tree": "oruk-local-tools",
+      "source_relative_path": "amb-bench-recordings/build_hf_dataset.py",
+      "packaged_path": "preparation/build_hf_dataset.py",
+      "source_sha256": "b5acdc015beb963198606a1d05456f83d374f1bfc66cef91f30880b51989c63e",
+      "packaged_sha256": "b5acdc015beb963198606a1d05456f83d374f1bfc66cef91f30880b51989c63e",
+      "transformation": null
+    }
+  ],
+  "new_files": [
+    {
+      "path": "collection/production/fixtures/synthetic-items.json",
+      "sha256": "504427d4cf4bf134726ad838c6d8ff107fec8da17115453aba1aad37a0bfa45a",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/production/fixtures/synthetic-assignments.json",
+      "sha256": "407377ac9225aa7b0338b446a15e49e64b3dd117d210a3381cfbace1ecc7e7a5",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/production/.env.example",
+      "sha256": "e99dae10f2f09288cc887b0bd4c0a1d28e3fe75d057a845f6e21072b9a561b8b",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/production/scripts/serve-demo.mjs",
+      "sha256": "b48ad87960e5bf6bcae33f76a3bb428600def3dce626535158787f2b3b287d2a",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/production/test/synthetic-config.test.mjs",
+      "sha256": "dd9e776ef402389bc0815cde7b54e04d8c54ee4aa08757e8b0663a758022ca2b",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/production/README.md",
+      "sha256": "e657aaedbbd78954a4668991a7420c84fa0114eaea3c1eb92287e18b1b5176c1",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/perception/README.md",
+      "sha256": "baaf0c93993e4be9d0a9e094e1af2b64967a82d7cbc0d2a18ecf73d9714a00fd",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "generation/requirements.txt",
+      "sha256": "9bba605fd7b6ea23038de15e5a1ae6714b3d3fb14ed2d6e6bedbfb0665ca2122",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "generation/README.md",
+      "sha256": "3cdfe3a0f463bef33742515b7c6df49512dc0f52a38a94fd01365bfbd3e4b0c0",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "preparation/README.md",
+      "sha256": "4f6c9c20bca2af31b739ba68b19c69608bc02917f6ca98ba3ba10d7f6c19ccba",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "preparation/automated/README.md",
+      "sha256": "856272470d26f3ded8541f3feafc2b7fa0a3ff926bd2c78fd09f24652f2324a1",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "preparation/automated/test/test_external_approval_policy.py",
+      "sha256": "dda1ae23abdb4e41b6cae6c2228b8883d091f173864e63a17da784251269eb38",
+      "kind": "new packaging documentation, synthetic fixture or local validation helper"
+    },
+    {
+      "path": "collection/production/scripts/start.mjs",
+      "sha256": "7e6986a741d851e0dc2c404ed117e7a6dd603227d806dcb19ab6ffd48ca0dd68",
+      "kind": "new packaging helper: explicit DB backend or static synthetic preview"
+    },
+    {
+      "path": "preparation/packaging_checks.json",
+      "sha256": "3454d6b74216eb7a845ea287d876536e0d3e075c8cc815cef18b5b55e983a261",
+      "kind": "component validation outcomes with environment limitations"
+    }
+  ],
+  "exclusions": [
+    "recordings and encoded audio",
+    "full reviewed study items, contexts and interpretation dataset",
+    "participant assignments and identities",
+    "licensed source corpora",
+    "raw participant judgments and review decision files",
+    "credentials and private deployment configuration",
+    "logs, database dumps and raw exports",
+    "original Git metadata and history",
+    "generated candidate outputs and workbooks",
+    "node_modules"
+  ],
+  "historical_gpt_process_recovered": false
+}

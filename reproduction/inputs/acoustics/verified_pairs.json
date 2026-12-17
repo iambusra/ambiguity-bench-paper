@@ -1,0 +1,39 @@
+{
+  "dataset_repo": "oruk/ambiguity-bench-release-candidate",
+  "dataset_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "scope": "Four paper example productions only; no audio or full dataset annotations.",
+  "records": [
+    {
+      "pair_id": "qvs_058",
+      "speaker_id": "speaker_0077",
+      "label": "r1",
+      "recording_id": "d3feeb732190f9d2a58ef59463a589e17c6e4414abea5a248969c79cf2c4b7cf",
+      "audio_sha256": "245f191602afbc3052fbfb2c9159a73a5010bab96131595aebcf38cce8e5bd64",
+      "noisy_but_understandable": false
+    },
+    {
+      "pair_id": "qvs_058",
+      "speaker_id": "speaker_0077",
+      "label": "r2",
+      "recording_id": "0cc5ac0bb8fa3c6cb5e55fda12a76c9b81d60ce02cda6df1ba5a0ccfa5309e85",
+      "audio_sha256": "fee9b8dc061a1969b3985b82d3769ccd5dd2dc3d939d3abe7cc48b8c5a873911",
+      "noisy_but_understandable": false
+    },
+    {
+      "pair_id": "cf_005",
+      "speaker_id": "speaker_0077",
+      "label": "r1",
+      "recording_id": "91b4b3874e436f5a4d14175c959f1b15a6595120c1c0e7fa59cf2bb47ff52c29",
+      "audio_sha256": "6e90cfe7e8e806362c20459b837026df35a8bcba1508575b21b9598cbc90dca5",
+      "noisy_but_understandable": true
+    },
+    {
+      "pair_id": "cf_005",
+      "speaker_id": "speaker_0077",
+      "label": "r2",
+      "recording_id": "3c0fa564f418a3319a0917ba7f987f5e3b2149572c8a69829d3629446b145521",
+      "audio_sha256": "c858ac2c0d0071b9a920b740b115110a9eaff2d3a0442d58db499dd67827ad2f",
+      "noisy_but_understandable": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28",
+  "python": "3.12.2",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "statsmodels": "0.14.5"
+  },
+  "scope": "Complete exploratory pipeline",
+  "recordings": 4466,
+  "main_trials": 133980,
+  "models": 5,
+  "category_summaries": 120,
+  "macro_f1_comparisons": 30,
+  "focused_tests_passed": 7,
+  "source_outputs_reproduced": [
+    "data/trials.jsonl",
+    "data/metadata.jsonl",
+    "behavior/semantic_labels.json",
+    "behavior/compact_category_summary.json",
+    "behavior/behavior-results.json",
+    "patterns-existing/cross-model/rising-statements-results.json",
+    "patterns-existing/question/matched-patterns.json",
+    "patterns-existing/attachment-focus/focus-target-summary.json",
+    "patterns-existing/sarcasm/same-meaning-pair-results.json",
+    "reports/macro-f1-results-2026-11-28.json"
+  ],
+  "comparison_policy": "Normalized metadata and trial files match byte-for-byte. JSON structure and values match, with numeric tolerance rel=1e-10/abs=1e-12 for resampling/linear algebra.",
+  "new_inference_or_provider_calls": false,
+  "raw_predictions_or_acoustic_caches_committed": false
+}

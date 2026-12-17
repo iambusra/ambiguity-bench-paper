@@ -1,0 +1,24 @@
+{
+  "pair_id": "qvs_058",
+  "speaker_id": "speaker_0077",
+  "pitch_method": "librosa.pyin; 16kHz, 1024-sample frames, 5ms hops, 75\u2013500Hz; default voicing decisions.",
+  "validation": "Late question rise independently checked using autocorrelation, spectrum, and waveform periodicity. Gaps retained, no interpolation.",
+  "records": [
+    {
+      "recording_id": "d3feeb732190f9d2a58ef59463a589e17c6e4414abea5a248969c79cf2c4b7cf",
+      "label": "r1",
+      "audio_sha256": "245f191602afbc3052fbfb2c9159a73a5010bab96131595aebcf38cce8e5bd64",
+      "speech_onset_s": 0.585,
+      "speech_offset_s": 1.36,
+      "pitch_csv": "qvs_058_speaker_0077_r1.csv"
+    },
+    {
+      "recording_id": "0cc5ac0bb8fa3c6cb5e55fda12a76c9b81d60ce02cda6df1ba5a0ccfa5309e85",
+      "label": "r2",
+      "audio_sha256": "fee9b8dc061a1969b3985b82d3769ccd5dd2dc3d939d3abe7cc48b8c5a873911",
+      "speech_onset_s": 0.52,
+      "speech_offset_s": 1.5,
+      "pitch_csv": "qvs_058_speaker_0077_r2.csv"
+    }
+  ]
+}

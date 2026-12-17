@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scope": [
+    "generation",
+    "collection/production",
+    "collection/perception",
+    "preparation"
+  ],
+  "dataset_used": false,
+  "network_or_live_collection_run": false,
+  "checks": [
+    {
+      "check": "Python AST parsing",
+      "status": "passed",
+      "files": 31
+    },
+    {
+      "check": "JavaScript node --check",
+      "status": "passed",
+      "files": 45
+    },
+    {
+      "check": "Production synthetic preview configuration",
+      "status": "passed",
+      "tests": 1
+    },
+    {
+      "check": "Perception pure logic/browser/source tests",
+      "status": "passed",
+      "passed": 35,
+      "skipped": 1,
+      "skip_reason": "Canonical dataset integration requires AMBIGUITY_STUDY_ITEMS; dataset not included."
+    },
+    {
+      "check": "Perception full Node suite",
+      "status": "environment_blocked",
+      "passed": 36,
+      "failed": 14,
+      "skipped": 1,
+      "failure_reason": "All 14 failures are loopback listen EPERM in sandbox; tests are retained unchanged."
+    },
+    {
+      "check": "Perception Python provenance tests",
+      "status": "passed",
+      "tests": 4
+    },
+    {
+      "check": "Automated screening Python suite",
+      "status": "environment_blocked",
+      "passed": 34,
+      "failed": 1,
+      "failure_reason": "Local HTTP listener cannot bind: sandbox EPERM."
+    },
+    {
+      "check": "HF byte-preserving download tests",
+      "status": "passed",
+      "tests": 3
+    },
+    {
+      "check": "Historical authored-pool determinism and synthetic question authoring",
+      "status": "passed",
+      "notes": "Temporary generated candidate outputs only; no benchmark inputs."
+    },
+    {
+      "check": "Production npm start, with DATABASE_URL unset",
+      "status": "environment_blocked",
+      "notes": "Reached static synthetic preview without requiring a database; sandbox forbids localhost port binding."
+    },
+    {
+      "check": "Repository release boundary guard at component handoff",
+      "status": "passed",
+      "files_checked": 405,
+      "problems": 0
+    }
+  ],
+  "not_verified": [
+    "Full browser microphone/jsPsych flow",
+    "Live database/deployment setup",
+    "Canonical dataset integration",
+    "Final GPT5 generation process",
+    "Hugging Face paper-release schema"
+  ],
+  "optional_dependencies_unavailable_locally": [
+    "openpyxl",
+    "numpy",
+    "huggingface_hub"
+  ],
+  "note": "Network tests and actual collection were not attempted. Synthetic local listener tests could not bind; no bypass or test weakening was introduced."
+}

@@ -1,0 +1,68 @@
+{
+  "protocol": "ambiguity-unified-stream-v4",
+  "model": {
+    "backend": "local",
+    "identity": "microsoft/Phi-4-multimodal-instruct",
+    "revision": "93f923e1a7727d1c4f446756212d9d3e8fcc5d81",
+    "class": "AutoModelForCausalLM",
+    "trust_remote_code": true
+  },
+  "data_repo": "oruk/ambiguity-bench-release-candidate",
+  "data_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "legacy_revision": "eee153bb6ab54892db0f00853448db9937cb4978",
+  "data_digest": "60590d00f21144eb7f89ca6a157f23147fd3c70b9e4983a3f84cd976b983388f",
+  "tracks": [
+    "audio_reference",
+    "text_only",
+    "audio_only"
+  ],
+  "generation": {
+    "interpretation": {
+      "do_sample": false,
+      "max_new_tokens": 32,
+      "use_cache": false,
+      "num_beams": 1,
+      "repetition_penalty": 1.0,
+      "num_logits_to_keep": 1
+    },
+    "sarcasm": {
+      "do_sample": false,
+      "max_new_tokens": 8,
+      "use_cache": false,
+      "num_beams": 1,
+      "repetition_penalty": 1.0,
+      "num_logits_to_keep": 1
+    }
+  },
+  "software": {
+    "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+    "torch": "2.2.0",
+    "transformers": "4.57.1",
+    "datasets": "2.12.0",
+    "huggingface_hub": "0.36.0",
+    "soundfile": "0.13.1",
+    "scipy": "1.11.4",
+    "numpy": "1.26.4",
+    "requests": "2.31.0",
+    "peft": "0.13.2",
+    "torchvision": "0.17.0",
+    "pillow": "12.3.0",
+    "pyarrow": "11.0.0",
+    "fsspec": "2023.10.0"
+  },
+  "script_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+  "audio_reader_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+  "answer_parsing": {
+    "policy": "strict-letter-or-exact-option-echo-v2",
+    "source_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f"
+  },
+  "training_exposure": "unknown; not certified held out",
+  "scope": "full",
+  "audio_source": "stream",
+  "stream_group_mb": 256,
+  "stream_clip_mb": 32,
+  "tasks": [
+    "interpretation",
+    "sarcasm"
+  ]
+}

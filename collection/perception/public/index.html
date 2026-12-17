@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Speech interpretation study</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section id="intro" class="card">
+        <p class="eyebrow">Speech interpretation study</p>
+        <h1>What meaning do you hear?</h1>
+        <p>You will listen to short recordings and choose the interpretation that best matches how each sentence was spoken.</p>
+        <p>A new expert session contains 200 recordings and three short attention checks, with optional short breaks after recordings 65 and 130. Previously started sessions keep their original recording count. Read the attention-check instructions carefully and select the requested option.</p>
+        <ul>
+          <li>Use headphones if possible.</li>
+          <li>You may replay each recording.</li>
+          <li>If a recording is unusable, flag it and select the reason. This includes missing or unclear speech, a cut-off recording, or words that do not match the displayed sentence.</li>
+        </ul>
+        <section class="speaker-check" aria-labelledby="speaker-check-title">
+          <h2 id="speaker-check-title">Check your speakers or headphones</h2>
+          <p>Set your volume to a comfortable level. Play the sound, then tell us how many separate tones you heard. This check does not use your microphone.</p>
+          <audio id="speaker-check-audio" preload="none" hidden></audio>
+          <button id="play-speaker-check" class="primary" type="button">Play test sound</button>
+          <p id="speaker-check-status" role="status" aria-live="polite">Play the sound before continuing.</p>
+          <fieldset id="speaker-check-options" disabled>
+            <legend>How many sounds did you hear?</legend>
+            <label class="choice"><input type="radio" name="speaker-count" value="1">1</label>
+            <label class="choice"><input type="radio" name="speaker-count" value="2">2</label>
+            <label class="choice"><input type="radio" name="speaker-count" value="3">3</label>
+          </fieldset>
+          <button id="submit-speaker-check" class="primary" type="button" disabled>Submit answer</button>
+          <p>If you cannot hear it, check your volume, mute setting, and selected speakers or headphones, then play it again.</p>
+          <p id="speaker-check-error" class="error" role="alert" hidden></p>
+        </section>
+        <div id="participant-details" hidden>
+          <label class="field" for="validator-id">Username in Rent a Human</label>
+          <input id="validator-id" autocomplete="off" maxlength="120" placeholder="Enter your Rent a Human username">
+          <button id="start" class="primary" disabled>Start experiment</button>
+        </div>
+        <p id="intro-error" class="error" hidden></p>
+      </section>
+
+      <section id="trial" class="card" hidden>
+        <div class="progress-row">
+          <p class="eyebrow"><span id="position"></span></p>
+          <progress id="progress" value="0" max="1"></progress>
+        </div>
+        <p id="sentence-label" class="eyebrow">You will hear this sentence:</p>
+        <h1 id="sentence"></h1>
+        <audio id="audio" controls preload="metadata"></audio>
+        <p id="interpretation-label" class="eyebrow">Possible meanings</p>
+        <fieldset>
+          <legend id="choice-legend">Which meaning does the speaker convey?</legend>
+          <label class="choice"><input type="radio" name="interpretation" value="a"><span id="choice-a"></span></label>
+          <label class="choice"><input type="radio" name="interpretation" value="b"><span id="choice-b"></span></label>
+        </fieldset>
+        <label id="unusable-label" class="unusable"><input id="unusable" type="checkbox">This recording is unusable</label>
+        <p id="unusable-hint" class="hint">If you cannot judge the recording, select this and tell us why. You do not need to choose an interpretation.</p>
+        <div id="unusable-reason-panel" hidden>
+          <label class="field" for="unusable-reason">Why is this recording unusable?</label>
+          <select id="unusable-reason" disabled>
+            <option value="">Select a reason</option>
+            <option value="no_speech">No audible speech</option>
+            <option value="disruption">Too much noise or interference to hear the speech clearly</option>
+            <option value="cut_off">The recording is cut off</option>
+            <option value="text_mismatch">The spoken words do not match the displayed sentence</option>
+            <option value="other">Other</option>
+          </select>
+          <div id="unusable-other-panel" hidden>
+            <label class="field" for="unusable-details">Please briefly explain the issue</label>
+            <textarea id="unusable-details" rows="3" maxlength="500" disabled></textarea>
+            <p class="hint">Maximum 500 characters. Please do not include personal information.</p>
+          </div>
+        </div>
+        <p id="trial-error" class="error" hidden></p>
+        <button id="retry-audio" class="primary" hidden>Retry loading recording</button>
+        <button id="next" class="primary">Save and continue</button>
+      </section>
+
+      <section id="optional-break" class="card" hidden>
+        <p class="eyebrow">Optional break</p>
+        <h1>Time for a short break, if you need one</h1>
+        <p id="break-progress"></p>
+        <p>You can rest for a minute or two, or continue immediately. Keep this tab open and select Continue experiment when you are ready.</p>
+        <button id="continue-after-break" class="primary" type="button">Continue experiment</button>
+      </section>
+
+      <section id="complete" class="card" hidden>
+        <p id="completion-status" class="eyebrow">Complete</p>
+        <h1 id="completion-title">Thank you</h1>
+        <p id="completion-message">Your validation responses were saved.</p>
+        <div class="code-box">
+          <span>Completion code</span>
+          <strong id="completion-code"></strong>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "figure_redraw_command": "python reproduction/redraw_all.py --out <fresh-output-directory>",
+  "python": "3.12.2",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "figures_redrawn": 6,
+  "source_measurements_unchanged": true,
+  "all_120_category_scores_match_csv_and_json": true,
+  "all_30_summary_cells_match_csv_and_json": true,
+  "all_40_transcript_deltas_unchanged": true,
+  "three_generated_value_csvs_byte_identical_to_latest_manuscript_values": true,
+  "python_syntax": "pass",
+  "all_six_manuscript_figure_paths": "pass",
+  "original_absolute_paths_in_packaged_json_and_manuscript": false,
+  "historical_focus_redraw": "pass",
+  "extraction_from_external_audio": "pass; verified hashes and four regenerated curve CSVs match bundled values within absolute 1e-10; no raw audio copied into repo",
+  "manuscript_compilation": "not run; official COLING files and full bibliography missing",
+  "all_six_regenerated_pdfs_byte_identical_to_committed_figures": true,
+  "extraction_numeric_checks": [
+    {
+      "file": "cf_005_speaker_0077_r1.csv",
+      "fields": {
+        "recording_time_s": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "f0_hz": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "voiced": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0
+        },
+        "voiced_probability": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "relative_rms_db": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "word_time_s": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "in_word": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0
+        }
+      }
+    },
+    {
+      "file": "cf_005_speaker_0077_r2.csv",
+      "fields": {
+        "recording_time_s": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "f0_hz": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "voiced": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0
+        },
+        "voiced_probability": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "relative_rms_db": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "word_time_s": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "in_word": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0
+        }
+      }
+    },
+    {
+      "file": "qvs_058_speaker_0077_r1.csv",
+      "fields": {
+        "time": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "f0": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "p": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "time_from_onset_s": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        }
+      }
+    },
+    {
+      "file": "qvs_058_speaker_0077_r2.csv",
+      "fields": {
+        "time": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "f0": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "p": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        },
+        "time_from_onset_s": {
+          "equal_within_1e-10": true,
+          "max_absolute_difference": 0.0
+        }
+      }
+    }
+  ]
+}

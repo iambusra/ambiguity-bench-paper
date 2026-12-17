@@ -1,0 +1,122 @@
+{
+  "repo": "microsoft/Phi-4-multimodal-instruct",
+  "revision": "93f923e1a7727d1c4f446756212d9d3e8fcc5d81",
+  "selection": "Root model/processor files only; no example media, training files in subfolders or duplicate adapter exports. Phi-4 speech/vision LoRA weights are embedded in its main checkpoint.",
+  "files": [
+    {
+      "name": "LICENSE",
+      "size": 1141,
+      "blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+    },
+    {
+      "name": "added_tokens.json",
+      "size": 249,
+      "blob": "af52cde61cc39aca58f7b7f04116b317116e75dd"
+    },
+    {
+      "name": "config.json",
+      "size": 4631,
+      "blob": "6f294fb015412e07443c36ecc01233c1211f8d0d"
+    },
+    {
+      "name": "configuration_phi4mm.py",
+      "size": 11014,
+      "blob": "0abf4196bcf52128567ad4008062fcb2c0c45e33"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 190,
+      "blob": "98769448b636893c5e5780bd4beb070e95a70b48"
+    },
+    {
+      "name": "merges.txt",
+      "size": 2418348,
+      "blob": "dcecc4524288b351bbd0da8028e74e9b5bcdb9b5"
+    },
+    {
+      "name": "model-00001-of-00003.safetensors",
+      "size": 4997504848,
+      "blob": "c46bb03332d82f6a3eaf85bd20af388dd4d4d68b198c2203c965c7381a466094"
+    },
+    {
+      "name": "model-00002-of-00003.safetensors",
+      "size": 4952333128,
+      "blob": "b3e812c0c8acef4e7f5e34d6c9f77a7640ee4a2b93ea351921365ac62f19918d"
+    },
+    {
+      "name": "model-00003-of-00003.safetensors",
+      "size": 1199389232,
+      "blob": "7be96b7339303752634b202d3f377bcf312a03046586eca6cea23347ace1e65a"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 239890,
+      "blob": "dde52c7dc181beab5d91b97ba009ef4fc6626594"
+    },
+    {
+      "name": "modeling_phi4mm.py",
+      "size": 116057,
+      "blob": "31fe013b98d269c5962e17968bc376992704036f"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 482,
+      "blob": "6dd46225a7f8996f811adb74f920995ef206260a"
+    },
+    {
+      "name": "processing_phi4mm.py",
+      "size": 32775,
+      "blob": "c4536317e3bef10a53438522682c7539663daad0"
+    },
+    {
+      "name": "processor_config.json",
+      "size": 121,
+      "blob": "e30d7f7420bde05b724784200abc9c4df4731edf"
+    },
+    {
+      "name": "sample_finetune_speech.py",
+      "size": 16669,
+      "blob": "485e84b714e42ca6a62d0c00b643a42fd045b1af"
+    },
+    {
+      "name": "sample_finetune_vision.py",
+      "size": 19617,
+      "blob": "0b669758018d8c780058cfaa8fb40a6518bbcd91"
+    },
+    {
+      "name": "sample_inference_phi4mm.py",
+      "size": 10498,
+      "blob": "9e425b0d04dbc3c6fc616f4acdabe610ab6b893b"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 473,
+      "blob": "330140f0678dc92ae683e1c1cccffc6a001251ae"
+    },
+    {
+      "name": "speech_conformer_encoder.py",
+      "size": 110521,
+      "blob": "d1b0dd2aa513530fa927b5409b69f15364b243b9"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 15524479,
+      "blob": "4c1b9f641d4f8b7247b8d5007dd3b6a9f6a87cb5123134fe0d326f14d10c0585"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 3248,
+      "blob": "eb04aec9ccf2d3bc9f8d28bc8d4e2d4c3a144460"
+    },
+    {
+      "name": "vision_siglip_navit.py",
+      "size": 78218,
+      "blob": "e3da680471f4432a9828b42c7ad8de0e72e08e66"
+    },
+    {
+      "name": "vocab.json",
+      "size": 3910310,
+      "blob": "ea953a43348cdb3776cb7fd9ea02e3784febde34"
+    }
+  ]
+}

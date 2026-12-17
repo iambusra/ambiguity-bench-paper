@@ -1,0 +1,118 @@
+{
+  "protocol": "ambiguity-unified-stream-v4",
+  "model": {
+    "backend": "openai-realtime",
+    "identity": "gpt-realtime-2.1",
+    "adapter_sha256": {
+      "realtime_adapter.py": "09724dd1569121fb734ed95d9d74efc1cbf75a4ebf66b05c8e10f3e63434bcac",
+      "realtime_pilot.py": "2186d401cc4379e230b191787abeb9413f3d934432293797d0e4c3fcbc6e583e"
+    }
+  },
+  "data_repo": "oruk/ambiguity-bench-release-candidate",
+  "data_revision": "835d1459a698eccf884541d6bbba151296b0979c",
+  "legacy_revision": "eee153bb6ab54892db0f00853448db9937cb4978",
+  "data_digest": "60590d00f21144eb7f89ca6a157f23147fd3c70b9e4983a3f84cd976b983388f",
+  "tracks": [
+    "audio_reference",
+    "text_only",
+    "audio_only"
+  ],
+  "generation": {
+    "interpretation": {
+      "session": {
+        "type": "realtime",
+        "output_modalities": [
+          "text"
+        ],
+        "instructions": "Follow the task instructions in the user message.",
+        "max_output_tokens": 256,
+        "reasoning": {
+          "effort": "minimal"
+        },
+        "tools": [],
+        "tool_choice": "none",
+        "audio": {
+          "input": {
+            "format": {
+              "type": "audio/pcm",
+              "rate": 24000
+            },
+            "turn_detection": null,
+            "transcription": null,
+            "noise_reduction": null
+          }
+        }
+      },
+      "conversation": "none",
+      "fresh_connection_per_request": true,
+      "audio_preprocessing": "decode-downmix-resample24k-pcm16le-v1",
+      "max_audio_seconds": 120,
+      "automatic_retry": false,
+      "temperature": "not supported by Realtime GA; provider default"
+    },
+    "sarcasm": {
+      "session": {
+        "type": "realtime",
+        "output_modalities": [
+          "text"
+        ],
+        "instructions": "Follow the task instructions in the user message.",
+        "max_output_tokens": 256,
+        "reasoning": {
+          "effort": "minimal"
+        },
+        "tools": [],
+        "tool_choice": "none",
+        "audio": {
+          "input": {
+            "format": {
+              "type": "audio/pcm",
+              "rate": 24000
+            },
+            "turn_detection": null,
+            "transcription": null,
+            "noise_reduction": null
+          }
+        }
+      },
+      "conversation": "none",
+      "fresh_connection_per_request": true,
+      "audio_preprocessing": "decode-downmix-resample24k-pcm16le-v1",
+      "max_audio_seconds": 120,
+      "automatic_retry": false,
+      "temperature": "not supported by Realtime GA; provider default"
+    }
+  },
+  "software": {
+    "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+    "torch": "2.2.0",
+    "transformers": "4.57.1",
+    "datasets": "2.12.0",
+    "huggingface_hub": "0.36.0",
+    "soundfile": "0.13.1",
+    "scipy": "1.11.4",
+    "numpy": "1.26.4",
+    "requests": "2.31.0",
+    "peft": "0.13.2",
+    "torchvision": "0.17.0",
+    "pillow": "12.3.0",
+    "pyarrow": "11.0.0",
+    "fsspec": "2023.10.0",
+    "websocket-client": "1.8.0"
+  },
+  "script_sha256": "d3e4dfd31bcbdff8162ecc8ad581b2b4a91f14e8c430546daa9de1d4e3b8fddc",
+  "audio_reader_sha256": "94f4049dbe9deede861c5516b1d394072821215108beb35f946020189d07d489",
+  "answer_parsing": {
+    "policy": "strict-letter-or-exact-option-echo-v2",
+    "source_sha256": "3b456384baddb0b6a899568ef5350c1e6689a9a071d368864a50bc3a82d8166f"
+  },
+  "training_exposure": "unknown; not certified held out",
+  "scope": "full",
+  "audio_source": "stream",
+  "stream_group_mb": 256,
+  "stream_clip_mb": 32,
+  "tasks": [
+    "interpretation",
+    "sarcasm"
+  ]
+}

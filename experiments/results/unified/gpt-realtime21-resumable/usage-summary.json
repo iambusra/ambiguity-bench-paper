@@ -1,0 +1,51 @@
+{
+  "model": "gpt-realtime-2.1",
+  "saved_request_status_counts": {
+    "ok": 19250
+  },
+  "by_request_type": {
+    "audio_reference": {
+      "requests": 8932,
+      "audio_input_tokens": 324434,
+      "text_input_tokens": 1009982,
+      "output_tokens_including_reasoning": 228339,
+      "uncached_price_usd": 19.901951999999877
+    },
+    "audio_only": {
+      "requests": 8932,
+      "audio_input_tokens": 324434,
+      "text_input_tokens": 913330,
+      "output_tokens_including_reasoning": 281286,
+      "uncached_price_usd": 20.78607200000001
+    },
+    "text_only": {
+      "requests": 610,
+      "audio_input_tokens": 0,
+      "text_input_tokens": 66354,
+      "output_tokens_including_reasoning": 16555,
+      "uncached_price_usd": 0.6627359999999995
+    },
+    "historical_sarcasm": {
+      "requests": 776,
+      "audio_input_tokens": 25106,
+      "text_input_tokens": 43456,
+      "output_tokens_including_reasoning": 17839,
+      "uncached_price_usd": 1.4053520000000013
+    }
+  },
+  "requests_without_usage": [],
+  "requests_with_invalid_usage": {},
+  "total_uncached_price_usd": 42.75611199999989,
+  "prices_usd_per_million": {
+    "audio_input": 32,
+    "text_input": 4,
+    "text_output": 24
+  },
+  "pricing_checked": "2026-11-18",
+  "pricing_reference": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1",
+  "notes": [
+    "All billed output tokens, including reasoning, counted at text output rate.",
+    "No caching discount applied. Not a provider invoice.",
+    "Requests without usage may have uncertain charges; inspect their receipts."
+  ]
+}

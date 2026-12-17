@@ -1,0 +1,881 @@
+{
+  "model": "qwen2.5-omni",
+  "parsing_policy": "original-strict-format",
+  "source_archive_sha256": "8645f7e28807b85cce0161ea79e5494884c18fe7aeda72dd033f61706d3f1364",
+  "results": {
+    "interpretation/audio_only/contrast": {
+      "recordings": 1206,
+      "expected_order_trials": 2412,
+      "status_counts": {
+        "ok": 2412
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.5974295190713101,
+      "category_accuracy": {
+        "contrastive_focus": 0.5295138888888888,
+        "question_vs_statement": 0.718609865470852,
+        "sarcasm": 0.5346153846153846,
+        "syntactic_attachment": 0.47560975609756095
+      },
+      "four_category_macro_accuracy": 0.5645872237681716,
+      "valid_both_orders": 1206,
+      "semantic_order_agreement_valid_only": 0.8101160862354893,
+      "per_label_recall": {
+        "r1": 0.6741293532338308,
+        "r2": 0.5207296849087893
+      },
+      "eligible_pairs": 603,
+      "P0": 0.02404643449419569,
+      "P1": 0.7570480928689884,
+      "P2": 0.21890547263681592,
+      "strict_both_orders_pair_accuracy": 0.13598673300165837,
+      "continuous_pair_ranking": 0.763681592039801,
+      "continuous_pair_score_coverage": 603,
+      "by_category": {
+        "contrastive_focus": {
+          "recordings": 288,
+          "expected_order_trials": 576,
+          "status_counts": {
+            "ok": 576
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5295138888888888,
+          "category_accuracy": {
+            "contrastive_focus": 0.5295138888888888
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 288,
+          "semantic_order_agreement_valid_only": 0.6701388888888888,
+          "per_label_recall": {
+            "r1": 0.5520833333333334,
+            "r2": 0.5069444444444444
+          },
+          "eligible_pairs": 144,
+          "P0": 0.034722222222222224,
+          "P1": 0.8715277777777778,
+          "P2": 0.09375,
+          "strict_both_orders_pair_accuracy": 0.020833333333333332,
+          "continuous_pair_ranking": 0.625,
+          "continuous_pair_score_coverage": 144
+        },
+        "question_vs_statement": {
+          "recordings": 446,
+          "expected_order_trials": 892,
+          "status_counts": {
+            "ok": 892
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.718609865470852,
+          "category_accuracy": {
+            "question_vs_statement": 0.718609865470852
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 446,
+          "semantic_order_agreement_valid_only": 0.8632286995515696,
+          "per_label_recall": {
+            "r1": 0.7533632286995515,
+            "r2": 0.6838565022421524
+          },
+          "eligible_pairs": 223,
+          "P0": 0.002242152466367713,
+          "P1": 0.5582959641255605,
+          "P2": 0.43946188340807174,
+          "strict_both_orders_pair_accuracy": 0.3183856502242152,
+          "continuous_pair_ranking": 0.9484304932735426,
+          "continuous_pair_score_coverage": 223
+        },
+        "sarcasm": {
+          "recordings": 390,
+          "expected_order_trials": 780,
+          "status_counts": {
+            "ok": 780
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5346153846153846,
+          "category_accuracy": {
+            "sarcasm": 0.5346153846153846
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 390,
+          "semantic_order_agreement_valid_only": 0.8538461538461538,
+          "per_label_recall": {
+            "r1": 0.7102564102564103,
+            "r2": 0.358974358974359
+          },
+          "eligible_pairs": 195,
+          "P0": 0.028205128205128206,
+          "P1": 0.8743589743589744,
+          "P2": 0.09743589743589744,
+          "strict_both_orders_pair_accuracy": 0.041025641025641026,
+          "continuous_pair_ranking": 0.6974358974358974,
+          "continuous_pair_score_coverage": 195
+        },
+        "syntactic_attachment": {
+          "recordings": 82,
+          "expected_order_trials": 164,
+          "status_counts": {
+            "ok": 164
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.47560975609756095,
+          "category_accuracy": {
+            "syntactic_attachment": 0.47560975609756095
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 82,
+          "semantic_order_agreement_valid_only": 0.8048780487804879,
+          "per_label_recall": {
+            "r1": 0.5,
+            "r2": 0.45121951219512196
+          },
+          "eligible_pairs": 41,
+          "P0": 0.08536585365853659,
+          "P1": 0.8780487804878049,
+          "P2": 0.036585365853658534,
+          "strict_both_orders_pair_accuracy": 0.0,
+          "continuous_pair_ranking": 0.5609756097560976,
+          "continuous_pair_score_coverage": 41
+        }
+      }
+    },
+    "interpretation/audio_only/perception": {
+      "recordings": 3260,
+      "expected_order_trials": 6520,
+      "status_counts": {
+        "ok": 6514,
+        "invalid_output": 6
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.8161042944785276,
+      "category_accuracy": {
+        "contrastive_focus": 0.722490931076179,
+        "question_vs_statement": 0.8981994459833795,
+        "sarcasm": 0.7533692722371967,
+        "syntactic_attachment": 0.8828689370485037
+      },
+      "four_category_macro_accuracy": 0.8142321465863147,
+      "valid_both_orders": 3254,
+      "semantic_order_agreement_valid_only": 0.8724646588813768,
+      "per_label_recall": {
+        "r1": 0.8286189683860233,
+        "r2": 0.800617707618394
+      },
+      "by_category": {
+        "contrastive_focus": {
+          "recordings": 827,
+          "expected_order_trials": 1654,
+          "status_counts": {
+            "ok": 1654
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.722490931076179,
+          "category_accuracy": {
+            "contrastive_focus": 0.722490931076179
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 827,
+          "semantic_order_agreement_valid_only": 0.7593712212817413,
+          "per_label_recall": {
+            "r1": 0.7151029748283753,
+            "r2": 0.7307692307692307
+          }
+        },
+        "question_vs_statement": {
+          "recordings": 722,
+          "expected_order_trials": 1444,
+          "status_counts": {
+            "ok": 1444
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.8981994459833795,
+          "category_accuracy": {
+            "question_vs_statement": 0.8981994459833795
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 722,
+          "semantic_order_agreement_valid_only": 0.9044321329639889,
+          "per_label_recall": {
+            "r1": 0.8817330210772834,
+            "r2": 0.9220338983050848
+          }
+        },
+        "sarcasm": {
+          "recordings": 742,
+          "expected_order_trials": 1484,
+          "status_counts": {
+            "ok": 1482,
+            "invalid_output": 2
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.7533692722371967,
+          "category_accuracy": {
+            "sarcasm": 0.7533692722371967
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 740,
+          "semantic_order_agreement_valid_only": 0.8810810810810811,
+          "per_label_recall": {
+            "r1": 0.7967479674796748,
+            "r2": 0.668
+          }
+        },
+        "syntactic_attachment": {
+          "recordings": 969,
+          "expected_order_trials": 1938,
+          "status_counts": {
+            "ok": 1934,
+            "invalid_output": 4
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.8828689370485037,
+          "category_accuracy": {
+            "syntactic_attachment": 0.8828689370485037
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 965,
+          "semantic_order_agreement_valid_only": 0.938860103626943,
+          "per_label_recall": {
+            "r1": 0.9239373601789709,
+            "r2": 0.8477011494252874
+          }
+        }
+      }
+    },
+    "interpretation/audio_reference/contrast": {
+      "recordings": 1206,
+      "expected_order_trials": 2412,
+      "status_counts": {
+        "ok": 2408,
+        "invalid_output": 4
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.5456053067993366,
+      "category_accuracy": {
+        "contrastive_focus": 0.5190972222222222,
+        "question_vs_statement": 0.6065022421524664,
+        "sarcasm": 0.5038461538461538,
+        "syntactic_attachment": 0.5060975609756098
+      },
+      "four_category_macro_accuracy": 0.533885794799113,
+      "valid_both_orders": 1202,
+      "semantic_order_agreement_valid_only": 0.8868552412645591,
+      "per_label_recall": {
+        "r1": 0.6500829187396352,
+        "r2": 0.44112769485903813
+      },
+      "eligible_pairs": 603,
+      "P0": 0.01658374792703151,
+      "P1": 0.8756218905472637,
+      "P2": 0.1077943615257048,
+      "strict_both_orders_pair_accuracy": 0.04311774461028192,
+      "continuous_pair_ranking": 0.7553897180762852,
+      "continuous_pair_score_coverage": 603,
+      "by_category": {
+        "contrastive_focus": {
+          "recordings": 288,
+          "expected_order_trials": 576,
+          "status_counts": {
+            "ok": 576
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5190972222222222,
+          "category_accuracy": {
+            "contrastive_focus": 0.5190972222222222
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 288,
+          "semantic_order_agreement_valid_only": 0.7951388888888888,
+          "per_label_recall": {
+            "r1": 0.4479166666666667,
+            "r2": 0.5902777777777778
+          },
+          "eligible_pairs": 144,
+          "P0": 0.04513888888888889,
+          "P1": 0.8715277777777778,
+          "P2": 0.08333333333333333,
+          "strict_both_orders_pair_accuracy": 0.020833333333333332,
+          "continuous_pair_ranking": 0.6805555555555556,
+          "continuous_pair_score_coverage": 144
+        },
+        "question_vs_statement": {
+          "recordings": 446,
+          "expected_order_trials": 892,
+          "status_counts": {
+            "ok": 892
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.6065022421524664,
+          "category_accuracy": {
+            "question_vs_statement": 0.6065022421524664
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 446,
+          "semantic_order_agreement_valid_only": 0.8766816143497758,
+          "per_label_recall": {
+            "r1": 0.6973094170403588,
+            "r2": 0.515695067264574
+          },
+          "eligible_pairs": 223,
+          "P0": 0.0,
+          "P1": 0.7869955156950673,
+          "P2": 0.21300448430493274,
+          "strict_both_orders_pair_accuracy": 0.09417040358744394,
+          "continuous_pair_ranking": 0.9394618834080718,
+          "continuous_pair_score_coverage": 223
+        },
+        "sarcasm": {
+          "recordings": 390,
+          "expected_order_trials": 780,
+          "status_counts": {
+            "ok": 780
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5038461538461538,
+          "category_accuracy": {
+            "sarcasm": 0.5038461538461538
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 390,
+          "semantic_order_agreement_valid_only": 0.9615384615384616,
+          "per_label_recall": {
+            "r1": 0.7717948717948718,
+            "r2": 0.2358974358974359
+          },
+          "eligible_pairs": 195,
+          "P0": 0.005128205128205128,
+          "P1": 0.982051282051282,
+          "P2": 0.01282051282051282,
+          "strict_both_orders_pair_accuracy": 0.005128205128205128,
+          "continuous_pair_ranking": 0.6358974358974359,
+          "continuous_pair_score_coverage": 195
+        },
+        "syntactic_attachment": {
+          "recordings": 82,
+          "expected_order_trials": 164,
+          "status_counts": {
+            "ok": 160,
+            "invalid_output": 4
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5060975609756098,
+          "category_accuracy": {
+            "syntactic_attachment": 0.5060975609756098
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 78,
+          "semantic_order_agreement_valid_only": 0.9102564102564102,
+          "per_label_recall": {
+            "r1": 0.524390243902439,
+            "r2": 0.4878048780487805
+          },
+          "eligible_pairs": 41,
+          "P0": 0.06097560975609756,
+          "P1": 0.8658536585365854,
+          "P2": 0.07317073170731707,
+          "strict_both_orders_pair_accuracy": 0.024390243902439025,
+          "continuous_pair_ranking": 0.5853658536585366,
+          "continuous_pair_score_coverage": 41
+        }
+      }
+    },
+    "interpretation/audio_reference/perception": {
+      "recordings": 3260,
+      "expected_order_trials": 6520,
+      "status_counts": {
+        "ok": 6473,
+        "invalid_output": 47
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.8265337423312883,
+      "category_accuracy": {
+        "contrastive_focus": 0.7140266021765417,
+        "question_vs_statement": 0.9362880886426593,
+        "sarcasm": 0.7809973045822103,
+        "syntactic_attachment": 0.8756449948400413
+      },
+      "four_category_macro_accuracy": 0.8267392475603632,
+      "valid_both_orders": 3213,
+      "semantic_order_agreement_valid_only": 0.8991596638655462,
+      "per_label_recall": {
+        "r1": 0.8419301164725458,
+        "r2": 0.8074811256005491
+      },
+      "by_category": {
+        "contrastive_focus": {
+          "recordings": 827,
+          "expected_order_trials": 1654,
+          "status_counts": {
+            "ok": 1653,
+            "invalid_output": 1
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.7140266021765417,
+          "category_accuracy": {
+            "contrastive_focus": 0.7140266021765417
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 826,
+          "semantic_order_agreement_valid_only": 0.7457627118644068,
+          "per_label_recall": {
+            "r1": 0.6750572082379863,
+            "r2": 0.7576923076923077
+          }
+        },
+        "question_vs_statement": {
+          "recordings": 722,
+          "expected_order_trials": 1444,
+          "status_counts": {
+            "ok": 1444
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.9362880886426593,
+          "category_accuracy": {
+            "question_vs_statement": 0.9362880886426593
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 722,
+          "semantic_order_agreement_valid_only": 0.9307479224376731,
+          "per_label_recall": {
+            "r1": 0.9355971896955504,
+            "r2": 0.9372881355932203
+          }
+        },
+        "sarcasm": {
+          "recordings": 742,
+          "expected_order_trials": 1484,
+          "status_counts": {
+            "ok": 1479,
+            "invalid_output": 5
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.7809973045822103,
+          "category_accuracy": {
+            "sarcasm": 0.7809973045822103
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 737,
+          "semantic_order_agreement_valid_only": 0.9402985074626866,
+          "per_label_recall": {
+            "r1": 0.842479674796748,
+            "r2": 0.66
+          }
+        },
+        "syntactic_attachment": {
+          "recordings": 969,
+          "expected_order_trials": 1938,
+          "status_counts": {
+            "ok": 1897,
+            "invalid_output": 41
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.8756449948400413,
+          "category_accuracy": {
+            "syntactic_attachment": 0.8756449948400413
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 928,
+          "semantic_order_agreement_valid_only": 0.978448275862069,
+          "per_label_recall": {
+            "r1": 0.9149888143176734,
+            "r2": 0.8419540229885057
+          }
+        }
+      }
+    },
+    "interpretation/text_only/contrast": {
+      "recordings": 1206,
+      "expected_order_trials": 2412,
+      "status_counts": {
+        "ok": 2412
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.5,
+      "category_accuracy": {
+        "contrastive_focus": 0.5,
+        "question_vs_statement": 0.5,
+        "sarcasm": 0.5,
+        "syntactic_attachment": 0.5
+      },
+      "four_category_macro_accuracy": 0.5,
+      "valid_both_orders": 1206,
+      "semantic_order_agreement_valid_only": 0.8805970149253731,
+      "per_label_recall": {
+        "r1": 0.6268656716417911,
+        "r2": 0.373134328358209
+      },
+      "eligible_pairs": 603,
+      "P0": 0.0,
+      "P1": 1.0,
+      "P2": 0.0,
+      "strict_both_orders_pair_accuracy": 0.0,
+      "continuous_pair_ranking": 0.5,
+      "continuous_pair_score_coverage": 603,
+      "by_category": {
+        "contrastive_focus": {
+          "recordings": 288,
+          "expected_order_trials": 576,
+          "status_counts": {
+            "ok": 576
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5,
+          "category_accuracy": {
+            "contrastive_focus": 0.5
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 288,
+          "semantic_order_agreement_valid_only": 0.6875,
+          "per_label_recall": {
+            "r1": 0.4548611111111111,
+            "r2": 0.5451388888888888
+          },
+          "eligible_pairs": 144,
+          "P0": 0.0,
+          "P1": 1.0,
+          "P2": 0.0,
+          "strict_both_orders_pair_accuracy": 0.0,
+          "continuous_pair_ranking": 0.5,
+          "continuous_pair_score_coverage": 144
+        },
+        "question_vs_statement": {
+          "recordings": 446,
+          "expected_order_trials": 892,
+          "status_counts": {
+            "ok": 892
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5,
+          "category_accuracy": {
+            "question_vs_statement": 0.5
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 446,
+          "semantic_order_agreement_valid_only": 0.968609865470852,
+          "per_label_recall": {
+            "r1": 0.647982062780269,
+            "r2": 0.35201793721973096
+          },
+          "eligible_pairs": 223,
+          "P0": 0.0,
+          "P1": 1.0,
+          "P2": 0.0,
+          "strict_both_orders_pair_accuracy": 0.0,
+          "continuous_pair_ranking": 0.5,
+          "continuous_pair_score_coverage": 223
+        },
+        "sarcasm": {
+          "recordings": 390,
+          "expected_order_trials": 780,
+          "status_counts": {
+            "ok": 780
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5,
+          "category_accuracy": {
+            "sarcasm": 0.5
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 390,
+          "semantic_order_agreement_valid_only": 0.9487179487179487,
+          "per_label_recall": {
+            "r1": 0.7333333333333333,
+            "r2": 0.26666666666666666
+          },
+          "eligible_pairs": 195,
+          "P0": 0.0,
+          "P1": 1.0,
+          "P2": 0.0,
+          "strict_both_orders_pair_accuracy": 0.0,
+          "continuous_pair_ranking": 0.5,
+          "continuous_pair_score_coverage": 195
+        },
+        "syntactic_attachment": {
+          "recordings": 82,
+          "expected_order_trials": 164,
+          "status_counts": {
+            "ok": 164
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.5,
+          "category_accuracy": {
+            "syntactic_attachment": 0.5
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 82,
+          "semantic_order_agreement_valid_only": 0.7560975609756098,
+          "per_label_recall": {
+            "r1": 0.6097560975609756,
+            "r2": 0.3902439024390244
+          },
+          "eligible_pairs": 41,
+          "P0": 0.0,
+          "P1": 1.0,
+          "P2": 0.0,
+          "strict_both_orders_pair_accuracy": 0.0,
+          "continuous_pair_ranking": 0.5,
+          "continuous_pair_score_coverage": 41
+        }
+      }
+    },
+    "interpretation/text_only/perception": {
+      "recordings": 3260,
+      "expected_order_trials": 6520,
+      "status_counts": {
+        "ok": 6520
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.8230061349693252,
+      "category_accuracy": {
+        "contrastive_focus": 0.6662636033857315,
+        "question_vs_statement": 0.9584487534626038,
+        "sarcasm": 0.7722371967654986,
+        "syntactic_attachment": 0.8947368421052632
+      },
+      "four_category_macro_accuracy": 0.8229215989297742,
+      "valid_both_orders": 3260,
+      "semantic_order_agreement_valid_only": 0.8730061349693251,
+      "per_label_recall": {
+        "r1": 0.8383250138657793,
+        "r2": 0.8040494166094715
+      },
+      "by_category": {
+        "contrastive_focus": {
+          "recordings": 827,
+          "expected_order_trials": 1654,
+          "status_counts": {
+            "ok": 1654
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.6662636033857315,
+          "category_accuracy": {
+            "contrastive_focus": 0.6662636033857315
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 827,
+          "semantic_order_agreement_valid_only": 0.6614268440145102,
+          "per_label_recall": {
+            "r1": 0.6167048054919908,
+            "r2": 0.7217948717948718
+          }
+        },
+        "question_vs_statement": {
+          "recordings": 722,
+          "expected_order_trials": 1444,
+          "status_counts": {
+            "ok": 1444
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.9584487534626038,
+          "category_accuracy": {
+            "question_vs_statement": 0.9584487534626038
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 722,
+          "semantic_order_agreement_valid_only": 0.9556786703601108,
+          "per_label_recall": {
+            "r1": 0.9742388758782201,
+            "r2": 0.9355932203389831
+          }
+        },
+        "sarcasm": {
+          "recordings": 742,
+          "expected_order_trials": 1484,
+          "status_counts": {
+            "ok": 1484
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.7722371967654986,
+          "category_accuracy": {
+            "sarcasm": 0.7722371967654986
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 742,
+          "semantic_order_agreement_valid_only": 0.9407008086253369,
+          "per_label_recall": {
+            "r1": 0.8160569105691057,
+            "r2": 0.686
+          }
+        },
+        "syntactic_attachment": {
+          "recordings": 969,
+          "expected_order_trials": 1938,
+          "status_counts": {
+            "ok": 1938
+          },
+          "complete": true,
+          "micro_recording_accuracy": 0.8947368421052632,
+          "category_accuracy": {
+            "syntactic_attachment": 0.8947368421052632
+          },
+          "four_category_macro_accuracy": null,
+          "valid_both_orders": 969,
+          "semantic_order_agreement_valid_only": 0.9401444788441693,
+          "per_label_recall": {
+            "r1": 0.9496644295302014,
+            "r2": 0.8477011494252874
+          }
+        }
+      }
+    },
+    "sarcasm/audio_only/contrast": {
+      "recordings": 388,
+      "expected_order_trials": 776,
+      "status_counts": {
+        "ok": 776
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.5399484536082474,
+      "category_accuracy": {
+        "sarcasm": 0.5399484536082474
+      },
+      "four_category_macro_accuracy": null,
+      "valid_both_orders": 388,
+      "semantic_order_agreement_valid_only": 0.5798969072164949,
+      "per_label_recall": {
+        "r1": 0.6211340206185567,
+        "r2": 0.4587628865979381
+      },
+      "score_coverage": 388,
+      "auroc": 0.5576442767562971,
+      "eligible_pairs": 194,
+      "P0": 0.03350515463917526,
+      "P1": 0.8530927835051546,
+      "P2": 0.1134020618556701,
+      "strict_both_orders_pair_accuracy": 0.010309278350515464,
+      "continuous_pair_ranking": 0.6417525773195877,
+      "continuous_pair_score_coverage": 194
+    },
+    "sarcasm/audio_only/historical/primary": {
+      "recordings": 168,
+      "expected_order_trials": 336,
+      "status_counts": {
+        "ok": 336
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.5416666666666666,
+      "category_accuracy": {
+        "sarcasm": 0.5416666666666666
+      },
+      "four_category_macro_accuracy": null,
+      "valid_both_orders": 168,
+      "semantic_order_agreement_valid_only": 0.6428571428571429,
+      "per_label_recall": {
+        "r1": 0.5476190476190477,
+        "r2": 0.5357142857142857
+      },
+      "score_coverage": 168,
+      "auroc": 0.5519416099773242,
+      "eligible_pairs": 84,
+      "P0": 0.03571428571428571,
+      "P1": 0.8452380952380952,
+      "P2": 0.11904761904761904,
+      "strict_both_orders_pair_accuracy": 0.011904761904761904,
+      "continuous_pair_ranking": 0.6785714285714286,
+      "continuous_pair_score_coverage": 84
+    },
+    "sarcasm/audio_only/historical/primary_uninspected": {
+      "recordings": 160,
+      "expected_order_trials": 320,
+      "status_counts": {
+        "ok": 320
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.54375,
+      "category_accuracy": {
+        "sarcasm": 0.54375
+      },
+      "four_category_macro_accuracy": null,
+      "valid_both_orders": 160,
+      "semantic_order_agreement_valid_only": 0.65,
+      "per_label_recall": {
+        "r1": 0.55,
+        "r2": 0.5375
+      },
+      "score_coverage": 160,
+      "auroc": 0.554375,
+      "eligible_pairs": 80,
+      "P0": 0.0375,
+      "P1": 0.8375,
+      "P2": 0.125,
+      "strict_both_orders_pair_accuracy": 0.0125,
+      "continuous_pair_ranking": 0.675,
+      "continuous_pair_score_coverage": 80
+    },
+    "sarcasm/audio_only/historical/secondary": {
+      "recordings": 220,
+      "expected_order_trials": 440,
+      "status_counts": {
+        "ok": 440
+      },
+      "complete": true,
+      "micro_recording_accuracy": 0.5386363636363637,
+      "category_accuracy": {
+        "sarcasm": 0.5386363636363637
+      },
+      "four_category_macro_accuracy": null,
+      "valid_both_orders": 220,
+      "semantic_order_agreement_valid_only": 0.5318181818181819,
+      "per_label_recall": {
+        "r1": 0.6772727272727272,
+        "r2": 0.4
+      },
+      "score_coverage": 220,
+      "auroc": 0.5702066115702479,
+      "eligible_pairs": 110,
+      "P0": 0.031818181818181815,
+      "P1": 0.8590909090909091,
+      "P2": 0.10909090909090909,
+      "strict_both_orders_pair_accuracy": 0.00909090909090909,
+      "continuous_pair_ranking": 0.6136363636363636,
+      "continuous_pair_score_coverage": 110
+    },
+    "audio_text_changes/contrast/question_vs_statement": {
+      "valid_comparisons": 892,
+      "corrections": 111,
+      "regressions": 16,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/contrast/contrastive_focus": {
+      "valid_comparisons": 576,
+      "corrections": 65,
+      "regressions": 54,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/contrast/sarcasm": {
+      "valid_comparisons": 780,
+      "corrections": 26,
+      "regressions": 23,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/contrast/syntactic_attachment": {
+      "valid_comparisons": 160,
+      "corrections": 11,
+      "regressions": 8,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/perception/question_vs_statement": {
+      "valid_comparisons": 1444,
+      "corrections": 22,
+      "regressions": 54,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/perception/contrastive_focus": {
+      "valid_comparisons": 1653,
+      "corrections": 174,
+      "regressions": 95,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/perception/sarcasm": {
+      "valid_comparisons": 1479,
+      "corrections": 69,
+      "regressions": 51,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    },
+    "audio_text_changes/perception/syntactic_attachment": {
+      "valid_comparisons": 1897,
+      "corrections": 18,
+      "regressions": 20,
+      "unit": "recording × answer-order; invalid/missing excluded here"
+    }
+  }
+}

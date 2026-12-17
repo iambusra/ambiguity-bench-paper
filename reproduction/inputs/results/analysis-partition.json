@@ -1,0 +1,44 @@
+{
+  "partition": "perceived",
+  "audit": {
+    "after": {
+      "contrast": {
+        "recordings": 1458,
+        "speakers": 113,
+        "items": 225,
+        "pair_groups": 729,
+        "complete_pairs": 729,
+        "contrasting_pairs": 729,
+        "labels": {
+          "r1": 729,
+          "r2": 729
+        },
+        "categories": {
+          "contrastive_focus": 392,
+          "question_vs_statement": 456,
+          "sarcasm": 458,
+          "syntactic_attachment": 152
+        }
+      },
+      "perception": {
+        "recordings": 3008,
+        "speakers": 122,
+        "items": 279,
+        "pair_groups": 1549,
+        "complete_pairs": 1459,
+        "contrasting_pairs": 0,
+        "labels": {
+          "r1": 1677,
+          "r2": 1331
+        },
+        "categories": {
+          "contrastive_focus": 723,
+          "question_vs_statement": 712,
+          "sarcasm": 674,
+          "syntactic_attachment": 899
+        }
+      }
+    }
+  },
+  "export_scope": "Aggregate post-partition counts only; item-level membership and local paths excluded."
+}

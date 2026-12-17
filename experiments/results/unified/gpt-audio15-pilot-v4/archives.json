@@ -1,0 +1,22 @@
+{
+  "repository": "iambusra/ambiguity-bench-model-experiments",
+  "visibility": "private",
+  "release_tag": "openai-audio-pilot-fix-2026-11-17",
+  "release_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/tag/openai-audio-pilot-fix-2026-11-17",
+  "assets": [
+    {
+      "name": "openai-pilot-results.zip",
+      "description": "Original incomplete pilot; all three raw receipts, usage and failure logs",
+      "bytes": 23342,
+      "sha256": "f793194894a5609d56e55bf44dfc9b8933e24d0ad97b157324e9a0c8c53c3176",
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/openai-audio-pilot-fix-2026-11-17/openai-pilot-results.zip"
+    },
+    {
+      "name": "ambiguity-openai-pilot-audio-fix.zip",
+      "description": "Five-file patch for the existing openai-pilot folder; 76-request audio pilot",
+      "bytes": 8818,
+      "sha256": "846b87771770556c542e774d7997641fe9b6e5d99a9d4b5b099e56001acde7f5",
+      "download_url": "https://github.com/iambusra/ambiguity-bench-model-experiments/releases/download/openai-audio-pilot-fix-2026-11-17/ambiguity-openai-pilot-audio-fix.zip"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "analysis_source_commit": "ac86d6ab000b80e276fdd98366d81900aa2e926d",
+  "python": "3.12.2",
+  "figure_dependencies": {
+    "matplotlib": "3.10.0",
+    "numpy": "2.2.6"
+  },
+  "input_sha256": {
+    "data/metadata.jsonl": "8e8dfc3bdf3d3f78d03637b601c1f1c8d60f6745a9393cbf1b431e093e4c14b1",
+    "data/trials.jsonl": "9c3252e733e0dfdb945ef04dd444e45b3707b01ca3627ac68b9af6f8c7b22f97",
+    "data/source-manifest.json": "b92b6882c608993ccc0799d2ce6f6ef29d24e2aa524c63bcd2232e87446e241e",
+    "run-manifest.json": "75c109aea7a9336ef2ad756606c3ad2d66e45b55a9f44e744af090ff04b3337c"
+  },
+  "code_sha256": "715a43c59052d76299732954bda95c3e305f44339ec16c244833b2cc072d6058",
+  "original_predictions_reused": true,
+  "network_or_model_calls": false,
+  "source_audio_changed": false,
+  "gold_labels_changed": false,
+  "output_sha256": {
+    "README.md": "9a9f94bfcd001c1b118781eb50684f65738bbee17d21af6fe9fe0913ec45dfb1",
+    "analysis-partition.json": "40f7e8f2e96ac64a595cfacfb11399c3e870eccadb085570ecd4dd026ae8cfd5",
+    "behavior_diagnostics.json": "9b8dd5a2c9bc740b9155eb5b499927578b8ed32a7a7cd39511f0300b616d4730",
+    "category_results.csv": "d761a313c5d6dfce5fc6c117fea8bdb74031d670b4ec3af61cf26c5daff1e03a",
+    "example_pairs.json": "903509a6295907b23735283034eb56f79b315da6edc23f1e0905fa5f40b4dc27",
+    "figures/contrast_perception.pdf": "aeffabd116bbb7dabe705ec67233b52f17cbe0d157924f67e51c698931f62b4c",
+    "figures/contrast_perception.png": "9c47ee34fdd72c161f9fe0a98f89191e794174f32f47118b1cac2d6e9887aea0",
+    "figures/input_conds.pdf": "4e35fdec1e933dbea9589c8325cfefdbccd09fa9effa629081a41ba4725ad3c7",
+    "figures/input_conds.png": "994c50b5fcb0665c5b42f564a1ba8beecae58dd9b70a18d105204630369e5db0",
+    "macro_f1.json": "a895e823157cda32f330bbdfdfd93f4ce6989a2767751211f72e9a47456ed74b",
+    "run-manifest.json": "728e26064d3f6cedc7612ab253ae85e55c1f42894c839c3987f20096d1dc0edf",
+    "source-manifest.json": "c66eb875ea71a4eccf43b0743f8d7608c9e694d65e35c1a5533b98312b1fefd1",
+    "summary.csv": "6c15ca1cbb16077074aaaae764c745b3a6946187264e521fd539c1c4a607a099",
+    "summary.json": "20b9a7f91a12292d426649130f87c12288ef1a97b3563d60a110a26680399c91"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ORUK · Audio review</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div><span class="brand">ORUK</span><h1>Audio review</h1><span class="local">Local only</span></div><button id="export">Export decisions</button></header>
+<div id="notice" role="status" aria-live="polite">Loading your review queue…</div>
+<main>
+<aside aria-label="Recording queue">
+<label for="scope">Review queue</label><select id="scope"><option value="priority">Priority recordings</option><option value="all" selected>All flagged recordings</option><option value="noise-unassessed">Kept: noise not assessed</option><option value="noisy">Flagged noisy but understandable</option></select>
+<p id="progress"></p><progress id="bar" value="0" max="1" aria-label="Review progress"></progress>
+<div id="queue" role="navigation" aria-label="Choose a recording"></div>
+</aside>
+<article id="workspace" hidden>
+<div class="eyebrow"><span id="position"></span><span id="item-label"></span></div>
+<div id="flags" class="flags"></div>
+<h2 id="target"></h2>
+<div class="interpretation"><span id="label-status"></span><p id="interpretation"></p></div>
+<div class="listen"><audio id="audio" controls preload="metadata" aria-label="Original recording"></audio><p id="metrics"></p><p id="audio-error" role="alert" hidden>Playback failed. Do not exclude based on a player error. Try reopening the local page.</p></div>
+<details><summary>Recording details</summary><dl><dt>Speaker</dt><dd id="speaker"></dd><dt>Source</dt><dd id="source"></dd><dt>File</dt><dd id="filename"></dd></dl></details>
+<form id="decision-form">
+<fieldset><legend>Is this recording usable?</legend><div class="choices">
+<label class="keep"><input type="radio" name="decision" value="keep">Keep</label><label class="exclude"><input type="radio" name="decision" value="exclude">Exclude</label><label class="unsure"><input type="radio" name="decision" value="unsure">Unsure</label>
+</div></fieldset>
+<p class="hint">Judge whether the full target sentence is audible and understandable. Quietness or pauses alone are not failures. This is not a prosody or interpretation judgment.</p>
+<label for="noise">Noisy but understandable?</label>
+<select id="noise"><option value="">Not assessed</option><option value="true">Yes: noisy but understandable</option><option value="false">No</option></select>
+<p class="hint">A separate quality flag, not an exclusion. Choose Yes when you can understand the speech despite audible noise. Earlier reviews stay Not assessed until you assess this.</p>
+<label for="reason">Reason <span id="reason-required">(optional unless excluding)</span></label>
+<select id="reason"><option value="">Choose a reason</option><option value="usable">Complete and understandable</option><option value="no_audible_speech">No audible speech</option><option value="incomplete_sentence">Missing or cut-off speech</option><option value="wrong_words">Different or unrelated words</option><option value="noise_or_distortion">Disruptive noise or distortion</option><option value="unintelligible">Cannot understand the speech</option><option value="needs_second_listen">Needs another listen</option><option value="label_uncertain">Target label needs confirmation</option><option value="other">Other (explain below)</option></select>
+<label for="notes">Notes</label><textarea id="notes" rows="3" maxlength="2000" placeholder="What did you hear?"></textarea>
+<div class="actions"><button type="button" id="previous">Previous</button><button type="button" id="next">Next without saving</button><button type="submit" id="save">Save & next</button></div>
+<p id="saved-state" role="status" aria-live="polite"></p>
+</form>
+</article>
+</main>
+<footer>Decisions are saved on this computer. Exclude marks a proposal; it does not delete or upload anything. Start at a moderate volume and adjust cautiously.</footer>
+</body></html>
