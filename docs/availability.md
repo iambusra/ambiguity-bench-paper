@@ -17,6 +17,7 @@ dirty working-tree status and file hashes; packaged modifications make paths,
 private inputs and configuration explicit without changing the approved scoring
 definitions.
 
-No general source license was found. Code and data release licenses require an
-author decision. Full dataset, complete campaign-export access and final paper
-citation metadata should be added when their release locations are settled.
+See [licensing and citation](../README.md#licensing-and-citation) for
+the scope of the MIT software grant and separate benchmark terms.
+The [public dataset](https://huggingface.co/datasets/oruk/ambiguity-bench-v1) provides labeled recordings and metadata.
+Original campaign archives remain external.

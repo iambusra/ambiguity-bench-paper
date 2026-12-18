@@ -1,7 +1,7 @@
 # Ambiguity-Bench: paper companion
 
 Code and paper materials for constructing, collecting, validating and evaluating
-Ambiguity-Bench. The dataset is maintained separately on Hugging Face; this
+Ambiguity-Bench. The [full dataset (v1.0.0)](https://huggingface.co/datasets/oruk/ambiguity-bench-v1) is on Hugging Face. This
 repository does not contain the recordings, full stimulus inventory, participant
 records, annotations, or model weights.
 
@@ -50,8 +50,12 @@ disabled in the distributed configuration. Example items are synthetic and do
 not belong to the benchmark.
 
 See [docs/reproduction.md](docs/reproduction.md) for the workflow and
-[docs/data-boundary.md](docs/data-boundary.md) for external inputs. Hugging Face
-publication and configuration of the final dataset location are a separate step.
+[docs/data-boundary.md](docs/data-boundary.md) for external inputs. The two public metadata files are
+[Contrast](https://huggingface.co/datasets/oruk/ambiguity-bench-v1/resolve/v1.0.0/metadata/contrast/metadata.jsonl)
+and [Perception](https://huggingface.co/datasets/oruk/ambiguity-bench-v1/resolve/v1.0.0/metadata/perception/metadata.jsonl).
+Join the compact prediction CSVs on `recording_id`. The public release uses the
+paper partition. Historical runners that verify archived inputs still require
+the original files.
 
 ## Historical campaigns and current paper results
 
@@ -91,7 +95,17 @@ installing or testing this repository.
 
 ## Licensing and citation
 
-No general code license was present in the source repositories. This snapshot
-does not assign a new license or relicense contributed code. Dataset and corpus
-licenses are separate. Final licensing and paper citation metadata must be set by
-the authors before the public release.
+Oruk, Inc. releases the software it owns in this repository under the
+[MIT License](LICENSE). This applies to Oruk-owned code only. Other contributors
+retain rights to their work unless separately licensed. The manuscript,
+figures, third-party materials, source corpora, trademarks and model weights
+are outside this software grant. Dependencies retain their own terms.
+
+The [dataset terms](https://huggingface.co/datasets/oruk/ambiguity-bench-v1/blob/v1.0.0/LICENSE.md)
+allow use of the recordings for AI benchmarking. Oruk annotations and
+dataset documentation are CC BY 4.0. The audio has separate terms that
+exclude redistribution, training, voice cloning and speaker identification.
+
+Marşan, B., Roll, N., & Yi, I. (2026). *Ambiguity-Bench* (v1.0.0)
+[Data set]. Oruk, Inc. [Hugging Face](https://huggingface.co/datasets/oruk/ambiguity-bench-v1).
+Cite the exact revision used. This citation identifies the dataset.

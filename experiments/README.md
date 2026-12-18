@@ -37,8 +37,8 @@ external-reference-root/
 ```
 
 These are frozen historical reference files, with the original source hashes
-enforced. They are not included here. Their Hugging Face distribution will be
-configured separately. There is no automatic dataset fallback to the original
+enforced. They are not included here. The [public v1.0.0 metadata](https://huggingface.co/datasets/oruk/ambiguity-bench-v1)
+uses the newer paper partition and different file hashes. There is no automatic dataset fallback to the original
 private GitHub repository. See [EXTERNAL_INPUTS.md](EXTERNAL_INPUTS.md).
 
 ## Reproduce the current paper's results

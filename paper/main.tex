@@ -166,7 +166,8 @@ Each recording includes audio, a reference transcript, two candidate
 interpretations, requested and perceived readings, quality flags, and
 label provenance. Speaker-specific pair identifiers link productions
 of the same item; speakers and items may occur in both subsets.
-The release preserves encoded audio and recording hashes.
+We publish the audio and file hashes.\footnote{\url{https://huggingface.co/datasets/oruk/ambiguity-bench-v1}}
+Removing tags from 39 WAV files left audio samples unchanged.
 Table~\ref{tab:recordings} gives recording counts.
 
 \begin{table}[t]
@@ -431,14 +432,12 @@ model rankings.
 
 \section*{Ethical Considerations}
 Production and perception participants were paid hourly. Voice
-recordings can reveal identity despite pseudonymized metadata; access
-and redistribution must follow participant permissions and applicable
-licenses. Balanced-80 selection requires matching first-party consent
-evidence for both recordings in each pair.
-% TODO before submission: confirm exact pay amounts/currencies,
-% recording and redistribution consent for the full corpus, applicable
-% review/approval details, and separate code/data licenses and release URLs.
-% Balanced-80 consent filtering does not establish full-corpus consent.
+recordings can reveal identity despite pseudonymized metadata.
+Oruk confirmed distribution rights and permits use of the recordings
+for AI benchmarking only. Oruk licenses its annotations and dataset
+documentation under CC BY 4.0 and its code under MIT.
+Balanced-80 required matched consent records for both clips in each pair.
+% Confirm pay amounts, currencies and applicable ethics review separately.
 
 
 \clearpage
@@ -586,7 +585,7 @@ This command evaluates the supplied option order.
 
 \paragraph{Full saved-run analysis.}
 The experiment repository contains the offline analysis and report
-exporter.\footnote{\url{https://github.com/iambusra/ambiguity-bench-model-experiments}}
+exporter.\footnote{\url{https://github.com/iambusra/ambiguity-bench-paper/tree/main/experiments}}
 Reproducing the five archived campaigns requires Python 3.11 or later
 and the four export archives named in the repository documentation.
 This workflow requires access to those campaign exports, which are

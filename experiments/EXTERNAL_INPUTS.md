@@ -32,7 +32,8 @@ requires hash-matched `acoustic_features.jsonl`, and exploratory analysis needs
 `word_profiles.json`. No acoustic extraction or model calls occur during the
 behavior-only workflow.
 
-The future HF release's exact repository name and distribution of historical
-references are not assumed here. Dataset publication is a separate task. The
-historical pinned repo identifier is preserved for provenance and audio
-streaming, not advertised as a new public release.
+For new evaluations, use the [public v1.0.0 dataset](https://huggingface.co/datasets/oruk/ambiguity-bench-v1).
+Its metadata indexes are under `metadata/{contrast,perception}/metadata.jsonl`.
+Use `recording_id` to join the compact CSVs and `speaker_pair_id` for Contrast.
+This release already applies the perceived partition. The historical files above
+remain necessary for archive validation.

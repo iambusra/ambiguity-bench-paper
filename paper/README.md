@@ -24,7 +24,6 @@ and reading-ID F1 material moved to appendices. **Exact pagination remains
 unverified** until compilation with the actual style and bibliography.
 
 The original title and author/affiliation/contact fields remain placeholders.
-Source comments flag facts requiring confirmation before submission: full
-corpus recording/redistribution consent, compensation amounts/currencies,
-applicable ethics review, licenses and accessible release locations. No
-missing approvals, licenses or participant counts have been invented.
+The dataset and code links and terms appear in the source.
+Confirm compensation details and applicable ethics review before submission.
+Changes here do not synchronize with Overleaf.

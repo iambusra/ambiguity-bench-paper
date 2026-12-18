@@ -1,8 +1,7 @@
 # Data remain outside Git
 
-The complete dataset will be published separately on Hugging Face. No dataset
-upload or change to the existing Hugging Face release is part of this repository
-assembly.
+The [full dataset](https://huggingface.co/datasets/oruk/ambiguity-bench-v1) is distributed separately.
+See the [license scope](../README.md#licensing-and-citation) before use.
 
 ## Included
 
@@ -39,7 +38,9 @@ tools, `AMBIGUITY_DATA_ROOT` or `--data-root` selects it. Component documentatio
 describes the exact historical tree and separate archive-root argument. Do not
 point a preparation command at the repository itself as its output directory.
 
-Historical source code may contain the original dataset identifier and pinned
-revision. This is provenance, not a declaration that the final paper dataset has
-already been republished at that identifier. The final Hugging Face location and
-version will be wired up when the dataset release is prepared.
+The public v1.0.0 release contains the paper's 729 Contrast pairs and 3,008
+Perception recordings. Historical sources refer to the earlier 603-pair
+partition. Preserve those references for original campaign reproduction.
+The public export removes ancillary tags from 39 WAV files. Their container
+hashes differ while the audio samples are unchanged. Use the public checksums
+for the public files and join model outputs by recording ID.

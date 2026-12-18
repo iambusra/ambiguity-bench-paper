@@ -23,6 +23,5 @@ route was unavailable and native computer-use permission was not granted.
 These access failures prevented confirming a GitHub repository or push. No
 credentials were changed and no broader permissions were requested.
 
-Before making the code public, the authors still need to settle code/data
-licenses and complete the paper citation and final HF location. Missing
-historical generation/selection materials are listed in `availability.md`.
+This note describes the historical assembly. For the published dataset,
+license scope and citation, see the [current release](../README.md#licensing-and-citation).

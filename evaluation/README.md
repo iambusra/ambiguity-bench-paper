@@ -6,7 +6,10 @@ Balanced-80 selection script were not recovered. This implementation does not
 claim source identity, historical reproduction or verified equivalence to the
 existing Hugging Face scorer. It does not select or regenerate Balanced-80.
 
-The final Hugging Face schema will be connected when that release is prepared.
+The [Balanced-80 reference](https://huggingface.co/datasets/oruk/ambiguity-bench-balanced-80)
+uses the default column names below. The [full dataset](https://huggingface.co/datasets/oruk/ambiguity-bench-v1)
+uses reading IDs and two evaluation views. Its Perception view is outside
+this paired scorer's scope.
 The reference file remains external. JSONL needs only Python 3.11+; Parquet also
 requires `pyarrow`. Showing `--help` never imports `pyarrow` or reads data.
 
@@ -17,7 +20,7 @@ python evaluation/score.py predictions.jsonl --data /path/to/reference.jsonl
 Each prediction line is an object with a nonempty string `id` and uppercase
 `prediction` (`A` or `B`). Reference rows have `id`, `pair_id`, `category` and
 `answer`, each a nonempty string; `answer` must be uppercase `A` or `B`. For
-Parquet use `--data /path/to/test.parquet`. The final dataset's names can be
+Parquet use `--data /path/to/test.parquet`. Alternative column names can be
 mapped without modifying files:
 
 ```bash
